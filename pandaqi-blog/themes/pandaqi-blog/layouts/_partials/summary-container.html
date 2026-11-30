@@ -1,5 +1,5 @@
 <div class="summary-container center-block">
     {{ range .pages }}
-        {{ .Render "summary" }}
+        {{ partialCached "summary-card.html" . .RelPermalink }}
     {{ end }}
 </div>

@@ -2,7 +2,7 @@
 title: "Mountain Miners"
 date: 2024-11-12
 emoji: "⛏️"
-thumbnail_media: "moutain_miners_header.webp"
+thumbnail_media: "mountain_miners_header.webp"
 ---
 
 Welcome to the devlog for [Mountain Miners](https://pandaqi.com/mountain-miners/).

@@ -111,7 +111,7 @@ Below are the images in the rulebook that explain/show all this. (I added these 
 
 ![Drawing / preparing the new scale at the start of your turn](rulebook_turn_draw.webp)
 
-![Scoring at the end of a turn](rulebook_turn_score.webp)
+![Scoring at the end of a turn](rulebook_turn_scoring.webp)
 
 ## Fourth iteration
 

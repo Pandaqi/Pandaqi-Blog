@@ -1,0 +1,10 @@
+{{- $path := . -}}
+{{- $exists := fileExists $path -}}
+{{- $width := 0 -}}
+{{- $height := 0 -}}
+{{- if and $exists (or (strings.HasSuffix $path ".webp") (strings.HasSuffix $path ".png") (strings.HasSuffix $path ".jpg") (strings.HasSuffix $path ".jpeg")) -}}
+	{{- $config := imageConfig $path -}}
+	{{- $width = $config.Width -}}
+	{{- $height = $config.Height -}}
+{{- end -}}
+{{- return (dict "exists" $exists "width" $width "height" $height) -}}

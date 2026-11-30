@@ -4,18 +4,19 @@
 	{{ partial "head.html" . }}
 {{ end }}
 <body>
+	<a class="skip-link" href="#main-content">Skip to content</a>
 	{{ block "header" . }}
-		{{ partial "header" . }}
+		{{ partial "header.html" . }}
 	{{ end }}
-	
+
 	{{ block "main" . }}{{ end }}
-	
+
 	{{ block "footer" . }}
-		{{ partial "footer" . }}
+		{{ partial "footer.html" . }}
 	{{ end }}
 
 	{{ block "lazyLoad" . }}
-		{{ partial "lazy-load" . }}
+		{{ partial "lazy-load.html" . }}
 	{{ end }}
 </body>
 </html>

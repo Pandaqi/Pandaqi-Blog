@@ -243,11 +243,11 @@ As usual, I sketched possible looks in my design software first, to get 90% of t
 
 Below are those first sketches, which even included different fonts and such. As I explain below, I really struggled this time (oh and my laptop crashed twice) which is why the sketches are far from "finished".
 
-![Victim Card Sketches](feed_the_beast-sketches_1.webp)
+![Victim Card Sketches](feed_the_beast_sketches_1.webp)
 
-![Monster Tile Sketches + Recipe Cards (very unfinished here)](feed_the_beast-sketches_2.webp)
+![Monster Tile Sketches + Recipe Cards (very unfinished here)](feed_the_beast_sketches_2.webp)
 
-![Food Token Sketches](feed_the_beast-sketches_3.webp)
+![Food Token Sketches](feed_the_beast_sketches_3.webp)
 
 My biggest issue here, actually, was that generative AI made illustrations that were too ... detailed? Too aggressive? They are pretty and work fine, especially because I steered the AI in the right direction (in terms of style, tone, color, etcetera). But ... I can't help but feel a more simpler, cartoony, heavily stylized look would fit this game better.
 

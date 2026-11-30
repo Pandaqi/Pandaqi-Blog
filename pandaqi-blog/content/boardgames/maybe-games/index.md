@@ -2,7 +2,7 @@
 title: "Maybe Games"
 date: 2025-04-26
 emoji: "✔️"
-thumbnail_media: "maybe_games.webp"
+thumbnail_media: "maybe_games_header.webp"
 ---
 
 

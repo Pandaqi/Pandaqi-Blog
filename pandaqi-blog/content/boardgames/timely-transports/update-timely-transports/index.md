@@ -188,7 +188,7 @@ Eventually, I settled on several tactics:
 -   If this still doesn't work, *fail the whole simulation and try
     again*. It's fast enough to find a board in \<1 second in all cases.
 
-![Timely Transports: first scenario zoomed in, no trains and planes](tt-update-3-webp)
+![Timely Transports: first scenario zoomed in, no trains and planes](tt-update-3.webp)
 
 **Second change:** playtesting the game with *many people* (or with all
 expansions enabled) showed the need for a larger board. I'd already

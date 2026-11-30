@@ -1,37 +1,44 @@
-{{ $dot := . }}
-{{ $dot.Scratch.Set "path" "" }}
-{{ $dot.Scratch.Set "breadcrumb" slice }}
+{{- $home := .Site.Home -}}
+{{- $canonical := .Permalink -}}
+{{- $pageNumber := 1 -}}
+{{- if .IsNode -}}
+	{{- with .Paginator -}}
+		{{- $canonical = .URL | absURL -}}
+		{{- $pageNumber = .PageNumber -}}
+	{{- end -}}
+{{- end -}}
+{{- $crumbs := slice (dict "name" "Home" "url" $home.Permalink) -}}
+{{- $relative := replace .RelPermalink $home.RelPermalink "" -}}
+{{- $path := "" -}}
+{{- range $segment := split $relative "/" -}}
+	{{- with $segment -}}
+		{{- $path = printf "%s/%s" $path . -}}
+		{{- $name := . -}}
+		{{- if not (findRE `^[0-9]+$` .) -}}{{- $name = title (replace . "-" " ") -}}{{- end -}}
+		{{- $crumbs = $crumbs | append (dict "name" $name "url" (printf "%s%s/" $home.Permalink (substr $path 1))) -}}
+	{{- end -}}
+{{- end -}}
+{{- if gt $pageNumber 1 -}}
+	{{- $crumbs = $crumbs | append (dict "name" (printf "Page %d" $pageNumber) "url" $canonical) -}}
+{{- end -}}
 
-{{ $url := .RelPermalink }}
-
-{{ $.Scratch.Add "breadcrumb" (slice (dict "url" .Site.BaseURL "name" "home" "position" 1 )) }}
-  {{ range $index, $element := split $url "/" }}
-    {{ $dot.Scratch.Add "path" $element }}
-    {{ $.Scratch.Add "path" "/" }}
-    {{ if ne $element "" }}
-    {{ $.Scratch.Add "breadcrumb" (slice (dict "url" ($.Scratch.Get "path") "name" . "position" (add $index 2))) }}
-  {{ end }}
-{{ end }}
-
-<nav class="breadcrumbs">
-    <span class="metadata-label"><span class="emoji">🥐</span> Breadcrumbs ||</span>
-    {{ range $.Scratch.Get "breadcrumb" }}
-        {{ if ne .position 1 }}/{{ end }}
-        <a href="{{ .url }}">{{ .name | humanize }}</a> 
-    {{ end }}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+	<span class="metadata-label" aria-hidden="true"><span class="emoji">🥐</span> Breadcrumbs ||</span>
+	<ol>
+		{{- range $index, $crumb := $crumbs }}
+		<li>
+			{{- if eq $index (sub (len $crumbs) 1) -}}
+				<span aria-current="page">{{ $crumb.name }}</span>
+			{{- else -}}
+				<a href="{{ $crumb.url }}">{{ $crumb.name }}</a>
+			{{- end -}}
+		</li>
+		{{- end }}
+	</ol>
 </nav>
 
-<script type="application/ld+json">
-{
-  "@context": "http://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [{{ range $.Scratch.Get "breadcrumb" }}{{ if ne .position 1 }},{{ end }}{
-        "@type": "ListItem",
-        "position": {{ .position }},
-        "item": {
-          "@id": "{{ .url }}",
-          "name": "{{ .name }}"
-        }
-    }{{ end }}]
-}
-</script>
+{{- $items := slice -}}
+{{- range $index, $crumb := $crumbs -}}
+	{{- $items = $items | append (dict "@type" "ListItem" "position" (add $index 1) "name" $crumb.name "item" $crumb.url) -}}
+{{- end -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}</script>

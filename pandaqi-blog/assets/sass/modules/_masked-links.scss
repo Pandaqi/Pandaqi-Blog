@@ -9,7 +9,7 @@
     display: inline-block;
     font-size: 0.8em;
     text-decoration: none;
-    
+
     padding: 0px;
     padding-left: 0.5em;
     padding-right: 0.5em;
@@ -33,7 +33,7 @@
         padding: 20px;
     }
 
-    
+
     @for $i from 1 through g.$num-masks {
         &.mask-#{$i} {
             @include icon($i * 100 + 0%);
@@ -50,7 +50,7 @@
     transition: background-color g.$def-trans, transform g.$def-trans;
 
     $mask-url: url(../theme/summary-mask-large.png);
-    mask-image: $mask_url;
+    mask-image: $mask-url;
     -webkit-mask-image: $mask-url;
 
     $mask-size: 100% 100%;
@@ -60,7 +60,7 @@
 
 button.masked-link {
     border: none;
-    font-family: 'Raleway';
+    font-family: g.$body-font;
 
     &:hover {
         cursor: pointer;

@@ -1,0 +1,2 @@
+{{- $style := resources.Get "sass/style.scss" | css.Sass (dict "targetPath" "css/style.css" "outputStyle" "compressed" "transpiler" "dartsass") | minify | fingerprint -}}
+<link rel="stylesheet" type="text/css" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">

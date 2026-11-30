@@ -2,7 +2,7 @@
 title: "Booksmack"
 date: 2025-07-26
 emoji: "📖"
-thumbnail_media: "booksmack_header.webp"
+thumbnail_media: "booksmack_final_material.webp"
 ---
 
 Welcome to the devlog for my game [Booksmack](https://pandaqi.com/swiftsmash-saga/tap/booksmack/). The game is part of the _SwiftSmash Saga_ collection, which is all about games where you simultaneously reveal cards and must then be the first to _smash_ (or just tap/pick) the "right card".

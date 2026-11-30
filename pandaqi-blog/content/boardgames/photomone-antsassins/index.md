@@ -576,7 +576,7 @@ Technically, this means
 * When done, I have a big table with values between 0 and 1, indicating how much of a cloud each pixel is. (Some parts will be fully empty, others fully white, and most some transparent area in-between.)
 * I visualize this by simply drawing rectangles for each pixel at that intensity.
 
-![](photomone_antsassins_clouds_visualization.webp)
+![](photomone_antsassins_cloud_visualization.webp)
 
 ### New code cards
 

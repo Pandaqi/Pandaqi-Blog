@@ -1,10 +1,7 @@
-@use "sass:color";
-
-@use "modules/globals" as g;
-
-@use "modules/images";
-@use "modules/utilities"; // not sure I even use anything from this, maybe strong and blockquote?
+@use "modules/core";
 @use "modules/fonts";
+@use "modules/images";
+@use "modules/utilities";
 @use "modules/masked-links";
 @use "modules/header";
 @use "modules/footer";
@@ -12,3 +9,4 @@
 @use "modules/metadata";
 @use "modules/summary";
 @use "modules/pagination";
+@use "modules/cta";

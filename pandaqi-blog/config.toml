@@ -2,7 +2,8 @@ baseURL = 'https://pandaqi.com/blog/'
 languageCode = 'en-US'
 title = 'Pandaqi Blog'
 theme = 'pandaqi-blog'
-summaryLength 	= 18
+summaryLength = 18
+enableRobotsTXT = true
 
 pygmentsUseClasses = true
 pygmentsCodefences = true
@@ -16,9 +17,15 @@ sectionPagesMenu = "main"
   noJSConfigInAssets = true
 
 [params]
-    testOnlyCriticalStyle = false
+    description = 'Devlogs, game-design lessons and tutorials from Pandaqi, an indie developer making free print-and-play board games and local multiplayer video games.'
+    author = 'Pandaqi'
+    tagline = 'game development devlogs, tutorials and reviews'
 
-[markup.goldmark.renderer] 
+[sitemap]
+    changefreq = 'weekly'
+    priority = 0.5
+
+[markup.goldmark.renderer]
     unsafe = true
 
 [markup.highlight]

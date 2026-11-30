@@ -2,7 +2,7 @@
 title: "Racesmack"
 date: 2025-07-26
 emoji: "🏎️"
-thumbnail_media: "racesmack_header.webp"
+thumbnail_media: "racesmack_final_material.webp"
 ---
 
 Welcome to the devlog for my game [Racesmack](https://pandaqi.com/swiftsmash-saga/tap/racesmack/). The game is part of the _SwiftSmash Saga_ collection, which is all about games where you simultaneously reveal cards and must then be the first to _smash_ (or just tap/pick) the "right card".

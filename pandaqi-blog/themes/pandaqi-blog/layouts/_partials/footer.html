@@ -10,7 +10,7 @@
 
 		<!-- Latest articles as simple list -->
 		<h3>Latest</h3>
-		<nav class="latest">
+		<nav class="latest" aria-label="Latest articles">
 			<ul>
 				{{ range .Site.RegularPages | first 10 }}
 				<li>
@@ -31,7 +31,7 @@
 		{{ with .Site.Menus.main }}
 			<h3>Sections</h3>
 			
-			<nav>
+			<nav aria-label="Sections">
 				<ul>
 					{{ range . }}
 					<li>

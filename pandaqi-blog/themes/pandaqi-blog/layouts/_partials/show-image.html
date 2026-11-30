@@ -1,53 +1,46 @@
-{{- $main_class := "inline-image" -}}
-{{- if eq .thumb true -}}
-	{{- $main_class = "thumb-image" -}}
+{{- $src := .src -}}
+{{- $thumb := .thumb | default false -}}
+{{- $priority := .priority | default false -}}
+{{- $class := .class | default "" -}}
+{{- $page := .context -}}
+{{- $base := $page.Site.Home.RelPermalink -}}
+
+{{- $relative := $src -}}
+{{- if not (strings.Contains $relative ".") -}}
+	{{- $relative = printf "%s.webp" $relative -}}
 {{- end -}}
 
-<figure class="{{ $main_class }}">
-	{{- $rel_url := .src -}}
-	{{- if not (in .src ".") -}}
-		{{- $rel_url = printf "%s.webp" $rel_url -}}
-	{{- end -}}
-	{{- $full_url := printf "content%s%s" .context.Page.RelPermalink $rel_url -}}
-	{{- $alt_full_url := printf "content%s" $rel_url -}}
-	{{- $full_url = replace $full_url "/blog" "" -}}
-	{{- $alt_full_url = replace $alt_full_url "/blog" "" -}}
-	{{- $pure_alt := .alt -}}
-	{{- $class := or .class "" -}}
+{{- $contentPath := "" -}}
+{{- if hasPrefix $relative $base -}}
+	{{- $contentPath = path.Join "content" (replace $relative $base "") -}}
+{{- else if hasPrefix $relative $page.Site.BaseURL -}}
+	{{- $contentPath = path.Join "content" (replace $relative $page.Site.BaseURL "") -}}
+{{- else -}}
+	{{- $contentPath = path.Join "content" (replace $page.RelPermalink $base "") $relative -}}
+{{- end -}}
 
-	{{- if not (fileExists $full_url) -}}
-		{{- $full_url = $alt_full_url -}}
-	{{- end -}}
-	{{- $file_exists := fileExists $full_url -}}
+{{- $info := partialCached "image-info.html" $contentPath $contentPath -}}
+{{- $alt := .alt -}}
+{{- if not $alt -}}
+	{{- $alt = replace (path.Base $relative) ".webp" "" | humanize -}}
+{{- end -}}
 
-	<picture>
-		{{- $valid_format := or (in $full_url ".webp") (in $full_url ".png") -}}
-		{{- if $file_exists -}}
-			{{- $img := dict "Width" "" "Height" "" -}}
-			{{- if $valid_format -}}
-				{{- $img = imageConfig $full_url -}}
-			{{- end -}}			
-			{{- $alt := or $pure_alt ((replace .src ".webp" "") | humanize) -}}
-
-			<img 
-				src="{{- $rel_url -}}" 
-				loading="lazy" 
-				decoding="async" 
-				alt="{{- $alt | safeHTML -}}"
-				title="{{- $alt | safeHTML -}}"
-				width="{{- $img.Width -}}"
-				height="{{- $img.Height -}}"
-				class="{{- $class -}}"
-			/>
-		{{- else -}}
-			Cannot find image: {{- $full_url -}}
-			<!-- {{- $full_url = printf "img%s" (replace (replace .src "png" "webp") "media" "") -}} -->
-		{{- end -}}
-	</picture>
-	{{- $show_caption := and $pure_alt (ne .thumb true) -}}
-	{{- if $show_caption -}}
-		<figcaption class="side-note">
-			<span>{{- $pure_alt | safeHTML -}}</span>
-		</figcaption>
+{{- if $info.exists -}}
+<figure class="{{ if $thumb }}thumb-image{{ else }}inline-image{{ end }}">
+	<img
+		src="{{ $relative }}"
+		loading="{{ if $priority }}eager{{ else }}lazy{{ end }}"
+		fetchpriority="{{ if $priority }}high{{ else }}auto{{ end }}"
+		decoding="async"
+		alt="{{ $alt }}"
+		{{ with $info.width }}width="{{ . }}"{{ end }}
+		{{ with $info.height }}height="{{ . }}"{{ end }}
+		{{ with $class }}class="{{ . }}"{{ end }}
+	/>
+	{{- if and .alt (not $thumb) -}}
+	<figcaption class="side-note"><span>{{ .alt }}</span></figcaption>
 	{{- end -}}
 </figure>
+{{- else -}}
+	{{- warnf "image not found: %s" $contentPath -}}
+{{- end -}}

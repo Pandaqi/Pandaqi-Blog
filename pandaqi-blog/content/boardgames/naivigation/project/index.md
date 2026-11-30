@@ -2,7 +2,7 @@
 title: "Naivigation (Master Devlog)"
 date: 2025-10-26
 emoji: "🧭"
-thumbnail_media: "naivigation_header.webp"
+thumbnail_media: "naivigation_shared_final_1.webp"
 ---
 
 Welcome to this devlog about the [Naivigation](https://pandaqi.com/naivigation/) games. This is a special one. It will be longer, less streamlined, and might not lead to anything in the first place. The folder on my computer is currently called "Naivigation Better" (because "Naivigation v2" didn't really do it justice).

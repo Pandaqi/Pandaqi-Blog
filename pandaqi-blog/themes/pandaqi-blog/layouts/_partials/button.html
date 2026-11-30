@@ -1,7 +1,8 @@
 {{ $url := .href }}
 {{ $content := .content }}
-{{ $rand := index (seq 8 | shuffle) 0 }}
-{{ $rand_rotation := mul (sub (index (seq 8 | shuffle) 0) 4) 0.5 }}
+{{ $seed := printf "%s|%s" $url $content }}
+{{ $rand := add 1 (mod (len $seed) 8) }}
+{{ $rand_rotation := mul (sub (mod (len $seed) 9) 4) 0.5 }}
 
 <a href="{{ $url }}" class="masked-link big-mask mask-{{ $rand }}" style="--rotation: {{ $rand_rotation }}deg">
     {{ $content }}

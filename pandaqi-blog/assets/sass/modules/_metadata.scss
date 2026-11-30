@@ -12,10 +12,10 @@
 .metadata {
     font-family: g.$header-font;
     font-size: 1.0em;
-    opacity: 0.8;
+    opacity: 0.9;
 
     .metadata-label {
-        opacity: 0.5;
+        opacity: 0.65;
 
         .emoji {
             display:inline-block;
@@ -40,7 +40,7 @@
                     margin-left: 0;
                 }
             }
-        } 
+        }
     }
 
     a {
@@ -48,11 +48,30 @@
     }
 }
 
+/* Breadcrumbs */
+.breadcrumbs {
+    ol {
+        display: inline;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    li {
+        display: inline;
+
+        + li::before {
+            content: " / ";
+            opacity: 0.5;
+        }
+    }
+}
+
 /* Tags */
 .tags {
     ul {
         @include g.remove-standard-list-style();
-        display: inline; 
+        display: inline;
     }
 
     ul {
@@ -69,5 +88,23 @@
 
     a {
         @include purple-link();
+    }
+
+    &[hidden] {
+        display: none;
+    }
+}
+
+.toc-toggle {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    color: #cbb4ee;
+    text-decoration: underline;
+    cursor: pointer;
+
+    &:hover {
+        color: #EEE;
     }
 }

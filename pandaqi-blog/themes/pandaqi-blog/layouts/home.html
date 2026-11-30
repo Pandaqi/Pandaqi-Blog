@@ -1,6 +1,7 @@
 {{ define "main" }}
-	<main class="padding">
+	<main id="main-content" class="padding">
 		{{ $paginator := .Paginate .Site.RegularPages }}
+		<h1 class="no-underline-heading home-title center-block"><span class="text">{{ .Site.Title }}</span></h1>
 
 		<!-- Only display explanation/welcome message at first page -->
 		{{ if not $paginator.HasPrev }}

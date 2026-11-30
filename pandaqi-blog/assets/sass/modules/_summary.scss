@@ -16,7 +16,7 @@
         }
 
         &:hover {
-            background-color: color.scale(g.$summary-bg-color, $lightness: 25%); 
+            background-color: color.scale(g.$summary-bg-color, $lightness: 25%);
             transform: scale(1.05);
         }
 
@@ -24,9 +24,11 @@
             border-radius: 1.0em;
         }
 
-        h1 {
+        .summary-title {
             margin-top: 0.2em;
             margin-bottom: 0;
+            font-size: 4.0em;
+            line-height: 1.2em;
 
             @media all and (max-width: g.$breakpoint-small)
             {

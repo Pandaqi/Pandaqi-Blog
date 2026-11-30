@@ -1,5 +1,5 @@
 {{ define "main" }}
-	<main class="padding center-block">
+	<main id="main-content" class="padding center-block">
 		<article class="single-article">
 			{{ partial "thumbnail.html" (dict "context" . "external" false) }}
 
@@ -19,6 +19,8 @@
 			</div>
 
 		</article>
+
+		{{ partial "article-cta.html" . }}
 
 		{{ partial "pagination.html" (dict "context" . "type" "series") }}
 	</main>
