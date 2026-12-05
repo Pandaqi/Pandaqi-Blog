@@ -469,7 +469,7 @@ This idea evolved into "hey, you don't even need to print anything!" (just grab 
 
 From that point onwards, it was like building a boardgame _and_ a computergame in parallel.
 
-In fact, there are so many interesting technical things to discuss, that I made a "technical devlog". It talks about how I implemented the online component, what I learned, and some specific algorithms used: [**\[Technical Devlog\] Wondering Witches**](https://pandaqi.com/blog/boardgames/wondering-witches/tech-devlog-wondering-witches/)
+In fact, there are so many interesting technical things to discuss, that I made a "technical devlog". It talks about how I implemented the online component, what I learned, and some specific algorithms used: [**\[Technical Devlog\] Wondering Witches**](https://blog.pandaqi.com/boardgames/wondering-witches/tech-devlog-wondering-witches/)
 
 After a few rounds of playtesting, the game clicked and all puzzle pieces fell into place. I'm happy about that. There were games that took _a lot more testing_ before they even … worked adequately. (For example, my previous One Paper Game called [**Epic Medics**](https://pandaqi.com/epic-medics) went through at least 8 versions, before all mechanics finally came together.)
 

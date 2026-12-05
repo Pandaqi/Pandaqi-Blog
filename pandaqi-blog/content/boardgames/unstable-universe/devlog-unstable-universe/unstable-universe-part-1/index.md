@@ -19,7 +19,7 @@ As usual, I have written two devlogs:
     process, decisions being made, problems I faced, results from
     playtesting, etc.
 
--   The [**technical devlog**](/blog/boardgames/unstable-universe/technical-devlog-unstable-universe), which talks about
+-   The [**technical devlog**](/boardgames/unstable-universe/technical-devlog-unstable-universe), which talks about
     how I programmed the website interface for the game. (For this game,
     the interface generates a random playing board AND a secret board,
     and is able to convert those to PDF format. Another step up from my

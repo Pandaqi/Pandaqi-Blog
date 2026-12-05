@@ -30,9 +30,9 @@ This is what it looks like.
 
 ## Why?
 
-I needed it for my [Pandaqi Tutorials](https://pandaqi.com/tutorials) website. There are some courses about audio and songwriting, which begged for audiovisual examples everywhere.
+I needed it for my [Pandaqi Tutorials](https://tutorials.pandaqi.com) website. There are some courses about audio and songwriting, which begged for audiovisual examples everywhere.
 
-You can see it in action throughout this course: [Songwriting](https://pandaqi.com/tutorials/audio/songwriting)
+You can see it in action throughout this course: [Songwriting](https://tutorials.pandaqi.com/audio/songwriting)
 
 ## Usage
 

@@ -699,7 +699,7 @@ But this is my tiny, spontaneous, _first Steam game_! I don't expect it to sell 
 
 This devlog has been about the game's _development_. And that development is now basically complete, so the article ends here! Sure, there are more playtests, more feedback, some tiny fixes I did after this point---but nothing major anymore.
 
-The _results_ of the release, and any lessons learned about Steam, are part of a different article: [Journey To A First Steam Game](https://pandaqi.com/blog/news-and-updates/2026/journey-to-a-first-steam-game/)
+The _results_ of the release, and any lessons learned about Steam, are part of a different article: [Journey To A First Steam Game](https://blog.pandaqi.com/news-and-updates/2026/journey-to-a-first-steam-game/)
 
 I hope this shows all the troubles and phases when making a game. And that it was, at least, instructive or funny to read.
 

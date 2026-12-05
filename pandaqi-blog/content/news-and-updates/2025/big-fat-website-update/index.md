@@ -170,7 +170,7 @@ I also imagine I'll need a separate domain name, maybe even two. Separation of c
 
 And if _consistency_ is the key word, then this approach through "composition" (and consistent color spaces + font sizes) is by far the most promising.
 
-You can read my other article for [more information about my long/weird journey towards a webshop](/blog/news-and-updates/2026/how-i-coded-my-own-webshop/). But below I just want to briefly talk about my experiences using these techniques I described as I built my webshop from scratch. And how that experience was so _positive_ that it solidified the need to spend a week updating my old websites accordingly.
+You can read my other article for [more information about my long/weird journey towards a webshop](/news-and-updates/2026/how-i-coded-my-own-webshop/). But below I just want to briefly talk about my experiences using these techniques I described as I built my webshop from scratch. And how that experience was so _positive_ that it solidified the need to spend a week updating my old websites accordingly.
 
 ## Positive Experiences in Practice
 

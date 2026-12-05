@@ -4,7 +4,7 @@ date: 2023-04-08
 emoji: "🎮"
 ---
 
-A few months ago, I already [wrote an article](/blog/news-and-updates/pandaqi-games-2023-update) about a huge update to Pandaqi games. Behind the scenes, lots of code was removed and improved, leading to the creation of a few "tools" that handle everything for all pages.
+A few months ago, I already [wrote an article](/news-and-updates/pandaqi-games-2023-update) about a huge update to Pandaqi games. Behind the scenes, lots of code was removed and improved, leading to the creation of a few "tools" that handle everything for all pages.
 
 A great, great improvement. It allowed me to create 5+ polished, finished games in the mean time. 
 
@@ -175,5 +175,5 @@ Now I've seen the patterns in my work, in the JavaScript build systems, and have
 No duplicate code. No manually minifying or bundling. No sub-optimal coding practices because my system can't handle anything else. Everything in one place, everything updated immediately, and the website only became _smaller_ and _faster_.
 
 {{% remark %}}
-So yes, I also planned to do the same thing for my other Hugo websites that rely on some huge JS tools. Especially [Pandaqi Tutorials](https://pandaqi.com/tutorials) has some major interactive tools---for some of the bigger courses---that would like this new system.
+So yes, I also planned to do the same thing for my other Hugo websites that rely on some huge JS tools. Especially [Pandaqi Tutorials](https://tutorials.pandaqi.com) has some major interactive tools---for some of the bigger courses---that would like this new system.
 {{% /remark %}}

@@ -148,7 +148,7 @@ click-event (to make it go away) and a timer (to make sure you click it
 soon enough).
 
 The reasons for these decisions are all explained in detail in my
-regular devlog: [\[Devlog\] Timely Transports](https://pandaqi.com/blog/boardgames/timely-transports/devlog-timely-transports/). This is just
+regular devlog: [\[Devlog\] Timely Transports](https://blog.pandaqi.com/boardgames/timely-transports/devlog-timely-transports/). This is just
 about the technical implementation!
 
 Sure, there were some nasty issues to solve (such as different screen

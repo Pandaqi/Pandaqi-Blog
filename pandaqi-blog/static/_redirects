@@ -1,0 +1,7 @@
+# This site lives at the root of blog.pandaqi.com, not under pandaqi.com/blog/.
+# The old absolute links are rewritten in the content and the theme, and pandaqi.com/blog/* sends
+# visitors here; this is only the reverse safety net for a path that still arrives with the prefix.
+# Remove it once the request logs show nothing asks for /blog/ any more.
+/blog      /  301
+/blog/     /  301
+/blog/*    /:splat  301

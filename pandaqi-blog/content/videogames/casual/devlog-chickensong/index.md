@@ -9,7 +9,7 @@ emoji: "🏨"
 
 Welcome to the devlog for "Chickensong". It is part of my series where I try to create many (many) hypercasual games, to practice finishing games and learn more about that part of game design.
 
-You can read the whole series here: [How to design Hypercasual Games](/blog/tutorials/how-to-design-hypercasual-games/). It summarizes each game, what I've learned, general tips for hypercasual games, and so forth.
+You can read the whole series here: [How to design Hypercasual Games](/tutorials/how-to-design-hypercasual-games/). It summarizes each game, what I've learned, general tips for hypercasual games, and so forth.
 
 This game was originally titled **Chickensong**. I was never sure about that title. Let's see if I found something better by the end.
 

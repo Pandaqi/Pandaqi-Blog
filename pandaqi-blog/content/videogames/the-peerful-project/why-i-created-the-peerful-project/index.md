@@ -7,7 +7,7 @@ date: 2020-04-29 21:55:32
 
 If you don't know about the project yet, visit the official page: [The Peerful Project---Free Local Multiplayer Games](https://pandaqi.com/the-peerful-project)
 
-I also wrote an in-depth article series about [How I Created "Pizza Peers"](https://pandaqi.com/blog/videogames/the-peerful-project/pizza-peers/devlog-pizza-peers/1-how-i-created-pizza-peers/). It covers many of the same topics and
+I also wrote an in-depth article series about [How I Created "Pizza Peers"](https://blog.pandaqi.com/videogames/the-peerful-project/pizza-peers/devlog-pizza-peers/1-how-i-created-pizza-peers/). It covers many of the same topics and
 ideas, and actually shares the code I used, in case you want to create
 your own games like these. 
 

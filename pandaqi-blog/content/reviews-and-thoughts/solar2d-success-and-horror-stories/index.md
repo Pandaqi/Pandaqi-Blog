@@ -5,7 +5,7 @@ tags: ["stories"]
 date: 2020-03-07 18:20:32
 ---
 
-This article is an addition to my **review of the Solar2D game engine**. (Click here to read that: [Solar2D Engine - Review](/blog/reviews-and-thoughts/my-review-of-solar2d-game-engine/))
+This article is an addition to my **review of the Solar2D game engine**. (Click here to read that: [Solar2D Engine - Review](/reviews-and-thoughts/my-review-of-solar2d-game-engine/))
 
 After using the engine (intensively) for a few months, I have a few anecdotes I wanted to share. These are hopefully fun and educational to read, and highlight the strengths and weaknesses of this game engine.
 

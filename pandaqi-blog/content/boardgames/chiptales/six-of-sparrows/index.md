@@ -9,7 +9,7 @@ Welcome to the devlog for my game called [Six of Sparrows](https://pandaqi.com/c
 
 It will be a short one, as the game was developed rather quickly and considered more of a "mini game" in-between bigger game projects. Nevertheless, the game turned out more than good enough, otherwise you would've never even known of its existence ;)
 
-You can also check out the (very brief) devlog for [Bidding Blocks](/blog/boardgames/bidding-blocks/) that talks more about the original idea that spawned this game as a sort of "spin-off" or "twin game".
+You can also check out the (very brief) devlog for [Bidding Blocks](/boardgames/bidding-blocks/) that talks more about the original idea that spawned this game as a sort of "spin-off" or "twin game".
 
 ## What's the idea?
 

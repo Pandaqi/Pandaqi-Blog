@@ -12,7 +12,7 @@ This article will explain the process behind the creation, the problems I faced,
 ## What's the idea?
 I'm always looking for ways to make games even simpler and more accessible. 
 
-Recently, I had several ideas for this. ([Magnetmen](https://pandaqi.com/blog/boardgames/magnetmen/) being another one that'll probably have released before this one.)
+Recently, I had several ideas for this. ([Magnetmen](https://blog.pandaqi.com/boardgames/magnetmen/) being another one that'll probably have released before this one.)
 
 This was the "second best idea" I had, in my eyes. 
 

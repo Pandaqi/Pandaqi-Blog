@@ -170,7 +170,7 @@ As stated at the start, I eventually decided to split this devlog into _smaller 
 
 I recommend reading this one, though, as I figured out the _shared Naivigation rules/material_ while developing this first game. It was the "guinea pig" for Naivigation, so to speak, so many parts are only explained in that devlog.
 
-Click the link to read the (short) devlog for this game: [Swerving Spaceships](/blog/naivigation/visit/swerving-spaceships).
+Click the link to read the (short) devlog for this game: [Swerving Spaceships](/naivigation/visit/swerving-spaceships).
 
 ## After finishing the first Naivigation game
 
@@ -443,13 +443,13 @@ Alright! I've updated the Naivigation core to be as good as it can be, which all
 
 The one where you control an airplane together. (Or ... multiple airplanes flying dangerously close to each other in the same air zone.)
 
-Click the link to read the (short) devlog for this game: [Frightening Flights](/blog/naivigation/visit/frightening-flights).
+Click the link to read the (short) devlog for this game: [Frightening Flights](/naivigation/visit/frightening-flights).
 
 ## Singing Sails
 
 The one where you control a ship together.
 
-Click the link to read the (short) devlog for this game: [Singing Sails](/blog/naivigation/visit/singing-sails).
+Click the link to read the (short) devlog for this game: [Singing Sails](/naivigation/visit/singing-sails).
 
 ## The Road Network Problem
 
@@ -490,13 +490,13 @@ Once I'd figured that out, I could go ahead and make the final two "major Naivig
 
 The one where you control a car together.
 
-Click the link to read the (short) devlog for this game: [Crashing Cars](/blog/naivigation/visit/crashing-cars/).
+Click the link to read the (short) devlog for this game: [Crashing Cars](/naivigation/visit/crashing-cars/).
 
 ## Troublesome Trains
 
 The one where you control multiple trains together.
 
-Click the link to read the (short) devlog for this game: [Troublesome Trains](/blog/naivigation/visit/troublesome-trains/).
+Click the link to read the (short) devlog for this game: [Troublesome Trains](/naivigation/visit/troublesome-trains/).
 
 ## Intermezzo!
 

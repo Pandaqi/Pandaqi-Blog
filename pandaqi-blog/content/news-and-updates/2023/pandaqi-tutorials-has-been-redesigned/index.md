@@ -289,7 +289,7 @@ The websites don't match exactly. That's not needed. And I wasn't looking for a 
 
 ## 6. Conclusion
 
-And that's how Pandaqi Tutorials was remade in Hugo. And now it exists proudly on [this website](https://pandaqi.com/tutorials/), together with the [Pandaqi game studio](https://pandaqi.com), and the [Pandaqi blog](https://pandaqi.com/blog/)
+And that's how Pandaqi Tutorials was remade in Hugo. And now it exists proudly on [this website](https://tutorials.pandaqi.com/), together with the [Pandaqi game studio](https://pandaqi.com), and the [Pandaqi blog](https://blog.pandaqi.com/)
 
 Most time was spent ...
 

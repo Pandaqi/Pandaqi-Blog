@@ -36,12 +36,12 @@
 			{{- $hasCustomImage = true -}}
 		{{- else -}}
 			{{- $contentPath := "" -}}
-			{{- if hasPrefix . "/blog/" -}}
-				{{- $contentPath = path.Join "content" (replace . "/blog/" "") -}}
+			{{- if hasPrefix . "/" -}}
+				{{- $contentPath = path.Join "content" (replace . "/" "") -}}
 			{{- else if hasPrefix . "/" -}}
 				{{- $contentPath = path.Join "content" (strings.TrimPrefix "/" .) -}}
 			{{- else -}}
-				{{- $contentPath = path.Join "content" (replace $.RelPermalink "/blog/" "") . -}}
+				{{- $contentPath = path.Join "content" (replace $.RelPermalink "/" "") . -}}
 			{{- end -}}
 			{{- $info := partialCached "image-info.html" $contentPath $contentPath -}}
 			{{- if $info.exists -}}

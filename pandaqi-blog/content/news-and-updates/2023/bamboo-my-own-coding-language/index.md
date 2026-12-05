@@ -7,7 +7,7 @@ thumbnail_media: "pq_bamboo-header.webp"
 
 Bamboo is my own lightweight scripting language. This article is about the whole process of creation, from start to finish. If you want to use it, read the [documentation](../bamboo-docs/).
 
-I created it for my tutorial website ([Pandaqi Tutorials](https://pandaqi.com/tutorials)). 
+I created it for my tutorial website ([Pandaqi Tutorials](https://tutorials.pandaqi.com)). 
 
 Why? Because I needed a language for my interactive examples. One that was so _simple_ and _small_ that even those without any coding knowledge could follow. One that didn't require you to know a specific language before you're able to follow the tutorial. One that reads like simple English sentences.
 

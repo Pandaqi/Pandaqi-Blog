@@ -17,7 +17,7 @@ _This article was written in June of 2024, using Phaser 3.80._
 
 ## Why did I try it?
 
-You can read the start of my [Defold engine](/blog/reviews-and-thoughts/my-thoughts-on-defold-engine) for the normal to silly reasons for trying lots of different web/mobile based game engines.
+You can read the start of my [Defold engine](/reviews-and-thoughts/my-thoughts-on-defold-engine) for the normal to silly reasons for trying lots of different web/mobile based game engines.
 
 In short: to try something new, to keep very small builds, to revitalize my AdMob account with ad-supported mobile games.
 
@@ -189,6 +189,6 @@ I remember hours debugging stupid bugs on my old games (even Phaser 2 back then)
 A hidden advantage of this system is that you can create your own library of utilities and re-use them in all Phaser games easily. Because it'd just be a bunch of TypeScript files that you can include wherever needed. For example, I often have random generation in my games, so I have some utility functions for balanced generation of numbers/options/locations inside my `Pandaqi Phaser` library.
 {{% /remark %}}
 
-For me and my smallest game ideas, Phaser feels like the best engine out of all that I tried. And I tried a lot: [Defold](/blog/reviews-and-thoughts/my-thoughts-on-defold-engine/), [Solar2D](/blog/reviews-and-thoughts/my-review-of-solar2d-game-engine/), Love2D, Gideros, Unity, [Godot](/blog/reviews-and-thoughts/my-thoughts-on-godot-engine/).
+For me and my smallest game ideas, Phaser feels like the best engine out of all that I tried. And I tried a lot: [Defold](/reviews-and-thoughts/my-thoughts-on-defold-engine/), [Solar2D](/reviews-and-thoughts/my-review-of-solar2d-game-engine/), Love2D, Gideros, Unity, [Godot](/reviews-and-thoughts/my-thoughts-on-godot-engine/).
 
 Those were my thoughts for now.

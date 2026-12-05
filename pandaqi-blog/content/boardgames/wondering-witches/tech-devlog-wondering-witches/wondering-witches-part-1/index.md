@@ -35,7 +35,7 @@ I learned along the way (whenever necessary).
 
 *Remark:* I also wrote a more general devlog about the game design
 process. It's rather long, but if you are interested in boardgames or
-game design, I'm sure you'll find it interesting: [Devlog Wondering Witches](/blog/boardgames/wondering-witches/devlog-wondering-witches)
+game design, I'm sure you'll find it interesting: [Devlog Wondering Witches](/boardgames/wondering-witches/devlog-wondering-witches)
 
 *Remark:* of course, the explanations and code samples here are only a
 small simplified fraction of the full code. You can visit the website

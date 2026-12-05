@@ -9,7 +9,7 @@ Welcome to the devlog for my Naivigation game [Swerving Spaceships](https://pand
 
 It will be short and only talk about _that specific game_. However, because it was the _very first Naivigation game_, it also lead to many insights and developments for the Naivigation project as a whole. So it has a few paragraphs on realizations and changes you might recognize as the core Naivigation rules today. 
 
-You can also read the overall, general devlog about the project here: [Naivigation](/blog/naivigation/project/).
+You can also read the overall, general devlog about the project here: [Naivigation](/naivigation/project/).
 
 ## What's the idea?
 

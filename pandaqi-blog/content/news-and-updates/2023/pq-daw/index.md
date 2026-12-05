@@ -9,9 +9,9 @@ PQ_DAW ( = Pandaqi DAW) is a small, limited web implementation of a "Digital Aud
 
 You can find it [on GitHub](https://github.com/pandaqi/pq-daw).
 
-I created it to add interactive examples to my free [Music Mixing](https://pandaqi.com/tutorials/audio/music-mixing/) guide. 
+I created it to add interactive examples to my free [Music Mixing](https://tutorials.pandaqi.com/audio/music-mixing/) guide. 
 
-In the future, it might be used in more guides on [Pandaqi Tutorials](https://pandaqi.com/tutorials). Because, well, I went a bit overboard and turned it into much more than just small example.
+In the future, it might be used in more guides on [Pandaqi Tutorials](https://tutorials.pandaqi.com). Because, well, I went a bit overboard and turned it into much more than just small example.
 
 ![An example of what the DAW looks like](pq_daw-header2.webp)
 

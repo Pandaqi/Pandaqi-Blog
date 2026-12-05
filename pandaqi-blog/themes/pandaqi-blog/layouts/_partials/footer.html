@@ -4,7 +4,7 @@
 		<h3>More Pandaqi</h3>
 		<p>
 			You could <a href="https://pandaqi.com">visit the game studio</a>. 
-			Or my <a href="https://pandaqi.com/tutorials/">free tutorial website</a>.
+			Or my <a href="https://tutorials.pandaqi.com/">free tutorial website</a>.
 			Or my <a href="https://thewaywardmelody.com">large online store</a> that allows downloading or buying everything I ever made.
 		</p>
 
@@ -37,7 +37,7 @@
 					<li>
 						{{ $href := .URL | relURL }}
 						{{ $content := .Name }}
-						{{ $page_url := replace (printf "%s_index.md" $href) "/blog/" "/" }}
+						{{ $page_url := replace (printf "%s_index.md" $href) "/" "/" }}
 						{{ $page := $context.Site.GetPage $page_url }}
 						<a href="{{ $href }}">
 							{{ $content }}

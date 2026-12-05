@@ -253,7 +253,7 @@ _If you have any feedback or want to see other engines reviewed_, let me know. T
 
 So that's it!
 
-I hope you've enjoyed this review, maybe learned something from it, and know whether Solar2D is (or is not) a game engine for you. If you're still unconvinced, please read the compilation of _success_ and _horror stories_ in this article: [Solar2D Engine - Real life stories](https://pandaqi.com/blog/reviews-and-thoughts/solar2d-success-and-horror-stories/)
+I hope you've enjoyed this review, maybe learned something from it, and know whether Solar2D is (or is not) a game engine for you. If you're still unconvinced, please read the compilation of _success_ and _horror stories_ in this article: [Solar2D Engine - Real life stories](https://blog.pandaqi.com/reviews-and-thoughts/solar2d-success-and-horror-stories/)
 
 Until the next time,
 

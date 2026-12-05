@@ -7,7 +7,7 @@ thumbnail_media: "the_game_of_dilemmas_header.webp"
 
 Welcome to the devlog for [The Game of Dilemmas](https://pandaqi.com/the-game-of-dilemmas/).
 
-This will be an incredibly short devlog, because this game was basically born while making [The Game of Happiness](https://pandaqi.com/blog/boardgames/the-game-of-happiness/). You can literally read about the moment I realized this might be a good game. They were developed in tandem for mostly the same reasons.
+This will be an incredibly short devlog, because this game was basically born while making [The Game of Happiness](https://blog.pandaqi.com/boardgames/the-game-of-happiness/). You can literally read about the moment I realized this might be a good game. They were developed in tandem for mostly the same reasons.
 
 The devlog below will only mention the specific tasks for this project that I had to do from scratch.
 

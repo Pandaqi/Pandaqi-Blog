@@ -936,4 +936,4 @@ completely different and separate.
 
 As such, the second approach (the *active* one, where you *actively*
 change the game state to match certain hints/wishes), has its own
-article: [Deduction Boardgames (Part 2; Active)](/blog/tutorials/deduction-boardgames-part-2-active/)
+article: [Deduction Boardgames (Part 2; Active)](/tutorials/deduction-boardgames-part-2-active/)

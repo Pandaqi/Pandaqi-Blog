@@ -7,7 +7,7 @@ thumbnail_media: "crashing-cars-header.webp"
 
 Welcome to the devlog for my Naivigation game [Crashing Cars](https://pandaqi.com/naivigation/visit/crashing-cars/). 
 
-It will be short and only talk about _that specific game_. Read the overall, general devlog about the project here: [Naivigation](/blog/naivigation/project/).
+It will be short and only talk about _that specific game_. Read the overall, general devlog about the project here: [Naivigation](/naivigation/project/).
 
 ## What's the idea?
 

@@ -5,7 +5,7 @@ title: 'How to create AI opponents - Part 2 (Machine Learning)'
 
 Welcome to part 2 in this tutorial series on creating AI opponents for your games!
 
-In the first part ([How to create AI Opponents - Part 1](https://pandaqi.com/blog/tutorials/how-to-create-ai-opponents-part-1/)), we talked about Heuristic AI. Using rules of thumb, estimates, formulas that are somewhat correct to teach a computer to play a game. It works fine, especially for arcade games, but there are obvious issues.
+In the first part ([How to create AI Opponents - Part 1](https://blog.pandaqi.com/tutorials/how-to-create-ai-opponents-part-1/)), we talked about Heuristic AI. Using rules of thumb, estimates, formulas that are somewhat correct to teach a computer to play a game. It works fine, especially for arcade games, but there are obvious issues.
 
 In this article we'll look at _Machine Learning_, and more specifically _Neural Networks_ (and evolutionary algorithms), to train AI opponents to portray extremely complex and intelligent behaviour!
 

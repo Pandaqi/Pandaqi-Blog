@@ -25,7 +25,7 @@ Below is an overview of the Bamboo "grammar", with technical details left out.
 
 ## Why?
 
-I built this for my tutorials on [Pandaqi Tutorials](https://pandaqi.com/tutorials/programming/learn-to-code). The parser is, therefore, three things in one:
+I built this for my tutorials on [Pandaqi Tutorials](https://tutorials.pandaqi.com/programming/learn-to-code). The parser is, therefore, three things in one:
 
 * An interpreter
 * An executer

@@ -188,7 +188,7 @@ This felt more immediate, simpler. There's a smaller chance of being completely 
 
 I might be wrong on this---this version might end up harder to play/learn---but it felt like my initial rules would work really well.
 
-**I ended up creating an entirely different game out of this.** Go read that other [devlog](https://pandaqi.com/blog/boardgames/bodyguard) if you're interested in how this continued.
+**I ended up creating an entirely different game out of this.** Go read that other [devlog](https://blog.pandaqi.com/boardgames/bodyguard) if you're interested in how this continued.
 
 Suffice it to say that I worked on defining this other idea and working out the kinks, before I returned to Cookie Smasher. Because I'd "split" the idea into two distinct parts, it was easier to see the correct style and direction for both games.
 

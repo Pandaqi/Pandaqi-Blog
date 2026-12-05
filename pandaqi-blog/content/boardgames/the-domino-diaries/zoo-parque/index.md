@@ -246,7 +246,7 @@ While making the images for the rulebook, some time later, I was already able to
 
 For example,
 
-* By finishing the game [Theme Parque](/blog/the-domino-diaries/theme-parque/), I figured out better rules for when the game should end. I simply copied those to Zoo Parque. (It's a long story; I'd suggest reading the end of the devlog for that game.)
+* By finishing the game [Theme Parque](/the-domino-diaries/theme-parque/), I figured out better rules for when the game should end. I simply copied those to Zoo Parque. (It's a long story; I'd suggest reading the end of the devlog for that game.)
 * I improved the feeding phase by making the player who triggered it the _exception_. (Otherwise, you'd often be punished more than rewarded for finishing an exhibit.)
 * Scoring was simplified: instead of counting the "biggest area", just count which terrain appears "most often".
 * Some things were renamed to shorter + more consistent terms.

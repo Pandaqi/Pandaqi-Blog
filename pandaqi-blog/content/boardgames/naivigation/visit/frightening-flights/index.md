@@ -7,7 +7,7 @@ thumbnail_media: "frightening-flights-header.webp"
 
 Welcome to the devlog for my Naivigation game [Frightening Flights](https://pandaqi.com/naivigation/visit/frightening-flights/). 
 
-It will be short and only talk about _that specific game_. Read the overall, general devlog about the project here: [Naivigation](/blog/naivigation/project/).
+It will be short and only talk about _that specific game_. Read the overall, general devlog about the project here: [Naivigation](/naivigation/project/).
 
 Working on this version, I wrote down that this might work just as well as a "first introduction" to Naivigation. It's perhaps even simpler than the Spaceships version, but maybe with a less enticing theme. (In general, people think spaceships are cooler than a regular airplane :p)
 

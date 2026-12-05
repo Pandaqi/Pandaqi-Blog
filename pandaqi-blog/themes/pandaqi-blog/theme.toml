@@ -1,6 +1,6 @@
 name = "Pandaqi Blog"
 description = "A blog about game development and maybe more."
-homepage = "https://pandaqi.com/blog/"
+homepage = "https://blog.pandaqi.com/"
 tags = ["blog", "game dev", "game", "tutorial", "game development"]
 features = ["blog"]
 

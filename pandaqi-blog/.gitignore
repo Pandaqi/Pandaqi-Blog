@@ -1,0 +1,4 @@
+# Hugo writes these on every build; Cloudflare Pages builds its own copy.
+public/
+resources/
+.hugo_build.lock

@@ -23,7 +23,7 @@ And so I went for it.
 
 _This article details the entire process of getting [my first game on Steam](https://store.steampowered.com/app/4744020/Super_Sub_World_Cup/), from start to finish, knowing absolutely nothing when I started. Hopefully it's interesting to read, both my mistakes and my good choices. At the same time, there is simply no alternative to just making your own mistakes and learning how all this works yourself (in practice)._
 
-_Also, I wrote a [separate devlog about the game's creation](https://pandaqi.com/blog/videogames/commercial-releases/super-sub-franchise/super-sub-world-cup/). I only mention the major steps I took in the timeline when it makes sense for the story, but without any further details or explanation. It's not about the game in this article, it's about the journey to getting "the product" on Steam!_
+_Also, I wrote a [separate devlog about the game's creation](https://blog.pandaqi.com/videogames/commercial-releases/super-sub-franchise/super-sub-world-cup/). I only mention the major steps I took in the timeline when it makes sense for the story, but without any further details or explanation. It's not about the game in this article, it's about the journey to getting "the product" on Steam!_
 
 ## Getting An Account
 

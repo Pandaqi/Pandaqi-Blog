@@ -7,7 +7,7 @@ emoji: "🏖️"
 
 Welcome to another devlog!
 
-This time, we'll talk about the process behind [Company of the Tackling Tourists](https://pandaqi.com/blog/videogames/commercial-releases/company-of-the-tackling-tourists/), the game with the longest name (among all my projects) to date.
+This time, we'll talk about the process behind [Company of the Tackling Tourists](https://blog.pandaqi.com/videogames/commercial-releases/company-of-the-tackling-tourists/), the game with the longest name (among all my projects) to date.
 
 It's a bit of a special one, because it was born out of some realizations I had about game development (which I think are really valuable), and development started right after a night *in which I didn't sleep at all*.
 
