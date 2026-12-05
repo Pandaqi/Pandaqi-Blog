@@ -2,10 +2,10 @@
 title: "Photomone: Antsassins"
 date: 2023-09-21
 emoji: "🐜"
-thumbnail_media: "photomone_antsassins_header.webp"
+thumbnail_media: "photomone-antsassins-header.webp"
 ---
 
-Welcome to my devlog for the game [Photomone: Antsassins](/photomone-games/draw/photomone-antsassins). As expected, it's part of the [Photomone Games](/photomone-games/) project.
+Welcome to my devlog for the game [Photomone: Antsassins](https://pandaqi.com/photomone-games/draw/photomone-antsassins). As expected, it's part of the [Photomone Games](https://pandaqi.com/photomone-games/) project.
 
 While developing that game, I invented some "expansions", that quickly turned into completely separate ideas that should just be separate games. This was the first of them.
 
@@ -199,11 +199,11 @@ Similarly, I actually _prefer_ STARTING a shape on a dot that's already used. Be
 With that, we finally start getting tiles with shapes you _could_ describe. But it's still only a fraction of all the tiles.
 
 {{% image-gallery %}}
-![](photomone_nice_tile_1.webp)
-![](photomone_nice_tile_2.webp)
-![](photomone_nice_tile_3.webp)
-![](photomone_nice_tile_4.webp)
-![](photomone_nice_tile_5.webp)
+![](photomone-nice-tile-1.webp)
+![](photomone-nice-tile-2.webp)
+![](photomone-nice-tile-3.webp)
+![](photomone-nice-tile-4.webp)
+![](photomone-nice-tile-5.webp)
 {{% /image-gallery %}}
 
 ### "Massaging" tiles much, much further
@@ -225,14 +225,6 @@ I also tried different resolutions. Both 4 and 8 work. (The sides of the hexagon
 
 Eh, it doesn't really change much. Disappointing. Let's quickly continue. (There's a loooot of devlog to go, with many different versions, scrapping old ideas and trying new ones.)
 
-{{% image-gallery %}}
-![](photomone_nice_tile_6.webp)
-![](photomone_nice_tile_7.webp)
-![](photomone_nice_tile_8.webp)
-![](photomone_nice_tile_9.webp)
-![](photomone_nice_tile_10.webp)
-{{% /image-gallery %}}
-
 ## Code cards
 
 The hardest part was making these _look good_ :p
@@ -253,7 +245,7 @@ To make it look good, I ...
 * Showed the starting team around the edges. (This is more for decoration than functionality. Just showing the starting team _once_ would be enough. But showing it 4 times, and with both triangles and a line, just makes the card look more polished.)
 * Used a _pattern_ to fill the tiles. (This also helps read them more easily, especially for colorblind players.)
 
-![](photomone_antsassins_code_cards_v1.webp)
+![](photomone-antsassins-code-cards-v1.webp)
 
 ## Tokens
 
@@ -300,7 +292,7 @@ The "add" token reuses the "random walk" code for creating the tiles. But becaus
 
 Bringing it all together, the tokens looked like this.
 
-![](photomone_antsassins_tokens_v1.webp)
+![](photomone-antsassins-tokens-v1.webp)
 
 ## Towards a finished game
 
@@ -312,8 +304,8 @@ As such, I think this is the quickest I've ever gone from "start of an idea" to 
 
 (The "massaging" of the tiles I explained in detail above, was far from done at this point, so I just printed the older, rough version of the tiles.)
 
-![Image of first playtest, square board, just started](antsassins_playtest_v1.webp)
-![Image of first playtest, square board, game over](antsassins_playtest_v1-2.webp)
+![Image of first playtest, square board, just started](antsassins-playtest-v1.webp)
+![Image of first playtest, square board, game over](antsassins-playtest-v1-2.webp)
 
 ### The first tests
 
@@ -393,7 +385,7 @@ It loads the randomly generated tiles into a grid. I can drag-and-drop tiles to 
 
 In other words, it allows me to modify the game at will, as if I were moving around physical tiles.
 
-![](photomone_antsassins_v2_dragndrop.webp)
+![](photomone-antsassins-v2-dragndrop.webp)
 
 And in doing so ... I realized it was still too hard. Even when I had _total control_ over the board (modifying it as I pleased, as often as I wanted), it was near impossible to identify shapes and find words to "connect" multiple tiles. You _can_ do it. It sometimes _does_ produce fun and creative results. But not consistently enough---far from it---to make this a solid game.
 
@@ -424,7 +416,7 @@ To pick the right points, we check the grid position of the neighbors.
 * For a triangle, each point needs distance 1 to the original point. (So |x-x1|+|y-y1| = 1)
 * For a rectangle, the furthest point (the third one) has distance 2 to the original point.
 
-![](photomone_antsassins_v2_final_tiles.webp)
+![](photomone-antsassins-v2-final-tiles.webp)
 
 Yeah ... that's not much better. Sure, there are more unique shapes and you can see more varied objects into it. But it's _really_ messy, overwhelming, and just not good enough.
 
@@ -458,9 +450,9 @@ Let's try it.
 
 It is ... better? It looks less chaotic, and I can actually assemble some meaningful shapes. The hexagons look a little more organic and less "blocky" than rectangles.
 
-![](photomone_antsassins_v3_mosaic_start.webp)
+![](photomone-antsassins-v3-mosaic-start.webp)
 
-![](photomone_antsassins_v3_mosaic_start_hexagon.webp)
+![](photomone-antsassins-v3-mosaic-start-hexagon.webp)
 
 The colors are awful though: a mosaic like this would be better with a unified color scheme with only 2 or 3 soft colors. Slight variations, as if the mosaic is "weathered", would help too. (I left in the same colors as before, and now I've (re)learned that good colors for _lines_ isn't the same as good colors for _filled shapes_.)
 
@@ -468,9 +460,9 @@ Or two highly contrasting colors, so you get one clear foreground, and the rest 
 
 Additionally, let's merge some triangles into bigger rectangles, or replace them with a circle.
 
-![](photomone_antsassins_v3_mosaic_progress.webp)
+![](photomone-antsassins-v3-mosaic-progress.webp)
 
-![](photomone_antsassins_v3_mosaic_progress_hexagon.webp)
+![](photomone-antsassins-v3-mosaic-progress-hexagon.webp)
 
 It's still not ideal. I'm not sure if this game idea is even feasible anymore :(
 
@@ -494,7 +486,7 @@ To make the change, I had to ...
 
 By controlling how much we "mess up" the grid, we control how chaotic or different the mosaic shapes become. (I noticed that a tiny value makes the tiles almost ... cute. The cells are a bit wonky, but mostly identical. Higher values create huge differences, which you'll see in the image below.)
 
-![](photomone_antsassins_v4_delaunay.webp)
+![](photomone-antsassins-v4-delaunay.webp)
 
 This might just work! The varying shapes make this _much_ prettier, more organic, and most of all: varied. In the screenshot above (the first one after I had this working), I can easily give names to certain shapes. 
 
@@ -557,7 +549,7 @@ It's a small change on the technical level
 * Only use the middle or corner edge points as connections (so that most tiles will connect)
 * Ramp up the resolution: with the messed-up grid and Photomone style, we can handle way more points and lines
 
-![](photomone_antsassins_photomone_visualization.webp)
+![](photomone-antsassins-photomone-visualization.webp)
 
 {{% remark %}}
 With the growing number of ways to draw the tiles, I knew I needed some better code. So, I broke the huge `Tile` class into a smaller one that accepts a `TileVisualizer`. That one actually calculates and draws the unique bits, which means I merely have to write a new Visualizer for each style and plug that in when selected by the user.
@@ -576,7 +568,7 @@ Technically, this means
 * When done, I have a big table with values between 0 and 1, indicating how much of a cloud each pixel is. (Some parts will be fully empty, others fully white, and most some transparent area in-between.)
 * I visualize this by simply drawing rectangles for each pixel at that intensity.
 
-![](photomone_antsassins_cloud_visualization.webp)
+![](photomone-antsassins-cloud-visualization.webp)
 
 ### New code cards
 

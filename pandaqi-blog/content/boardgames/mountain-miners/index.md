@@ -2,7 +2,7 @@
 title: "Mountain Miners"
 date: 2024-11-12
 emoji: "⛏️"
-thumbnail_media: "mountain_miners_header.webp"
+thumbnail_media: "mountain-miners-header.webp"
 ---
 
 Welcome to the devlog for [Mountain Miners](https://pandaqi.com/mountain-miners/).
@@ -20,7 +20,7 @@ Now comes the main rule of the game:
 
 I'll show the sketch I did; it's much easier to see it that way.
 
-![Initial sketches for the idea I made just after having it.](mountain_miners_idea_sketches.webp)
+![Initial sketches for the idea I made just after having it.](mountain-miners-idea-sketches.webp)
 
 In other words, you are constantly taking a tile from the top of a mountain. But the arrow tile rotates around to constantly change where that top actually is.
 
@@ -123,9 +123,9 @@ So the general icons are somewhat generic and abstract. I tried to make it a lit
 
 I wrote the generator for the material. It's just square tiles with one big icon placed in the center. (And a slight modification for the expansion that adds a different icon to different corners.)
 
-![Final material example of base game](mountain_miners_final_material_base.webp)
+![Final material example of base game](mountain-miners-final-material-base.webp)
 
-![Final material example of expansions, particularly Gemshards that adds multi-icon tiles.](mountain_miners_final_material_expansions.webp)
+![Final material example of expansions, particularly Gemshards that adds multi-icon tiles.](mountain-miners-final-material-expansions.webp)
 
 Then I forgot to update this devlog for a while, which means we will now skip to my notes on playtesting with new players and proper material!
 

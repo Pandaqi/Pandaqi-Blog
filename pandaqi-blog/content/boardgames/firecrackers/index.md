@@ -2,7 +2,7 @@
 title: "Firecrackers"
 date: 2024-12-12
 emoji: "🎆"
-thumbnail_media: "firecrackers_header.webp"
+thumbnail_media: "firecrackers-header.webp"
 ---
 
 Welcome to the devlog for [Firecrackers](https://pandaqi.com/firecrackers/).
@@ -237,7 +237,7 @@ I usually start with fonts. A huge part of any project has text of some kind (su
 
 Below is an image of different fonts (both for headings / numbers and for the body text) I'm trying out, as well as some sketches for card layouts to see how they look.
 
-![Possible fonts and layout designs.](firecrackers_font_selection.webp)
+![Possible fonts and layout designs.](firecrackers-font-selection.webp)
 
 In the end, the font Neuton was ideal for the body.
 * Readable (a nice thick serif font)
@@ -308,7 +308,7 @@ Such a stark contrast usually doesn't look that polished, which is why I introdu
 
 Below is a quick screenshot of the 1-cards of all sets.
 
-![In-progress screenshot of the generator output. (I always add debug options to only create 1 card per type while developing, to save myself loads of time.)](firecrackers_in_progress.webp)
+![In-progress screenshot of the generator output. (I always add debug options to only create 1 card per type while developing, to save myself loads of time.)](firecrackers-in-progress.webp)
 
 ### No wait, coins are confusing
 The coins I'd generated looked fine, but they were _bright yellow_ (as golden coins tend to be). This made them hard to read against the mid and light backgrounds.
@@ -330,9 +330,9 @@ I wanted to make sure this distinction was obvious. That's why I added a little 
 ## Playtesting & Finishing
 Below is an image of the final PDF I used for printing, cutting and then testing the game.
 
-![One page of "black cards".](firecrackers_material_1.webp)
+![One page of "black cards".](firecrackers-material-1.webp)
 
-![One page of cards from one particular color. (The one my test players liked the most.)](firecrackers_material_2.webp)
+![One page of cards from one particular color. (The one my test players liked the most.)](firecrackers-material-2.webp)
 
 When New Year's Eve came around, I was able to test the game with the whole family---quite a large group of people, though they default to teaming up when testing my games---and see if it's as good as I imagined.
 

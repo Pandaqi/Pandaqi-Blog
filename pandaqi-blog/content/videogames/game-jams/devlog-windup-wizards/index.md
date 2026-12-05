@@ -1,6 +1,6 @@
 ---
 title: 'Windup Wizards'
-thumbnail_media: windup_wizards_header.webp
+thumbnail_media: windup-wizards-header.webp
 tags: ["devlog", "technical devlog", "jam"]
 date: 2022-01-05 14:00:00
 emoji: "🐰"

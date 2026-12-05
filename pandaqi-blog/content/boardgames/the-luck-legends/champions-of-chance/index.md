@@ -2,7 +2,7 @@
 title: "Champions of Chance"
 date: 2025-11-26
 emoji: "🎲"
-thumbnail_media: "champions_of_chance_header.webp"
+thumbnail_media: "champions-of-chance-header.webp"
 ---
 
 Welcome to the devlog for my game called [Champions of Chance](https://pandaqi.com/the-luck-legends/roll/champions-of-chance/). It's part of the Luck Legends series, so visit that general devlog for a high-overview of every game and what the project is. This devlog will (briefly!) discuss the process and other interesting stories for this particular game.
@@ -63,7 +63,7 @@ That was the most important requirement, of course: having legible numbers you w
 
 For such a simple game, I decided on something extremely clean and minimalist. Use _color_ as well---a unique color per number---to help recognize what you rolled even faster.
 
-![The biggest issue here was the special action text. It was unreadable/messy over the background lines, so I had to make a completely alternate line pattern with a HOLE so the text would neatly slot in there.](champions_of_chance_sketches.webp)
+![The biggest issue here was the special action text. It was unreadable/messy over the background lines, so I had to make a completely alternate line pattern with a HOLE so the text would neatly slot in there.](champions-of-chance-sketches.webp)
 
 ### Expansions?
 
@@ -99,7 +99,7 @@ There's not much more to say here. I did what I set out to do, the game is just 
 
 To add some more meat to this devlog, here's an image of the final material PDF :p
 
-![I chose to take a screenshot of the actions with powers to give you a full overview of all the cards in one image. Those actions are not in the base game; that's just numbers.](champions_final.webp)
+![I chose to take a screenshot of the actions with powers to give you a full overview of all the cards in one image. Those actions are not in the base game; that's just numbers.](champions-final.webp)
 
 ### Rulebook / Simulation
 

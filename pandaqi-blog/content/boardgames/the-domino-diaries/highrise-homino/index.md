@@ -2,7 +2,7 @@
 title: "Highrise Homino"
 date: 2025-06-26
 emoji: "🏨"
-thumbnail_media: "highrise_homino_header.webp"
+thumbnail_media: "highrise-homino-header.webp"
 ---
 
 Welcome to the devlog ("developer diary") for my game [Highrise Homino](https://pandaqi.com/the-domino-diaries/place/highrise-homino/)
@@ -200,15 +200,15 @@ I still jumped between top-down view and side view. In top-down, you're simply v
 
 Below are some first sketches to get close to the right style, and to see how it would all combine on a single domino tile.
 
-![Some initial sketches, test dominoes, comments around it by me.](highrise_homino_sketches_v1.webp)
+![Some initial sketches, test dominoes, comments around it by me.](highrise-homino-sketches-v1.webp)
 
 Then I simply implemented this, combined it with the generation code, and we suddenly have finished PDFs with the game material!
 
 Below is a screenshot of that.
 
-![This is slightly less than half the total room tiles in the base game, as I've planned it now.](highrise_final_material_1.webp)
+![This is slightly less than half the total room tiles in the base game, as I've planned it now.](highrise-final-material-1.webp)
 
-![This is almost all the tenants, grouped by 1, 2, or 3 wishes. Notice how this sorting isn't perfect because some tenants have MERGED identical wishes.](highrise_final_material_2.webp)
+![This is almost all the tenants, grouped by 1, 2, or 3 wishes. Notice how this sorting isn't perfect because some tenants have MERGED identical wishes.](highrise-final-material-2.webp)
 
 ### Final Tweaks & Improvements
 
@@ -237,7 +237,7 @@ I'm quite sure the base game will be fine, but I am quite uncertain about the ex
 
 So far, the sketch below is all I have for a "cooperative" expansion where you collectively have to meet goals or ward off threats.
 
-![Extremely simple, just couldn't find anything else to add, nor did I think more decoration/content/rules were actually needed.](highrise_homino_sketches_goal_cards.webp)
+![Extremely simple, just couldn't find anything else to add, nor did I think more decoration/content/rules were actually needed.](highrise-homino-sketches-goal-cards.webp)
 
 I'm also not sure about the graphics. I wanted to do something very abstract and simple, but ended up straying towards some sort of middle ground. And usually, that's a bad thing. In the future, I want to retry the entire style but with lots more white space and much softer/lighter colors. (Like an _actual_ pencil drawing of a floor plan on white paper.)
 

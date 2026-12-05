@@ -2,7 +2,7 @@
 title: "The Game of Dilemmas"
 date: 2024-12-26
 emoji: "🤨"
-thumbnail_media: "the_game_of_dilemmas_header.webp"
+thumbnail_media: "the-game-of-dilemmas-header.webp"
 ---
 
 Welcome to the devlog for [The Game of Dilemmas](https://pandaqi.com/the-game-of-dilemmas/).
@@ -111,7 +111,7 @@ Such as harsh cutoff always looks much better, in my experience, than continuall
 
 And so we get a simple but effective look for the final cards:
 
-![A screenshot of some positive cards from the final material (base pack).](game_of_dilemmas_final_material.webp)
+![A screenshot of some positive cards from the final material (base pack).](game-of-dilemmas-final-material.webp)
 
 ## Conclusion
 

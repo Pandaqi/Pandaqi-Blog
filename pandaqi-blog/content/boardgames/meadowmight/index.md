@@ -2,7 +2,7 @@
 title: "Meadowmight"
 date: 2024-05-26
 emoji: "🐏"
-thumbnail_media: "meadowmight_header.webp"
+thumbnail_media: "meadowmight-header.webp"
 ---
 
 Welcome to the devlog ("developer diary") for my game [Meadowmight](https://pandaqi.com/meadowmight).
@@ -38,7 +38,7 @@ Then I tested it.
 ## Prototype Lessons
 Okay, yes, it _did_ work for the most part. Below is an image (from my phone) of the first test game against myself.
 
-![This is what you get when you try to VERY QUICKLY sketch a boatload of sheep on tiny tiles.](meadowmight_paper_prototype.webp)
+![This is what you get when you try to VERY QUICKLY sketch a boatload of sheep on tiny tiles.](meadowmight-paper-prototype.webp)
 
 But here's what I learned.
 
@@ -137,7 +137,7 @@ It was a lot of work. Still less work than if I had to draw it all myself. (The 
 
 Anyway, here's the end result.
 
-![Tiamo from the future: I can already say that these are NOT the final assets.](meadowmight_assets_perhaps_final.webp)
+![Tiamo from the future: I can already say that these are NOT the final assets.](meadowmight-assets-perhaps-final.webp)
 
 ### Generator
 Then came the time to write the code to generate this material.
@@ -155,7 +155,7 @@ If this game receives expansions or other special tiles, it will only change the
 
 (It seemed logical to add something like a "wolf tile", but I wasn't even sure what it would do, so I ignored any thought of expansions/variants until the base game was done.)
 
-![The "done" obviously comes from my generator feedback, not part of the tiles.](meadowmight_generated_tiles.webp)
+![The "done" obviously comes from my generator feedback, not part of the tiles.](meadowmight-generated-tiles.webp)
 
 ### More polishing
 Seeing all tiles generated (and side by side), I saw some more graphical issues to improve.
@@ -172,7 +172,7 @@ Alright, we tested the game a few times, and ... **it just works?**
 
 Below is an image of one of the final games. (As always, apologies for the lighting and mediocre camera quality.)
 
-![I won this game by just a few points; I was the pink hearts. The only reason yellow (my dad) didn't win, was because we rotated something to cut his huge meadow into two smaller ones in the last rounds.](meadowmight_playtest_final)
+![I won this game by just a few points; I was the pink hearts. The only reason yellow (my dad) didn't win, was because we rotated something to cut his huge meadow into two smaller ones in the last rounds.](meadowmight-playtest-final)
 
 Some rules needed clarification, so I rephrased it in the rules. One image in particular clearly isn't the same style as the others, so I'll have to redo that one.
 

@@ -1,7 +1,7 @@
 ---
 title: "Pumpkin Patrol"
 date: 2024-10-12
-thumbnail_media: "pumpkin_patrol_header.webp"
+thumbnail_media: "pumpkin-patrol-header.webp"
 emoji: "🎃"
 ---
 
@@ -103,7 +103,7 @@ I went to work sketching a possible look, finding a style, telling the computer 
 
 Below is an image of the first sketches, which, due to the time constraint, basically became the final layout.
 
-![Colors were picked pretty haphazardly, and I was lucky to find great fonts within a few minutes.](pumpkin_patrol_sketch_v1.webp)
+![Colors were picked pretty haphazardly, and I was lucky to find great fonts within a few minutes.](pumpkin-patrol-sketch-v1.webp)
 
 While going full steam ahead, however, I _still_ wasn't sure what to actually put onto the cards.
 
@@ -226,7 +226,7 @@ I finetuned the prompt perhaps 10 or 20 times, slowly leading towards the curren
 
 Below is an image from the first set, from within my graphics software. (Contains both characters, decorations and treats.)
 
-![](pumpkin_patrol_graphics_spritesheet.webp)
+![](pumpkin-patrol-graphics-spritesheet.webp)
 
 As always, I had to edit or draw parts myself here and there. I obviously tried to match style and make it all look seamless, but that's really hard when everything has this grainy texture over it. 
 

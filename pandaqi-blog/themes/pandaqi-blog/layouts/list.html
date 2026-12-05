@@ -15,7 +15,12 @@
 		<!-- NOTE: Either use .Paginator.Pages, or .Paginate (<some selector>) -->
 		<!-- The spelling is different, as it's a completely different way of paginating -->
 		<!-- NOTE: Don't use multiple .Paginate calls -->
-		{{ $page_select := (where .Pages "Section" .Section)}}
+		{{ $sections := sort .Sections "Date" "desc" }}
+		{{ if gt (len $sections) 0 }}
+			{{ partial "summary-container" (dict "context" . "pages" $sections) }}
+		{{ end }}
+
+		{{ $page_select := (where .Pages "Section" .Section) }}
 		{{ if .Page.Params.multipart }}
 			{{ $page_select = (where .Pages.Reverse "Section" .Section) }}
 		{{ end }}
@@ -30,8 +35,10 @@
 			{{ $pages = $paginator.Pages }}
 		{{ end }}
 
-		{{ partial "summary-container" (dict "context" . "pages" $pages) }}
+		{{ if gt (len $pages) 0 }}
+			{{ partial "summary-container" (dict "context" . "pages" $pages) }}
 
-		{{ partial "pagination.html" (dict "context" . "type" "list") }}
+			{{ partial "pagination.html" (dict "context" . "type" "list") }}
+		{{ end }}
 	</main>
 {{ end }}

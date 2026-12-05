@@ -2,7 +2,7 @@
 title: "Chaos Contract"
 date: 2025-11-26
 emoji: "😈"
-thumbnail_media: "chaos_contract_header.webp"
+thumbnail_media: "chaos-contract-header.webp"
 ---
 
 Welcome to the devlog for my game [Chaos Contract](https://pandaqi.com/the-luck-legends/roll/chaos-contract/). 
@@ -225,7 +225,7 @@ We have code that generates all cards (base game and expansions), we have our li
 
 Below are my sketches trying to figure out a general style.
 
-![Just off-screen from this screenshot, there's a huge jumble of reference images and textures. At some point, I had a glass texture and aluminum foil in the background.](chaos_contract_sketches.webp)
+![Just off-screen from this screenshot, there's a huge jumble of reference images and textures. At some point, I had a glass texture and aluminum foil in the background.](chaos-contract-sketches.webp)
 
 I got inspired by general "devil"-imagery, such as their tail with a pointy bit at the end. 
 
@@ -265,13 +265,13 @@ I'm not just making things grayscale anymore. When I sketch the original card de
 
 Below are images of the final material. And one from inkfriendly, to illustrate my point.
 
-![Regular base game contracts.](chaos_contract_material_1.webp)
+![Regular base game contracts.](chaos-contract-material-1.webp)
 
-![Regular base game dice cards.](chaos_contract_material_2.webp)
+![Regular base game dice cards.](chaos-contract-material-2.webp)
 
-![Inkfriendly version (black-and-white, small cards) of the dice cards.](chaos_contract_material_3.webp)
+![Inkfriendly version (black-and-white, small cards) of the dice cards.](chaos-contract-material-3.webp)
 
-![Wildcards and Duo Numbers from the expansion.](chaos_contract_material_4.webp)
+![Wildcards and Duo Numbers from the expansion.](chaos-contract-material-4.webp)
 
 {{% remark %}}
 To illustrate my point further: when I showed these designs to someone else (who has seen/tested loads of my games), they said it's the prettiest and most striking design I ever did. While I, the designer, think it's too busy and prefer the black-and-white version! Different tastes, different preferences, I simply try my best with each project.

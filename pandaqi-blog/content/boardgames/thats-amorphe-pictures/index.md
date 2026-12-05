@@ -2,7 +2,7 @@
 title: "That's Amorphe: Pictures"
 date: 2023-04-09
 emoji: "🖌️"
-thumbnail_media: "thats_amorphe_pictures_header.webp"
+thumbnail_media: "thats-amorphe-pictures-header.webp"
 ---
 
 Welcome to my devlog for the game [That's Amorphe: Pictures](https://pandaqi.com/thats-amorphe-pictures).
@@ -306,7 +306,7 @@ In the corners, I added symbols (circle, square, triangle). For colorblind peopl
 
 I wanted to show images for these changes. But I'm an idiot and threw away the old PDFs/screenshots when replacing them with the new version! Instead, I photographed my physical first proof copy, which used the older design. Also a nice chance to show things like this in the real world, instead of just digital images and websites.
 
-![The older look of materials, printed for myself to test the game.](picture_of_old_version_physical.webp)
+![The older look of materials, printed for myself to test the game.](picture-of-old-version-physical.webp)
 
 Besides that, I'm building my library of tools for this and getting faster at using it. Not much else to say about the material generation for this game! It's rather simple and literally re-uses the script from the That's Amorphe generator, just with some parameters added or changed.
 
@@ -320,9 +320,9 @@ Let's see if my feelings---this is going to be an easy fun game---are correct.
 
 Below are all the images from one game. (We played 1 extra round, because people liked it so much, and because the first round felt like a "test round".) As you see, I quickly cut three A4 papers into four, to allow six rounds. Drawing games like this usually work well at that size _and_ it saves a lot of paper and room on the table.
 
-![The front sides of the papers.](amorphe_pictures_playtest_1.webp)
+![The front sides of the papers.](amorphe-pictures-playtest-1.webp)
 
-![The back sides of the papers.](amorphe_pictures_playtest_2.webp)
+![The back sides of the papers.](amorphe-pictures-playtest-2.webp)
 
 {{% remark %}}
 Apologies for the weird lighting. The game ended near midnight and the lamps in that room are old and very ... yellow.

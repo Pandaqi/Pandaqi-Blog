@@ -2,7 +2,7 @@
 title: "Bidding Blocks"
 date: 2026-01-26
 emoji: "🧱"
-thumbnail_media: "bidding_blocks_header.webp"
+thumbnail_media: "bidding-blocks-header.webp"
 ---
 
 Welcome to the devlog for my game called [Bidding Blocks](https://pandaqi.com/bidding-blocks/). 
@@ -102,7 +102,7 @@ The biggest change from a standard deck, really, is that cards _show_ what they 
 
 After some sketches, we get this:
 
-![I always show you the sketches too late, because these are obviously pretty much the final versions. Nevertheless, hope my notes written around it are interesting at least.](bidding_blocks_sketches.webp)
+![I always show you the sketches too late, because these are obviously pretty much the final versions. Nevertheless, hope my notes written around it are interesting at least.](bidding-blocks-sketches.webp)
 
 The game is simple; the cards stay simple. I also don't want to stray too far from a standard deck of cards, so people can just use _that_ if they want.
 
@@ -129,7 +129,7 @@ I called that a finished game.
 
 Here's an image of the final material.
 
-![These screenshots are usually of the smallest size, to save myself ink/paper while printing all these prototypes.](bidding_blocks_final.webp)
+![These screenshots are usually of the smallest size, to save myself ink/paper while printing all these prototypes.](bidding-blocks-final.webp)
 
 ## Conclusion
 

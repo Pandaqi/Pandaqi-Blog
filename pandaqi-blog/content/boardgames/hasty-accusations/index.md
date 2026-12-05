@@ -2,7 +2,7 @@
 title: "Hasty Accusations"
 date: 2025-01-26
 emoji: "🔎"
-thumbnail_media: "hasty_accusations_header.webp"
+thumbnail_media: "hasty-accusations-header.webp"
 ---
 
 Welcome to the devlog for [Hasty Accusations](https://pandaqi.com/hasty-accusations/).
@@ -176,7 +176,7 @@ I struggled the most with placing the two special icons (spyglass yes/no, suspec
 
 So, after a few attempts I simply placed them in the corner of the photograph inside simple textures (with that same grungy paper texture). For such icons, simplicity is key, so I'm fine with the basic version you see in the sketches below.
 
-![Some exploratory sketches/designs to find style and overall layout.](hasty_accusations_card_sketches_v1.webp)
+![Some exploratory sketches/designs to find style and overall layout.](hasty-accusations-card-sketches-v1.webp)
 
 ### Creating the set distribution
 I initially wrote this code in 5 minutes, thinking it was that easy. Until I looked at the results, imagined using that to play a game, and realized I was completely wrong.
@@ -236,7 +236,7 @@ I ended up using the more cartoony style, with thick outlines and semi-detailed 
 * Provided the most consistent results, especially considering the types of icons/characters I needed for this particular game.
 * Is a style that allows large parts to be edited / manually drawn by _me_ more easily.
 
-![Mobile picture of first printed prototype used for playtesting with others.](hasty_prototype_cards.webp)
+![Mobile picture of first printed prototype used for playtesting with others.](hasty-prototype-cards.webp)
 
 ## Playtesting 
 Alright, I tested the game and can report basically the same results from any playtest I do. **The game works, but only after a few crucial tweaks!**

@@ -2,7 +2,7 @@
 title: "Smallseat"
 date: 2024-11-12
 emoji: "👑"
-thumbnail_media: "smallseat_header.webp"
+thumbnail_media: "smallseat-header.webp"
 ---
 
 Welcome to the devlog for my game [Smallseat](https://pandaqi.com/smallseat). 
@@ -170,7 +170,7 @@ As such, those other ideas do NOT appear in Smallseat, but in _one_ of the other
 
 Below is a quick screenshot of the final PDF (at this moment in time).
 
-![I tried to get three different factions into frame, to give a varied overview of the cards.](smallseat_final_cards.webp)
+![I tried to get three different factions into frame, to give a varied overview of the cards.](smallseat-final-cards.webp)
 
 I settled on 9 cards per type, down from the original 12. 
 

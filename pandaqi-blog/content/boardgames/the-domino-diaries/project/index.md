@@ -2,7 +2,7 @@
 title: "The Domino Diaries"
 date: 2025-06-26
 emoji: "🀆"
-thumbnail_media: "the_domino_diaries_header.webp"
+thumbnail_media: "the-domino-diaries-header.webp"
 ---
 
 Welcome to the devlog ("developer diary") for my collection of games I dubbed [The Domino Diaries](https://pandaqi.com/the-domino-diaries/)
@@ -47,7 +47,7 @@ Ironically, this is the only game that includes a separate type of material (the
 
 Besides that, because of the simple and freeform gameplay, the generation and drawing code is incredibly simple as well. This idea was conceived one day and finished the next. (At least, the v1 prototype version that was playable at my sister's birthday was finished. There's a lot of testing, polishing, rulebook images, etcetera that has to be done later.)
 
-Read the full devlog here: [Dinoland Devlog](/the-domino-diaries/dinoland/)
+Read the full devlog here: [Dinoland Devlog](https://pandaqi.com/the-domino-diaries/place/dinoland/)
 
 ## Theme Parque
 
@@ -66,7 +66,7 @@ It took some trial and error to get both the code and the graphics working at al
 
 After finishing this, however, I'd basically learned enough tricks (and written enough standard domino-tile-generation-code) that all the other games became much easier.
 
-Read the full devlog here: [Theme Parque Devlog](/the-domino-diaries/theme-parque/).
+Read the full devlog here: [Theme Parque Devlog](https://pandaqi.com/the-domino-diaries/place/theme-parque/).
 
 ## Zoo Parque
 
@@ -84,7 +84,7 @@ That also made me very uncertain about this game---probably most uncertain out o
 
 In the end, though, it does look like a very warm and comfortable domino game that is clearly about building a zoo.
 
-Read the full devlog here: [Zoo Parque Devlog](/the-domino-diaries/zoo-parque/).
+Read the full devlog here: [Zoo Parque Devlog](https://pandaqi.com/the-domino-diaries/place/zoo-parque/).
 
 ## Highrise Homino
 
@@ -102,7 +102,7 @@ To deviate from the general painterly/fantasy/cartoony art style in the other ga
 
 (Other theme ideas for this game were tending a garden, designing your own city or managing your own store. These have all been done to death, however, in the domino-placement genre. I also didn't have any unique or special ideas surrounding such a theme, while elements of it are _partially_ present in Dynasty anyway.)
 
-Read the full devlog here: [Highrise Devlog](/the-domino-diaries/highrise-homino/).
+Read the full devlog here: [Highrise Devlog](https://pandaqi.com/the-domino-diaries/place/highrise-homino/).
 
 ## Domino Dynasty
 
@@ -120,7 +120,7 @@ It is easy to just give every role their own icons/dominoes. It would also creat
 
 Fortunately, by having made all the "simpler" games first, I was more prepared and already had a good chunk of the code and ideas to make it happen.
 
-Read the full devlog here: [Dynasty Devlog](/the-domino-diaries/domino-dynasty/).
+Read the full devlog here: [Dynasty Devlog](https://pandaqi.com/the-domino-diaries/place/domino-dynasty/).
 
 ## More games?
 

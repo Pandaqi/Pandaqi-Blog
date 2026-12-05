@@ -2,7 +2,7 @@
 title: "A Little White Die"
 date: 2025-11-26
 emoji: "🎲"
-thumbnail_media: "a_little_white_die_header.webp"
+thumbnail_media: "a-little-white-die-header.webp"
 ---
 
 Welcome to the devlog for my game [A Little White Die](https://pandaqi.com/the-luck-legends/roll/a-little-white-die/). 
@@ -81,7 +81,7 @@ The visual design of this game is _very_ simple. It's one of the simplest rulese
 
 Below is an image of my sketches and notes about the graphic design.
 
-![Always a bit of a struggle to find nice strong colors that don't look too dark or too light (invisible) on a perfect white background.](white_die_sketches.webp)
+![Always a bit of a struggle to find nice strong colors that don't look too dark or too light (invisible) on a perfect white background.](white-die-sketches.webp)
 
 The visual of dice is just a great tool. It's very simple to create a colored rectangle with some white dots inside; at the same time, this immediately communicates what the game is about and makes mostly-white cards look colorful and polished.
 
@@ -102,9 +102,9 @@ It saves me 15 cards, while adding extra strategy to the game ("who deserves a l
 
 Once done, this was the final material.
 
-![Some of the expansion cards. (Base game just looks exactly like sketches; very simple.)](white_die_material_1.webp)
+![Some of the expansion cards. (Base game just looks exactly like sketches; very simple.)](white-die-material-1.webp)
 
-![The higher-numbered cards I forgot in my sketches. Yes, the number is shrunk a bit to fit, otherwise it's the same.](white_die_material_2.webp)
+![The higher-numbered cards I forgot in my sketches. Yes, the number is shrunk a bit to fit, otherwise it's the same.](white-die-material-2.webp)
 
 ## Conclusion
 

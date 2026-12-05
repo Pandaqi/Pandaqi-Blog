@@ -2,7 +2,7 @@
 title: "Sleighwell"
 date: 2024-12-12
 emoji: "🎄"
-thumbnail_media: "sleighwell_header.webp"
+thumbnail_media: "sleighwell-header.webp"
 ---
 
 Welcome to another devlog, for another holiday-themed game, and this time it's [Sleighwell](https://pandaqi.com/sleighwell/). (The initial name was **Reindeer Road** and then **Reindeer River**, but those names were already claimed by pretty big things!)
@@ -139,7 +139,7 @@ After finding the magic words to make generative AI understand me, it created th
 
 They all look like knitted objects and are quite easy to see, especially once they receive their unique colors. Nice! (The gifts---by far the most frequent type---have a white background to keep things balanced and reduce ink usage.)
 
-![A screenshot from the final generated PDF I used for playtesting](sleighwell_base_game_prototype_material.webp)
+![A screenshot from the final generated PDF I used for playtesting](sleighwell-base-game-prototype-material.webp)
 
 I probably wanted to say more about this, but I only discovered I'd forgotten to write this section _two months later_ when the game was tested and mostly done. So, erm, let's continue to something I do remember (because it happened yesterday).
 
@@ -186,7 +186,7 @@ I obviously wanted Christmas Trees in there too. With trees or plants I always h
 * As such, it _can_ be good, but is usually an obstacle.
 * The reward for placing one, therefore, is permanently raising your hand limit by 1. (Giving way more options, which is always good.)
 
-![Screenshot of all the trees for Tough Trees expansion. (Yes, this game runs on very little material, which I'm very happy with!)](sleighwell_tough_trees_expansion.webp)
+![Screenshot of all the trees for Tough Trees expansion. (Yes, this game runs on very little material, which I'm very happy with!)](sleighwell-tough-trees-expansion.webp)
 
 I also had a third expansion planned ("Special Sleighs"), but looking at my playtest results and the current game ... it just felt too much. I wanted to add _actions_ onto houses (that trigger when you place or complete them) and regular tiles (on top of number + type). Yeah, there's just no room for it. And that's usually a sign you're trying to do too much.
 

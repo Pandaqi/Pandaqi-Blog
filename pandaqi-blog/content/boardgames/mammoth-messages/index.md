@@ -2,7 +2,7 @@
 title: "Mammoth Messages"
 date: 2024-03-26
 emoji: "🐘"
-thumbnail_media: "mammoth_messages_header.webp"
+thumbnail_media: "mammoth-messages-header.webp"
 ---
 
 Welcome to another devlog, this time for my simple party game [Mammoth Messages](https://pandaqi.com/mammoth-messages/). 
@@ -71,7 +71,7 @@ As usual, the AI was quite helpful for generating some backgrounds or textures t
 ### Word Cards
 The word cards were the most work. Below is a screenshot showing some progress as I try different things. (I'm terrible at making a backup/copy first before trying something new, so there are many steps in between that we're missing here.)
 
-!(Some steps in the process towards better looking word cards.)[mammoth_messages_word_card.webp]
+!(Some steps in the process towards better looking word cards.)[mammoth-messages-word-card.webp]
 
 This was the thought process.
 * This background is dark and slightly too busy. We need a more solid, light background for the words.
@@ -95,7 +95,7 @@ I managed a consistent style, with the exception of some drawings I just couldn'
 
 Below is a sample of what they look like.
 
-!(A part of the cave drawings spritesheet as I try to fill it.)[mammoth_messages_cave_drawings_progress.webp]
+!(A part of the cave drawings spritesheet as I try to fill it.)[mammoth-messages-cave-drawings-progress.webp]
 
 ### Remarks
 I lowered the resolution on the Cave Drawings. 

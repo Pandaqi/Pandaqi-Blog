@@ -2,7 +2,7 @@
 title: "The Game of Happiness"
 date: 2024-12-26
 emoji: "🌈"
-thumbnail_media: "the_game_of_happiness_header.webp"
+thumbnail_media: "the-game-of-happiness-header.webp"
 ---
 
 Welcome to the devlog for [The Game of Happiness](https://pandaqi.com/the-game-of-happiness/).
@@ -189,7 +189,7 @@ Generating this just means calling some default functions to create text and ima
 
 The end result is something like this:
 
-![A screenshot of some final cards for this game (base pack).](game_of_happiness_final_material.webp)
+![A screenshot of some final cards for this game (base pack).](game-of-happiness-final-material.webp)
 
 ### Digital version?
 
@@ -206,7 +206,7 @@ Also, I can playtest the game already (against myself) without having printed my
 
 Coding this and checking the random cards it came up with, showed me that this wasn't true.
 
-![Screenshot of the digital interface, as I am in the process of dragging something around. (Yes, this took some finger magic to do at the same time on my laptop.)](game_of_happiness_digital_interface.webp)
+![Screenshot of the digital interface, as I am in the process of dragging something around. (Yes, this took some finger magic to do at the same time on my laptop.)](game-of-happiness-digital-interface.webp)
 
 ## Conclusion
 

@@ -2,10 +2,10 @@
 title: "Keebble"
 date: 2023-02-18
 emoji: "📔"
-thumbnail_media: "keebble_header.webp"
+thumbnail_media: "keebble-header.webp"
 ---
 
-Welcome to the devlog for my word-based party game [Keebble](/keebble-games/spell/keebble/) This is a short article about the creation process: what problems I faced, how I solved them, and other interesting tidbits I wanted to share.
+Welcome to the devlog for my word-based party game [Keebble](https://pandaqi.com/keebble-games/spell/keebble/) This is a short article about the creation process: what problems I faced, how I solved them, and other interesting tidbits I wanted to share.
 
 ## What's the idea?
 

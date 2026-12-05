@@ -1,7 +1,7 @@
 ---
 title: 'Placing stuff pseudo-randomly'
 tags: ["tutorial"]
-thumbnail_media: "pseudo_random_1.webp"
+thumbnail_media: "pseudo-random-1.webp"
 date: 2022-01-15 10:10:32
 emoji: "🎲"
 ---
@@ -19,7 +19,7 @@ towns.) Usually, there are different "highlight areas" on the map where
 we want *loads of stuff to be placed*, and other areas which can be
 *mostly empty.*
 
-![The objective here](pseudo_random_1.webp)
+![The objective here](pseudo-random-1.webp)
 
 In other words, we want to place things randomly, but *with different
 probabilities at different locations*.
@@ -57,7 +57,7 @@ Simple! It works! And by drawing the heatmap (or potentially generating
 it randomly, from e.g. Pelin noise) you completely *control* the density
 of certain areas on the map.
 
-![The simple solution](pseudo_random_2.webp)
+![The simple solution](pseudo-random-2.webp)
 
 Not perfect, of course. It can still happen that things are way more
 randomly distributed than you'd like. But the probability of that

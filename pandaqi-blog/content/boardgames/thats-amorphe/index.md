@@ -2,7 +2,7 @@
 title: "That's Amorphe"
 date: 2023-02-20
 emoji: "💘"
-thumbnail_media: "thats_amorphe_header.webp"
+thumbnail_media: "thats-amorphe-header.webp"
 ---
 
 Welcome to the devlog for my party game [That's Amorphe!](https://pandaqi.com/thats-amorphe). In this article, I'll explain where the idea came from, how I developed it, and anything else that might be funny or educational.
@@ -109,9 +109,9 @@ And I _think_ this will be fine for everyone. It's not hard to reason like this:
 
 Below are the images in the rulebook that explain/show all this. (I added these images at the end, so they show a few things that I will talk about _later_ in the devlog. I don't create rulebook images while the game is still being prototyped and changing completely every day.)
 
-![Drawing / preparing the new scale at the start of your turn](rulebook_turn_draw.webp)
+![Drawing / preparing the new scale at the start of your turn](rulebook-turn-draw.webp)
 
-![Scoring at the end of a turn](rulebook_turn_scoring.webp)
+![Scoring at the end of a turn](rulebook-turn-scoring.webp)
 
 ## Fourth iteration
 
@@ -175,7 +175,7 @@ It's also nothing special.
 
 See why I wanted to simplify and remove any big outside libraries? :)
 
-![Example of PDF-generated word cards](amorphe_word_cards_example.webp)
+![Example of PDF-generated word cards](amorphe-word-cards-example.webp)
 
 ### Word lists
 

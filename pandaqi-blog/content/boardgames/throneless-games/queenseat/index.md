@@ -2,7 +2,7 @@
 title: "Queenseat"
 date: 2024-11-12
 emoji: "👑"
-thumbnail_media: "queenseat_header.webp"
+thumbnail_media: "queenseat-header.webp"
 ---
 
 Welcome to the devlog for my game [Queenseat](https://pandaqi.com/queenseat). It's an expansion / spin-off for the original game [Kingseat](https://pandaqi.com/kingseat).
@@ -162,7 +162,7 @@ Let's hope this still holds up under scrutiny ;)
 
 Below is a quick screenshot of the final cards PDF (at this time):
 
-![This is the "regular" size.](queenseat_final_cards.webp)
+![This is the "regular" size.](queenseat-final-cards.webp)
 
 Part of the reason why I switched to 9 cards per faction (in _all_ Throneless games, no exceptions) is because it means 1 faction is _exactly_ 1 page to print. It's just a really nice consistent conversion, while also improving the game. 
 

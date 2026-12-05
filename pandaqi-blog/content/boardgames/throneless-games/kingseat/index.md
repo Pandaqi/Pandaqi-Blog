@@ -2,7 +2,7 @@
 title: "Kingseat"
 date: 2023-12-19
 emoji: "👑"
-thumbnail_media: "kingseat_header.webp"
+thumbnail_media: "kingseat-header.webp"
 ---
 
 Welcome to the devlog for my game [Kingseat](https://pandaqi.com/kingseat). In this article I will guide you through the journey of creating this game, from its inception until its final published product. Hopefully it's interesting, entertaining or educational!
@@ -213,7 +213,7 @@ Then I fed this to the AI ... and my research paid off! Using the keywords descr
 
 Below were the first two "test cards" I designed this way. (Remember that, eventually, the computer will generate all this on the fly. I'm not adding the text + image + colors + etcetera by hand for all individual cards.)
 
-![](kingseat_v1_card_design_test.webp)
+![](kingseat-v1-card-design-test.webp)
 
 It did have trouble staying within the frame, though. Whatever I tried, 90% of the images had parts cut off. After ten minutes, I found a rather simple solution: I asked the AI to make the images symmetric ... so I could just complete the part that we lost by copy-pasting from the other side!
 
@@ -253,7 +253,7 @@ Many rules referred to the "voting pile". By giving that thing a short unique _n
 
 **Secondly**, the dark cards ... obviously had to change more than just the background. The colors and icons need to be inverted to stay legible (with an exception for the main emblem). Additionally, I wanted some clear icon for those having trouble seeing the color difference.
 
-![](kingseat_v1_card_design_continued.webp)
+![](kingseat-v1-card-design-continued.webp)
 
 While coding the material generator, I looked at the full PDF and thought "man, that's a lot of actions, do we really _need_ every card to have an action? And 2 dark actions per pack?" 
 
@@ -353,7 +353,7 @@ In fact, after more consideration, I decided to color code everything into three
 
 Each category uses colors close to each other and has around 4 different ways to implement it ( = 4 different colors). An ideal 4-player game, for example, would use one Prince of each type. Which now _automatically_ means that you pick three colors that are clearly distinct.
 
-![](kingseat_colorcoding.webp)
+![](kingseat-colorcoding.webp)
 
 Maybe players won't notice this, ever. But it really helps me keep a clear overview of all the ideas/parts of this game, and balance them more easily.
 

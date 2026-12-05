@@ -1,7 +1,7 @@
 ---
 title: "My Thoughts on the Godot game engine"
 tags: ["review"]
-thumbnail_media: "godot_banner.webp"
+thumbnail_media: "godot-banner.webp"
 date: 2024-07-07
 ---
 

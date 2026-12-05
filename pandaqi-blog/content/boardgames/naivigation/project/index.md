@@ -2,7 +2,7 @@
 title: "Naivigation (Master Devlog)"
 date: 2025-10-26
 emoji: "🧭"
-thumbnail_media: "naivigation_shared_final_1.webp"
+thumbnail_media: "naivigation-shared-final-1.webp"
 ---
 
 Welcome to this devlog about the [Naivigation](https://pandaqi.com/naivigation/) games. This is a special one. It will be longer, less streamlined, and might not lead to anything in the first place. The folder on my computer is currently called "Naivigation Better" (because "Naivigation v2" didn't really do it justice).
@@ -170,7 +170,7 @@ As stated at the start, I eventually decided to split this devlog into _smaller 
 
 I recommend reading this one, though, as I figured out the _shared Naivigation rules/material_ while developing this first game. It was the "guinea pig" for Naivigation, so to speak, so many parts are only explained in that devlog.
 
-Click the link to read the (short) devlog for this game: [Swerving Spaceships](/naivigation/visit/swerving-spaceships).
+Click the link to read the (short) devlog for this game: [Swerving Spaceships](https://pandaqi.com/naivigation/visit/swerving-spaceships).
 
 ## After finishing the first Naivigation game
 
@@ -294,11 +294,11 @@ Well, in the end I just cleared an entire Sunday and got to work experimenting.
 
 Below are some in-progress screenshots with different versions, trying out different colors and graphics and whatnot.
 
-![Initial sketches 1, looking for general card design templates.](naivigation_graphics_design_sketches_1.webp)
+![Initial sketches 1, looking for general card design templates.](naivigation-graphics-design-sketches-1.webp)
 
-![Initial sketches 2, looking for general card design templates.](naivigation_graphics_design_sketches_2.webp)
+![Initial sketches 2, looking for general card design templates.](naivigation-graphics-design-sketches-2.webp)
 
-![Initial sketches 3, looking for general card design templates.](naivigation_graphics_design_sketches_3.webp)
+![Initial sketches 3, looking for general card design templates.](naivigation-graphics-design-sketches-3.webp)
 
 You can see I started out with a dotted outline around the _whole_ card, until deciding that was too busy (and would likely clash with the black border for cutting). I toned it down. Similarly, I started with only flat stark black-and-white, then grew into slight colors and patterns to shake things up.
 
@@ -433,9 +433,9 @@ But they're all _relatively_ simple changes with great results. The new setup ru
 
 Below is an image of the final shared material (at this point in time).
 
-![Instruction row tokens, compass token (might not end up using it anywhere), discuss card](naivigation_shared_final_1.webp)
+![Instruction row tokens, compass token (might not end up using it anywhere), discuss card](naivigation-shared-final-1.webp)
 
-![The other shared vehicle cards + shared health cards (general handicaps that could apply to ANY vehicle)](naivigation_shared_final_2.webp)
+![The other shared vehicle cards + shared health cards (general handicaps that could apply to ANY vehicle)](naivigation-shared-final-2.webp)
 
 Alright! I've updated the Naivigation core to be as good as it can be, which allows me to start on the next game!
 
@@ -443,13 +443,13 @@ Alright! I've updated the Naivigation core to be as good as it can be, which all
 
 The one where you control an airplane together. (Or ... multiple airplanes flying dangerously close to each other in the same air zone.)
 
-Click the link to read the (short) devlog for this game: [Frightening Flights](/naivigation/visit/frightening-flights).
+Click the link to read the (short) devlog for this game: [Frightening Flights](https://pandaqi.com/naivigation/visit/frightening-flights).
 
 ## Singing Sails
 
 The one where you control a ship together.
 
-Click the link to read the (short) devlog for this game: [Singing Sails](/naivigation/visit/singing-sails).
+Click the link to read the (short) devlog for this game: [Singing Sails](https://pandaqi.com/naivigation/visit/singing-sails).
 
 ## The Road Network Problem
 
@@ -490,13 +490,13 @@ Once I'd figured that out, I could go ahead and make the final two "major Naivig
 
 The one where you control a car together.
 
-Click the link to read the (short) devlog for this game: [Crashing Cars](/naivigation/visit/crashing-cars/).
+Click the link to read the (short) devlog for this game: [Crashing Cars](https://pandaqi.com/naivigation/visit/crashing-cars/).
 
 ## Troublesome Trains
 
 The one where you control multiple trains together.
 
-Click the link to read the (short) devlog for this game: [Troublesome Trains](/naivigation/visit/troublesome-trains/).
+Click the link to read the (short) devlog for this game: [Troublesome Trains](https://pandaqi.com/naivigation/visit/troublesome-trains/).
 
 ## Intermezzo!
 

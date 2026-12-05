@@ -2,7 +2,7 @@
 title: "Racesmack"
 date: 2025-07-26
 emoji: "🏎️"
-thumbnail_media: "racesmack_final_material.webp"
+thumbnail_media: "racesmack-final-material.webp"
 ---
 
 Welcome to the devlog for my game [Racesmack](https://pandaqi.com/swiftsmash-saga/tap/racesmack/). The game is part of the _SwiftSmash Saga_ collection, which is all about games where you simultaneously reveal cards and must then be the first to _smash_ (or just tap/pick) the "right card".
@@ -109,7 +109,7 @@ Then, for the visual side, I had no plan and followed my intuition.
 
 I looked at what I'd done, and realized it was good and didn't need any changing. Below are my sketches.
 
-![That third card is from the expansions, which simply offer a few alternative ways to represent numbers, such as dice or fingers on a hand.](racesmack_sketches.webp)
+![That third card is from the expansions, which simply offer a few alternative ways to represent numbers, such as dice or fingers on a hand.](racesmack-sketches.webp)
 
 ## A simulation
 
@@ -187,7 +187,7 @@ Now I just need to stop tweaking numbers and rerunning simulations, or I'll be d
 
 Below is a screenshot of the final material. I also made one when I finished the original code+graphics, but later realizations and the simulation results tweaked a few things again. So the image below is _likely the final version_, but I can never be sure.
 
-![A bit of a weird screenshot, but I needed to get both types of cards on it.](racesmack_final_material.webp)
+![A bit of a weird screenshot, but I needed to get both types of cards on it.](racesmack-final-material.webp)
 
 This was the moment I noticed my tinting effect didn't actually do the same as the tinting effect in my graphic design software. We lose that texture on the shapes, which is a shame. I'll need to fix that bug someday.
 

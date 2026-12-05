@@ -2,7 +2,7 @@
 title: "Dinoland"
 date: 2025-06-26
 emoji: "🦕"
-thumbnail_media: "dinoland_header.webp"
+thumbnail_media: "dinoland-header.webp"
 ---
 
 Welcome to the devlog ("developer diary") for my game [Dinoland](https://pandaqi.com/the-domino-diaries/place/dinoland/).
@@ -149,7 +149,7 @@ The terrains were just a hasty sketch by me, because that "loose, grungy" style 
 
 The eggs were a bit more dull/gray/neutral on purpose. Otherwise they attract too much attention (while, in their egg form, they do nothing) and don't feel like a "pre-stage" to the actual full-color dinosaur.
 
-![A screenshot of the final generated PDF.](dinoland_final_material.webp)
+![A screenshot of the final generated PDF.](dinoland-final-material.webp)
 
 It was done before I could blink, which is also nice for a change. I think it looks exactly like it should: a colorful, simple, kid-friendly game without text or complicated icons on it.
 
@@ -161,7 +161,7 @@ I asked my dad to take some pictures of a final game, which I'll try to get on t
 
 Anyway, here's an image of the game on the table. (On a sunny day, outside, with stuff placed around it to prevent wind blowing the paper cards away :p)
 
-![A top-down image of the final state of a test game. Messy because somebody already tried to clean up and I had to stop them in a panic.](dinoland_in_action.webp)
+![A top-down image of the final state of a test game. Messy because somebody already tried to clean up and I had to stop them in a panic.](dinoland-in-action.webp)
 
 **It just ... worked?** Color me surprised. The game was absolutely fine on the first try.
 

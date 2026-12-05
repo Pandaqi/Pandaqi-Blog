@@ -2,11 +2,11 @@
 title: "Maybe Games"
 date: 2025-04-26
 emoji: "✔️"
-thumbnail_media: "maybe_games_header.webp"
+thumbnail_media: "maybe-games-header.webp"
 ---
 
 
-Welcome to this devlog for the [Maybe Games](/maybe-games/) project! In this article, I will track the entire development process, showing problems I encountered, how I solved them, why I made certain decisions, and so forth. Hopefully it is interesting and informative to read.
+Welcome to this devlog for the [Maybe Games](https://pandaqi.com/maybe-games/) project! In this article, I will track the entire development process, showing problems I encountered, how I solved them, why I made certain decisions, and so forth. Hopefully it is interesting and informative to read.
 
 ## What's the idea?
 
@@ -263,7 +263,7 @@ I decided to sketch the general card layout for all versions, to see if I could 
 
 Why? I don't like it when I make a pretty design, but then the next game surprisingly reveals that it needs more space or that it can't work with this font, and suddenly the games all look completely different. Instead of being a clear _collection_ of games with the same basic look.
 
-![As always, ignore the colors, I often do these sketches late at night with a filter over my screen.](maybe_games_first_sketches.webp)
+![As always, ignore the colors, I often do these sketches late at night with a filter over my screen.](maybe-games-first-sketches.webp)
 
 The spy one ("missions") is pretty much finished.
 
@@ -298,9 +298,9 @@ Again, this shows why I considered these games the "simplest" I could make right
 
 Sure, some polishing, some slight shadow effects, some number tweaking (for positions, dimensions, font sizes, etcetera). But with that done, we get our final material pretty quickly.
 
-![The (near) final version of the Mission cards.](maybe_missions_final_1.webp)
+![The (near) final version of the Mission cards.](maybe-missions-final-1.webp)
 
-![The (near) final version of the Vote cards.](maybe_missions_final_2.webp)
+![The (near) final version of the Vote cards.](maybe-missions-final-2.webp)
 
 ## Working on multiple games in a project
 
@@ -384,9 +384,9 @@ The least I can do right now, is write some code to _simulate_ these rounds, the
 
 So, with this in mind, I generated some more icons (mostly AI) and finalized the card templates/sketches. The image below is of the final generated material PDF.
 
-![The (near) final version of the Movie cards.](maybe_movies_final_1.webp)
+![The (near) final version of the Movie cards.](maybe-movies-final-1.webp)
 
-![The (near) final version of the Vote cards.](maybe_movies_final_2.webp)
+![The (near) final version of the Vote cards.](maybe-movies-final-2.webp)
 
 In the end, I had to forego the "double clipper" idea. It just looked wonky to have the icons in a straight line, but the graphic diagonally. Placing the icons diagonally (to match the clipper) wasn't great either. So now it's just flat on the top with a straight line of icons, which is much clearer.
 
@@ -486,7 +486,7 @@ I considered creating actual rectangles in which you slotted the Votes. Then I r
 
 Besides that, color and other decoration/icons have to differentiate the cards. (Using _different_ kinds of scrolls felt very messy.)
 
-![Initial card sketches for Maybe Minister.](maybe_minister_card_sketches.webp)
+![Initial card sketches for Maybe Minister.](maybe-minister-card-sketches.webp)
 
 With that done, the rest of the process was very similar to the other games.
 
@@ -496,11 +496,11 @@ With that done, the rest of the process was very similar to the other games.
 
 All of that leads us to the final material.
 
-![The (near) final version of the Law cards.](maybe_minister_final_1.webp)
+![The (near) final version of the Law cards.](maybe-minister-final-1.webp)
 
-![The (near) final version of the Resource cards.](maybe_minister_final_2.webp)
+![The (near) final version of the Resource cards.](maybe-minister-final-2.webp)
 
-![The (near) final version of the Vote cards.](maybe_minister_final_3.webp)
+![The (near) final version of the Vote cards.](maybe-minister-final-3.webp)
 
 ## Playtesting & Polishing
 

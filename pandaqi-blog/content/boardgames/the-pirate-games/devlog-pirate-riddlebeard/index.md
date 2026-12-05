@@ -1,6 +1,6 @@
 ---
 title: 'Pirate Riddlebeard'
-thumbnail_media: pirate_riddlebeard_header.webp
+thumbnail_media: pirate-riddlebeard-header.webp
 categories: ["blog"]
 tags: ["devlog"]
 date: 2022-07-17 12:00:00
@@ -101,7 +101,7 @@ In the code, there are two different images: one with all the sprites
 for the *colored* version, and another with all the icons for the
 *black-and-white* version.
 
-![Terrains (color+icon](terrain_colors.webp)
+![Terrains (color+icon](terrain-colors.webp)
 
 **Placement:** The first version of the map used standard *Perlin
 noise*. (This is a common technique that generates a "smooth noisemap"
@@ -132,7 +132,7 @@ terrain.
 
 The screenshot below is from the (almost) final version of the game. (I'm an idiot, I always start collecting content for devlogs too late.) So you can keep looking at it for the next few sections
 
-![Final map example](Treasure Hunt - FInal Maps - #1.webp)
+![Final map example](treasure-hunt-final-maps-1.webp)
 
 ### Creating Nature
 
@@ -174,7 +174,7 @@ and 4 stones.
 
 Below is an example of what that looked like:
 
-![Example of old, bad colored board with fixed stones](pirate_riddlebeard_bad_version.webp)
+![Example of old, bad colored board with fixed stones](pirate-riddlebeard-bad-version.webp)
 
 This is fine. But it was too static. Not pretty to see, and randomly
 rotating these images didn't help either.
@@ -244,7 +244,7 @@ you want.
 I did write code to ensure they were *some space apart*, as that just
 looks nicer and leads to nicer hints pointing to them.
 
-![Landmarks added to game, map example](pirate_riddlebeard_landmarks_added.webp)
+![Landmarks added to game, map example](pirate-riddlebeard-landmarks-added.webp)
 
 ### That's it?
 
@@ -511,9 +511,9 @@ Fortunately, my algorithms support this! I could just increase the
 minimum hints it needs before it is happy, and it did exactly what I
 wanted:
 
-![Example of more hints per map #1](riddlebeard_more_hints_1.webp)
+![Example of more hints per map #1](riddlebeard-more-hints-1.webp)
 
-![Example of more hints per map #2](riddlebeard_more_hints_2.webp)
+![Example of more hints per map #2](riddlebeard-more-hints-2.webp)
 
 ### No, wait, this is a real issue
 

@@ -2,7 +2,7 @@
 title: "Death by Digits"
 date: 2025-12-26
 emoji: "🕵️‍♂️"
-thumbnail_media: "death_by_digits_header.webp"
+thumbnail_media: "death-by-digits-header.webp"
 ---
 
 Welcome to the devlog for the game [Death by Digits](https://pandaqi.com/death-by-digits/). In this article, I'll talk about the process behind developing the game, problems I solved, why I made certain decisions, and hopefully more interesting or instructive bits.
@@ -115,7 +115,7 @@ I did some sketches until I found something I liked, then completely forgot the 
 
 There's ... really not much to say here. Nothing special, nothing challenging, no big issues despite some typos by me.
 
-![A few steps in the exploration process to find a finished card design.](death_by_digits_sketches.webp)
+![A few steps in the exploration process to find a finished card design.](death-by-digits-sketches.webp)
 
 As you see in the sketch, the base of the card is just three simple layers: 
 

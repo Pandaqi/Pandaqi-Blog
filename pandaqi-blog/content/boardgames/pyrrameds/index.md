@@ -2,7 +2,7 @@
 title: "Pyrrameds"
 date: 2025-05-26
 emoji: "💊"
-thumbnail_media: "pyrrameds_header.webp"
+thumbnail_media: "pyrrameds-header.webp"
 ---
 
 Welcome to the devlog for my game [Pyrrameds](https://pandaqi.com/pyrrameds/). In this article, I keep track of the entire process, discuss any problems I found and how I solved them, and why I did certain things. Hopefully it's interesting or instructive to read!
@@ -176,7 +176,7 @@ So I threw away my initial plans for elaborate cards that looked as if animals w
 
 Instead, the number came roughly centered (nice and big), with the important icons (medicine / requirements) below it. Only the background and borders have some decoration and theming.
 
-![Initial sketches for the card desig for all major card types.](pyrrameds_card_sketches_v1.webp)
+![Initial sketches for the card desig for all major card types.](pyrrameds-card-sketches-v1.webp)
 
 ## Playtesting & Polishing
 

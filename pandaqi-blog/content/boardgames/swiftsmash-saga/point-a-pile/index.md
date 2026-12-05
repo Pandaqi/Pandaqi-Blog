@@ -2,7 +2,7 @@
 title: "Point-a-Pile"
 date: 2025-07-26
 emoji: "👉"
-thumbnail_media: "pointapile_final_material.webp"
+thumbnail_media: "pointapile-final-material.webp"
 ---
 
 Welcome to the devlog for my game [Point-a-Pile](https://pandaqi.com/swiftsmash-saga/tap/point-a-pile/). The game is part of the _SwiftSmash Saga_ collection, which is all about games where you simultaneously reveal cards and must then be the first to _smash_ (or just tap/pick) the "right card".
@@ -133,11 +133,11 @@ I also did this because I couldn't use _colors_ (or anything with lots of contra
 
 All in all, this brought us to the following sketches.
 
-![Also notice that the mission card has no pattern and a simplified look. I did this on purpose to make it stand out from all the other cards, because it's the ONLY one that should not enter the piles/your hands at any point.](pointapile_sketch.webp)
+![Also notice that the mission card has no pattern and a simplified look. I did this on purpose to make it stand out from all the other cards, because it's the ONLY one that should not enter the piles/your hands at any point.](pointapile-sketch.webp)
 
 And here's a screenshot of the first two pages of the final material.
 
-![The nice thing about this random generation is that I don't need to waste time finding a location in the PDF to take one screenshot that showcases a variety of cards. Any place in this PDF will do!](pointapile_final_material.webp)
+![The nice thing about this random generation is that I don't need to waste time finding a location in the PDF to take one screenshot that showcases a variety of cards. Any place in this PDF will do!](pointapile-final-material.webp)
 
 I'm still not entirely sure. It's just ... a type of look I never really did before, partially because the heading font I chose is so odd and distinctive. But that's why I did it! Extra challenging, more diversity in my card designs, and at the very least it looks _clear_ and _good enough_.
 

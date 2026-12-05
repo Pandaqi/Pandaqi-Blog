@@ -7,7 +7,7 @@ thumbnail_media: "crashing-cars-header.webp"
 
 Welcome to the devlog for my Naivigation game [Crashing Cars](https://pandaqi.com/naivigation/visit/crashing-cars/). 
 
-It will be short and only talk about _that specific game_. Read the overall, general devlog about the project here: [Naivigation](/naivigation/project/).
+It will be short and only talk about _that specific game_. Read the overall, general devlog about the project here: [Naivigation](https://pandaqi.com/naivigation/project/).
 
 ## What's the idea?
 
@@ -87,9 +87,9 @@ Somehow, I think I brought it all back to a simple and distinct ruleset that wor
 
 Below are images of the final material (for now).
 
-![The road networks (different types/connections) + collectibles on map tiles.](cars_final_1.webp)
+![The road networks (different types/connections) + collectibles on map tiles.](cars-final-1.webp)
 
-![Three possible "vehicle cards" in one image. (Though police moved to expansion, I just really like the icon I drew for it.)](cars_final_2.webp)
+![Three possible "vehicle cards" in one image. (Though police moved to expansion, I just really like the icon I drew for it.)](cars-final-2.webp)
 
 ## Conclusion
 

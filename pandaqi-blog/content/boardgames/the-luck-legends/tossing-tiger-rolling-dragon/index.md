@@ -2,7 +2,7 @@
 title: "Tossing Tiger, Rolling Dragon"
 date: 2025-11-26
 emoji: "🐉"
-thumbnail_media: "tossing_tiger_rolling_dragon_header.webp"
+thumbnail_media: "tossing-tiger-rolling-dragon-header.webp"
 ---
 
 Welcome to the devlog for my game [Tossing Tiger, Rolling Dragon](https://pandaqi.com/the-luck-legends/roll/tossing-tiger-rolling-dragon/). 
@@ -226,9 +226,9 @@ The templates of the cards have loads of layers. I drew all the animals myself, 
 
 Below are sketches of that process. And my grid of colors, and whether they should have a LIGHT or DARK template over them (for maximum contrast).
 
-![Trying to figure out the light/dark variations. There are not enough colors to give unique ones to animals if they're ALL light or dark (predominantly). Also, variation is nice.](tossing_tiger_sketches.webp)
+![Trying to figure out the light/dark variations. There are not enough colors to give unique ones to animals if they're ALL light or dark (predominantly). Also, variation is nice.](tossing-tiger-sketches.webp)
 
-![This is just an easy way for me to use the "picker" in my graphic design software and copy all these colors to the website. Manually typing hex codes for 20+ animals---without making a single mistake---isn't fun.](tossing_tiger_sketches_colorscheme.webp)
+![This is just an easy way for me to use the "picker" in my graphic design software and copy all these colors to the website. Manually typing hex codes for 20+ animals---without making a single mistake---isn't fun.](tossing-tiger-sketches-colorscheme.webp)
 
 Because of my attention to detail here, this didn't really change anymore when moving to the final version on my website.
 
@@ -241,11 +241,11 @@ Because of my attention to detail here, this didn't really change anymore when m
 
 Below are some images of the final material.
 
-![The regular animal cards from the base game.](tossing_tiger_material_1.webp)
+![The regular animal cards from the base game.](tossing-tiger-material-1.webp)
 
-![Inkfriendly versions of the expansion animals. (Smaller + grayscale + simpler design.)](tossing_tiger_material_2.webp)
+![Inkfriendly versions of the expansion animals. (Smaller + grayscale + simpler design.)](tossing-tiger-material-2.webp)
 
-![The Rooster cards (one of the expansions). I was afraid that two pieces of text wouldn't fit, but it's actually fine and looks great. Didn't even have to move the Rooster icon out of the way.](tossing_tiger_material_3.webp)
+![The Rooster cards (one of the expansions). I was afraid that two pieces of text wouldn't fit, but it's actually fine and looks great. Didn't even have to move the Rooster icon out of the way.](tossing-tiger-material-3.webp)
 
 As I said, I really went all out on this design. Lots of layers, textures, nice little details, finetuning and nitpicking colors. And it shows.
 

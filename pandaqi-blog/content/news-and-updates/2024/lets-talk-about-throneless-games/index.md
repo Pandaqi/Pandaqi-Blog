@@ -2,7 +2,7 @@
 title: "Let's Talk About: Throneless Games"
 date: 2024-11-12
 emoji: "👑"
-thumbnail_media: "throneless_games_header.webp"
+thumbnail_media: "throneless-games-header.webp"
 ---
 
 This article is a short explanation of the [Throneless Games](https://pandaqi.com/throneless-games/), but mostly a personal reflection on what their creation and process means to me. I wrote it because it was interesting to realize and perhaps helps other creatives keep good habits and motivation. I also wrote it to have a nice devlog article to link to from the Throneless Games main page ;)
@@ -146,9 +146,9 @@ Something I do instantly now, but I didn't do (as consistently) a year ago.
 
 Check out the comparison between the different versions below. This change is ~5 minutes of work in code, but is a world of difference when playing.
 
-![The old version, Kingseat yellow pack, small size.](kingseat_card_look_old.webp)
+![The old version, Kingseat yellow pack, small size.](kingseat-card-look-old.webp)
 
-![The new version, Kingseat yellow pack, small size.](kingseat_card_look_new.webp)
+![The new version, Kingseat yellow pack, small size.](kingseat-card-look-new.webp)
 
 ## Game Differentiation
 

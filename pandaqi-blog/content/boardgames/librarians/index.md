@@ -2,7 +2,7 @@
 title: "Librarians"
 date: 2025-01-12
 emoji: "📚"
-thumbnail_media: "librarians_header.webp"
+thumbnail_media: "librarians-header.webp"
 ---
 
 Welcome to the devlog for [Librarians](https://pandaqi.com/librarians/)! In this article, I will briefly explain how I made the game, which problems I encountered, how I solved them, and hopefully other interesting stuff. 
@@ -168,7 +168,7 @@ And to finish it all off, I added a _slight_ book cover in the background and ad
 
 See the sketches below.
 
-![The first few sketches from left to right, improving the look.](librarians_card_sketches_v1.webp)
+![The first few sketches from left to right, improving the look.](librarians-card-sketches-v1.webp)
 
 This, however, is still very rudimentary. The book itself is just a bunch of rectangles drawn in my vector software. The idea was always to have it be an actual _illustration_ of an old-timey, weathered book.
 
@@ -176,7 +176,7 @@ So a few days later, I created such illustrations (base using AI, then my own ma
 
 I replaced some icons with more detailed illustrations too, did some final polishing, and ended up with my final templates for the cards this way:
 
-![Mostly notice the book shelf on the bottom left, and the newer illustrated cards on the right.](librarians_card_sketches_v2.webp)
+![Mostly notice the book shelf on the bottom left, and the newer illustrated cards on the right.](librarians-card-sketches-v2.webp)
 
 In the sketches, you can see I just quickly copied a Harry Potter cover to lightly display behind everything. (A solid color usually makes something like amateurish and a bit too stark. Especially if everything around it---such as the entire book---is way more detailed and textured. That's why I want to add a book cover to the background, to break it up a little.)
 
@@ -208,9 +208,9 @@ So I just wanted to have this screenshot in the devlog before I'd forget again.
 I'm quite a hyperactive person. If I don't do something _now_ there's an almost guarantee I'll completely forget a task ever existed for another year. Or that I can't sleep because as soon as I step into bed, I suddenly REMEMBER that I forgot this REALLY IMPORTANT THING :p
 {{% /remark %}}
 
-![Two of the six possible genre cards.](librarians_final_1.webp)
+![Two of the six possible genre cards.](librarians-final-1.webp)
 
-![Another possible genre card + some of the shelf cards.](librarians_final_2.webp)
+![Another possible genre card + some of the shelf cards.](librarians-final-2.webp)
 
 So. That's done. Cross it off the list.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Ho Ho Sombrero'
-thumbnail_media: 'ho_ho_sombrero-header.webp'
+thumbnail_media: 'ho-ho-sombrero-header.webp'
 tags: ["devlog", "technical devlog", "jam"]
 date: 2021-12-27 14:00:00
 emoji: "🐣"

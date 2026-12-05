@@ -1,7 +1,7 @@
 ---
 title: "Slippery Slopes"
 date: 2024-04-26
-thumbnail_media: "slippery_slopes_header.webp"
+thumbnail_media: "slippery-slopes-header.webp"
 emoji: "🐘"
 ---
 
@@ -97,7 +97,7 @@ In a flash, I decided ...
 
 As such, I quickly cobbled together the following one evening and decided it was enough to start with.
 
-![Certainly not the final version, of course.](slippery_slopes_v1_sketch.webp)
+![Certainly not the final version, of course.](slippery-slopes-v1-sketch.webp)
 
 {{% remark %}}
 I always have a blue-light filter on, which means it's now midnight and I can't judge colors to save my life (because they're so heavily filtered and changed). So I really hope the image above makes sense.
@@ -152,7 +152,7 @@ For the word cards I just picked one font per general "category".
 * One cursive
 * Etcetera
 
-![The selection of fonts, quickly assembled within my design software.](slippery_slopes_font_selection.webp)
+![The selection of fonts, quickly assembled within my design software.](slippery-slopes-font-selection.webp)
 
 At first, I played it too safe and picked highly readable fonts I'd used many times before. This obviously defeated the purpose.
 
@@ -176,7 +176,7 @@ I decided to just create these manually. There are only 8 of them, I don't want 
 
 I try to stay within our style (slippery, dripping, slanted, flower power, colorful) and draw icons that (hopefully) immediately explain what they do.
 
-![Not my best work, but I don't have time to add more detail.](slippery_slopes_action_icons.webp)
+![Not my best work, but I don't have time to add more detail.](slippery-slopes-action-icons.webp)
 
 These aren't exactly the style I wanted and pretty "basic", but at least they're very clear and not ugly. I wanted to add more details and colors and "dripping"/"bubbles", but that takes at least a few hours of fiddling and drawing, and I can't spend that time on a few expansion-action-icons right now.
 
@@ -186,9 +186,9 @@ So moving on!
 
 Once all this setup is done, we can finally run the generator---fix the gazillion bugs that obviously slipped in---and then see the end result.
 
-![A screenshot of a few final word cards](slippery_slopes_final_word_cards.webp)
+![A screenshot of a few final word cards](slippery-slopes-final-word-cards.webp)
 
-![A screenshot of a few final slider cards](slippery_slopes_final_slider_cards.webp)
+![A screenshot of a few final slider cards](slippery-slopes-final-slider-cards.webp)
 
 I think they turned out quite well. It generates really quickly and the waves + coloring is all automatic, so it takes almost no manual work from me.
 
@@ -220,7 +220,7 @@ In the end, this simply means ...
 * You can also _replace_ them by tapping the X icon in the corner.
 * All of which directly uses the code written for the original material generator, which makes the _extra_ code needed for this entire game quite short and sweet.
 
-![Four sliders, changeable, timer at the top, you've picked your word on the previous screen.](slippery_slopes_digital.webp)
+![Four sliders, changeable, timer at the top, you've picked your word on the previous screen.](slippery-slopes-digital.webp)
 
 There is a limit on how often you can replace sliders, but it's a rather high one. As I played with my own interactive example, I learned more and more that this game can be _really_ difficult. If the word is hard or the sliders just don't work out. That's why I decided to ...
 

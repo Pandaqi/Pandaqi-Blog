@@ -2,7 +2,7 @@
 title: "Pietenpoker"
 date: 2025-11-05
 emoji: "🎰"
-thumbnail_media: "pietenpoker_header.webp"
+thumbnail_media: "pietenpoker-header.webp"
 ---
 
 Welkom bij het "dagboek" over de ontwikkeling van mijn spel [Pietenpoker](https://pandaqi.com/chiptales/bet/pietenpoker/). Dit artikel zal behoorlijk kort zijn, want het is een erg simpel spel en eigenlijk origineel niet bedoeld om uit te geven. Desondanks hoop ik dat het interessant is en goed weergeeft hoe zoiets tot stand komt!
@@ -235,7 +235,7 @@ Ook zijn deze kaarten vergelijkbaar met speelkaarten. Ik nam het typische uiterl
 
 Hieronder mijn schetsen voor hoe dit er ongeveer uit moet zien. 
 
-![De ruwe schetsen en mijn notities hierover (vooral naar mezelf voor wanneer ik de code ga invoeren).](pietenpoker_sketches.webp)
+![De ruwe schetsen en mijn notities hierover (vooral naar mezelf voor wanneer ik de code ga invoeren).](pietenpoker-sketches.webp)
 
 Zodra ik dit heb gedaan, zet ik dit even later om in _code_, zodat mijn website ter plekke alles op de juiste plek zet en een PDF maakt met alle kaarten. Er verandert altijd nog wel het een en ander hier, maar meestal geen grote dingen.
 

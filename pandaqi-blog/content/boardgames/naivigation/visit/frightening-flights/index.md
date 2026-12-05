@@ -7,7 +7,7 @@ thumbnail_media: "frightening-flights-header.webp"
 
 Welcome to the devlog for my Naivigation game [Frightening Flights](https://pandaqi.com/naivigation/visit/frightening-flights/). 
 
-It will be short and only talk about _that specific game_. Read the overall, general devlog about the project here: [Naivigation](/naivigation/project/).
+It will be short and only talk about _that specific game_. Read the overall, general devlog about the project here: [Naivigation](https://pandaqi.com/naivigation/project/).
 
 Working on this version, I wrote down that this might work just as well as a "first introduction" to Naivigation. It's perhaps even simpler than the Spaceships version, but maybe with a less enticing theme. (In general, people think spaceships are cooler than a regular airplane :p)
 
@@ -124,11 +124,11 @@ What is an intuitive, thematic, built-in way to signal the elevation of a map ti
 
 This will now be used on _all tiles_ (except spaceship, as there's no elevation in space, and it's an outlier anyway that can't be combined with the other games).
 
-![Notice the triangles in the corners. If you're not looking for them, they don't get in the way. But they're clearly visible if you want to know the elevation---and also consistent per terrain type.](flights_final_1.webp)
+![Notice the triangles in the corners. If you're not looking for them, they don't get in the way. But they're clearly visible if you want to know the elevation---and also consistent per terrain type.](flights-final-1.webp)
 
 With those changes, and my final tweaks to graphics, the final material (for now ...) looks like this:
 
-![Just 2 examples of the "vehicle cards" for this game.](flights_final_2.webp)
+![Just 2 examples of the "vehicle cards" for this game.](flights-final-2.webp)
 
 ## Conclusion
 

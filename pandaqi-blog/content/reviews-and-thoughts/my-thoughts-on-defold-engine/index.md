@@ -1,7 +1,7 @@
 ---
 title: "My Thoughts on Defold Engine"
 tags: ["review"]
-thumbnail_media: "defold_banner.webp"
+thumbnail_media: "defold-banner.webp"
 date: 2024-07-07
 ---
 

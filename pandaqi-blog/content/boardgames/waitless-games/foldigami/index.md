@@ -2,7 +2,7 @@
 title: "Foldigami"
 date: 2023-11-20
 emoji: "📃"
-thumbnail_media: "foldigami_header.webp"
+thumbnail_media: "foldigami-header.webp"
 ---
 
 Welcome to the devlog for my game [Foldigami](https://pandaqi.com/waitless-games/play/foldigami/). Here, I'll (briefly) explain the design process for the game. Where did the idea come from? How did I develop it? What interesting problems did I have to solve?
@@ -81,7 +81,7 @@ Of course, it feels like a waste to _reprint the rules_ on each board. Let's add
 
 I needed to know how to lay out those rules on the board, and whether it even fit. So I did a quick sketch.
 
-![](foldigami_v1_sketch.webp)
+![](foldigami-v1-sketch.webp)
 
 This made me feel ... both hopeful _and_ terrible :p
 
@@ -129,7 +129,7 @@ Combining all that, we have a game that ...
 * Uses the full paper, but still has nice square tiles.
 * Needs no preparation, or scissors, or whatever.
 
-![](foldigami_v2_sketch.webp)
+![](foldigami-v2-sketch.webp)
 
 My only issue is the fact that board space is really limited now. Only 35 squares total, and about 1/3 of that will be used for explanation. At the same time ... I guess that still leaves 20 squares to fill with something else, which should be enough for diversity and tactical depth, right?
 
@@ -176,13 +176,13 @@ Below are a few different versions of the boards. (I worked on this game one hou
 
 The numbers in the top right are from my `Evaluator` class that checks if the board is fair. (Obviously, I use these for debugging but don't include this in the final game.) First number is the score, second number is the team to which the board belongs (after considering special effects like the _bomb_ or _spy_.)
 
-![](foldigami_v3.webp)
+![](foldigami-v3.webp)
 
-![](foldigami_v4_1.webp)
+![](foldigami-v4-1.webp)
 
-![](foldigami_v4_2.webp)
+![](foldigami-v4-2.webp)
 
-![](foldigami_v5.webp)
+![](foldigami-v5.webp)
 
 A few simple additions made the boards look much more clean and professional:
 
@@ -215,7 +215,7 @@ First of all, playing around with these printed boards, I quickly saw a much cle
 * I should just **forbid** diagonal folding. It's messy, no good can come from it.
 * The only diagonal fold that works, is one where each side is equal. (So you cover equally many square horizontally as vertically.)
 
-![](foldigami_tutorial_sprites.webp)
+![](foldigami-tutorial-sprites.webp)
 
 ### Mediocre squares
 
@@ -328,7 +328,7 @@ Most of this work is just small tweaks to numbers and the random generation to p
 
 Below is an image of a randomly generated board.
 
-![](foldigami_latest_board_from_pdf.webp)
+![](foldigami-latest-board-from-pdf.webp)
 
 ### About the dying laptop
 

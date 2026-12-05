@@ -7,19 +7,20 @@
 		{{- $pageNumber = .PageNumber -}}
 	{{- end -}}
 {{- end -}}
-{{- $crumbs := slice (dict "name" "Home" "url" $home.Permalink) -}}
-{{- $relative := replace .RelPermalink $home.RelPermalink "" -}}
+{{- $crumbs := slice (dict "name" "Home" "url" $home.Permalink "page" $home) -}}
+{{- $relative := strings.TrimPrefix $home.RelPermalink .RelPermalink -}}
 {{- $path := "" -}}
 {{- range $segment := split $relative "/" -}}
 	{{- with $segment -}}
 		{{- $path = printf "%s/%s" $path . -}}
 		{{- $name := . -}}
 		{{- if not (findRE `^[0-9]+$` .) -}}{{- $name = title (replace . "-" " ") -}}{{- end -}}
-		{{- $crumbs = $crumbs | append (dict "name" $name "url" (printf "%s%s/" $home.Permalink (substr $path 1))) -}}
+		{{- $crumbHref := printf "%s%s/" $home.Permalink (substr $path 1) -}}
+		{{- $crumbs = $crumbs | append (dict "name" $name "url" $crumbHref "page" (site.GetPage (printf "/%s/" (substr $path 1)))) -}}
 	{{- end -}}
 {{- end -}}
 {{- if gt $pageNumber 1 -}}
-	{{- $crumbs = $crumbs | append (dict "name" (printf "Page %d" $pageNumber) "url" $canonical) -}}
+	{{- $crumbs = $crumbs | append (dict "name" (printf "Page %d" $pageNumber) "url" $canonical "page" .) -}}
 {{- end -}}
 
 <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -30,7 +31,7 @@
 			{{- if eq $index (sub (len $crumbs) 1) -}}
 				<span aria-current="page">{{ $crumb.name }}</span>
 			{{- else -}}
-				<a href="{{ $crumb.url }}">{{ $crumb.name }}</a>
+				{{ if $crumb.page }}<a href="{{ $crumb.url }}">{{ $crumb.name }}</a>{{ else }}<span>{{ $crumb.name }}</span>{{ end }}
 			{{- end -}}
 		</li>
 		{{- end }}
@@ -39,6 +40,6 @@
 
 {{- $items := slice -}}
 {{- range $index, $crumb := $crumbs -}}
-	{{- $items = $items | append (dict "@type" "ListItem" "position" (add $index 1) "name" $crumb.name "item" $crumb.url) -}}
+	{{- $items = $items | append (merge (dict "@type" "ListItem" "position" (add $index 1) "name" $crumb.name) (cond $crumb.page (dict "item" $crumb.url) (dict))) -}}
 {{- end -}}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}</script>

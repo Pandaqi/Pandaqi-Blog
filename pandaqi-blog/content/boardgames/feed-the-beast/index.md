@@ -2,7 +2,7 @@
 title: "Feed the Beast"
 date: 2024-08-26
 emoji: "👺"
-thumbnail_media: "feed_the_beast_header.webp"
+thumbnail_media: "feed-the-beast-header.webp"
 ---
 
 Welcome to the devlog for my game [Feed the Beast](https://pandaqi.com/feed-the-beast)! In this article, I keep track of the entire process from start to finish, talking about interesting problems and how I solved them, and anything else that's relevant. Hopefully it's interesting or instructive!
@@ -243,11 +243,11 @@ As usual, I sketched possible looks in my design software first, to get 90% of t
 
 Below are those first sketches, which even included different fonts and such. As I explain below, I really struggled this time (oh and my laptop crashed twice) which is why the sketches are far from "finished".
 
-![Victim Card Sketches](feed_the_beast_sketches_1.webp)
+![Victim Card Sketches](feed-the-beast-sketches-1.webp)
 
-![Monster Tile Sketches + Recipe Cards (very unfinished here)](feed_the_beast_sketches_2.webp)
+![Monster Tile Sketches + Recipe Cards (very unfinished here)](feed-the-beast-sketches-2.webp)
 
-![Food Token Sketches](feed_the_beast_sketches_3.webp)
+![Food Token Sketches](feed-the-beast-sketches-3.webp)
 
 My biggest issue here, actually, was that generative AI made illustrations that were too ... detailed? Too aggressive? They are pretty and work fine, especially because I steered the AI in the right direction (in terms of style, tone, color, etcetera). But ... I can't help but feel a more simpler, cartoony, heavily stylized look would fit this game better.
 
@@ -295,11 +295,11 @@ And it's always easier to think of more complex mechanics than easy ones, so I h
 
 As stated earlier, the AI illustrations (and the inherent nature of certain "monsters") can be a bit aggressive, which is why I purposely moved all the "cute" or "less terrifying" monsters to the base set. These should be safe to play with kids (both in terms of visuals and complexity).
 
-![Example of generated monster graphics/tile 1.](feed_the_beast_monster_1.webp)
+![Example of generated monster graphics/tile 1.](feed-the-beast-monster-1.webp)
 
-![Example of generated monster graphics/tile 2.](feed_the_beast_monster_2.webp)
+![Example of generated monster graphics/tile 2.](feed-the-beast-monster-2.webp)
 
-![Example of generated monster graphics/tile 3.](feed_the_beast_monster_3.webp)
+![Example of generated monster graphics/tile 3.](feed-the-beast-monster-3.webp)
 
 At this point, I also coded support for "EITHER OR"-recipes: you have multiple options and only have to pay one of them. And I coded support for the REWARD to be an image instead of just text, which is useful when the reward is simply "Get 1 Fish Token" or something.
 

@@ -2,7 +2,7 @@
 title: "Waterfall"
 date: 2025-08-26
 emoji: "🌊"
-thumbnail_media: "waterfall_header.webp"
+thumbnail_media: "waterfall-header.webp"
 ---
 
 Welcome to the devlog for my game [Waterfall](https://pandaqi.com/waterfall/)! In this article, I keep track of the entire process from start to finish, talking about interesting problems and how I solved them, and anything else that's relevant. Hopefully it's interesting or instructive!
@@ -154,7 +154,7 @@ In my case, however, I have additional requirements that eliminate most options.
 
 All of that lead me to the only possible design, really.
 
-![Initial tile sketch.](waterfall_sketches_1.webp)
+![Initial tile sketch.](waterfall-sketches-1.webp)
 
 We use the _corners_ for connecting tiles. The water path goes _around_ the rectangle in the center. This has the added benefit that it allows any input and/or output, and tiles can just be laid out in a simple grid.
 
@@ -162,7 +162,7 @@ It did make it hard to illustrate the feeling of a waterfall, as the actual "wat
 
 Below is an image of the tiles once _dynamically generated_ (through my website).
 
-![Tile look once dynamically generated through website.](waterfall_tiles_generated_v1.webp)
+![Tile look once dynamically generated through website.](waterfall-tiles-generated-v1.webp)
 
 My only gripe is that the tiles are very _uniform_ now. As the image shows: it almost looks like _one_ huge brown tile, instead of clearly unique and individual tiles.
 
@@ -208,7 +208,7 @@ With my new "1-in-2-out" system, I can make the water more round/organic and tak
 
 All of that combines into something like this.
 
-![Initial sketch for improved game and tile design.](waterfall_sketches_2.webp)
+![Initial sketch for improved game and tile design.](waterfall-sketches-2.webp)
 
 I think you can tell, from the look alone, that this is a cleaner and more streamlined game. (Also, of course, because I don't have to randomly generate the waterfall elements, I can just draw it once in a much prettier way inside my illustration software.)
 

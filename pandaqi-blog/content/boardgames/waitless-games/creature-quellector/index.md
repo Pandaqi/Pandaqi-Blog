@@ -2,7 +2,7 @@
 title: "Creature Quellector"
 date: 2024-02-25
 emoji: "🐉"
-thumbnail_media: "creature_quellector_header.webp"
+thumbnail_media: "creature-quellector-header.webp"
 ---
 
 Welcome to the devlog for my game [Creature Quellector](https://pandaqi.com/waitless-games/play/creature-quellector/). In this devlog, I'll briefly describe the process, problems I faced, how I solved them, why I made certain decisions, yada yada.
@@ -171,7 +171,7 @@ As stated, I picked the 4 colors RED, BLUE, GREEN and PURPLE. They're simply at 
 
 Each color has 4 types. (For example, Fire has Fire, Lightning, Star, Dragon.) Each has a different, simple icon. For two of them, I was _heavily_ inspired by the Pokémon icon for the type, because I just couldn't figure it out myself. The others were done by me without reference, because, as I said, I want to move away from feeling like "you just copied Pokémon".
 
-![My own set of element/type icons.](devlog_quellector_types.webp)
+![My own set of element/type icons.](devlog-quellector-types.webp)
 
 Additionally, each type has its own **action**. This also requires its own, simple icon.
 
@@ -185,7 +185,7 @@ I decided to first invent a few "shorthands" for the actions. For example, there
 
 With those shorthands, most icons were very basic and straightforward (as they _should be_!) I also decided to add a slight border around them, to indicate they are the _action_ icons. A small thing, and it might change, but I think it really helps players quickly distinguish the symbols.
 
-![My own set of action icons.](devlog_quellector_actions.webp)
+![My own set of action icons.](devlog-quellector-actions.webp)
 
 ### Designing the cards
 
@@ -228,7 +228,7 @@ So I placed it at the side. Not only what _this_ card counters, but also which t
 
 After all that work, we get cards like below. (I hadn't fully decided the layout, but that wasn't necessary. I could already write the code and continue work with this general template.)
 
-![Initial attempts at finding a card layout.](devlog_quellector_card_sketch_v1.webp)
+![Initial attempts at finding a card layout.](devlog-quellector-card-sketch-v1.webp)
 
 {{% remark %}}
 I chose a very minimal and quite modern design for this game. Partially to make it easier to play, as there'll be a lot of calculating + checking icons. But also because I already created a few card games just before this one, with more traditional or "antique" designs, and I didn't want to repeat myself.
@@ -349,7 +349,7 @@ While this is no magic wand---it never is---this does force the AI to be creativ
 
 Below is an image of _one_ creature for each possible element. (There are multiple spritesheets like these so that even within one element there is variation.)
 
-![As always, editing done by me all over the place, but not terribly much.](quellector_creatures_1.webp)
+![As always, editing done by me all over the place, but not terribly much.](quellector-creatures-1.webp)
 
 {{% remark %}}
 Though, in the case of weather, I did experiment with drawing my own rain _on top_ of the image afterwards. It looked good, but seeing that it was the _only_ image with this extra treatment, it felt out of place and I removed it again.
@@ -369,7 +369,7 @@ This meant that a beautiful creature couldn't be ruined by a bad background in t
 
 Below is a separate spritesheet with one _background_ for each type. Because, again, there are multiple of these so that backgrounds stay diverse as well.
 
-![Not sure if the dark one is too out-of-place right now, we'll see when we have the full cards.](quellector_backgrounds_1.webp)
+![Not sure if the dark one is too out-of-place right now, we'll see when we have the full cards.](quellector-backgrounds-1.webp)
 
 ### About rules images
 
@@ -383,7 +383,7 @@ With every project, you learn a little more.
 
 Expect all my rules from now on to find _some_ visual decoration to frame rules images and clearly set them apart.
 
-![This is clear on its own, but also very clear when combined with other text/a resizable rules window](rulebook_image_gameplay.webp)
+![This is clear on its own, but also very clear when combined with other text/a resizable rules window](rulebook-image-gameplay.webp)
 
 ## A major change
 
@@ -444,7 +444,7 @@ I forgot to take a screenshot/save a PDF of the old versions. So here's a screen
 
 Sorry, it's the best I have! It's also the first screenshot of the actual (near) finished cards, I realize now. If you want to see the full set of cards, you can obviously just go to my website and get yourself a PDF!
 
-![Yes, the counter icons are even wrong on this one, as Purple obviously isn't meant to counter ... Purple.](quellector_old_and_new_card_skeleton.webp)
+![Yes, the counter icons are even wrong on this one, as Purple obviously isn't meant to counter ... Purple.](quellector-old-and-new-card-skeleton.webp)
 
 ## Playtesting & Conclusion
 

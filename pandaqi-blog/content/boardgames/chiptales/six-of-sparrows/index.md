@@ -2,7 +2,7 @@
 title: "Six of Sparrows"
 date: 2026-01-26
 emoji: "🐦"
-thumbnail_media: "six_of_sparrows_header.webp"
+thumbnail_media: "six-of-sparrows-header.webp"
 ---
 
 Welcome to the devlog for my game called [Six of Sparrows](https://pandaqi.com/chiptales/bet/six-of-sparrows/). 
@@ -106,7 +106,7 @@ The cards look a bit worn, vintage, outdated, as if they were used to play this 
 
 At least, that was the vision. I didn't want to overcomplicate it, and could only spend little time on it anyway, so these were the sketches I did.
 
-![It's silly how much some random grunge textures + distorting letters from your font can do to make something look professional. All the decorations on these cards are just parts of LETTERS that I cut out and placed in a line/pattern.](six_of_sparrows_sketches.webp)
+![It's silly how much some random grunge textures + distorting letters from your font can do to make something look professional. All the decorations on these cards are just parts of LETTERS that I cut out and placed in a line/pattern.](six-of-sparrows-sketches.webp)
 
 Close enough.
 
@@ -180,9 +180,9 @@ I decided to replace the "One Pair" bid, the least interesting or useful of all,
 
 I made two screenshots of the final material to showcase the 3 different card types. (These screenshots were made BEFORE I did the simulation, because I am impatient and my brain is a hyperactive mess and sometimes I do things in a weird order.)
 
-![You can see three of the four suits here; icons arranged in the usual grid. Just after finishing this, I found an image of a different set of cards that arranged its icons in a much more freeflowing/experimental way. Too late for this project, but I'll probably use that for a later card game.](six_of_sparrows_final_1.webp)
+![You can see three of the four suits here; icons arranged in the usual grid. Just after finishing this, I found an image of a different set of cards that arranged its icons in a much more freeflowing/experimental way. Too late for this project, but I'll probably use that for a later card game.](six-of-sparrows-final-1.webp)
 
-![Drawing all the possible unique bids as neat icons was a bit of a pain. But it does look good in the end, creating a cohesive style for the whole game.](six_of_sparrows_final_2.webp)
+![Drawing all the possible unique bids as neat icons was a bit of a pain. But it does look good in the end, creating a cohesive style for the whole game.](six-of-sparrows-final-2.webp)
 
 It's clear that, if I actually take the time (even just a few extra hours) to put into the visual side of my games, they can look really great.
 

@@ -2,7 +2,7 @@
 title: "Captain Flip"
 date: 2025-02-26
 emoji: "🐳"
-thumbnail_media: "captain_flip_header.webp"
+thumbnail_media: "captain-flip-header.webp"
 ---
 
 Welcome to the devlog for [Captain Flip](https://pandaqi.com/captain-flip/).
@@ -138,7 +138,7 @@ I still very much wanted this to be a kids/family game, though, so I ...
 
 The end result is something like this. (As usual, this is an image of the process, starting with a barebones tiles and trying to find a better one.)
 
-![Ugh, I always start with adding a border around my boxes for clarity, and it NEVER looks good.](captain_flip_tile_sketches.webp)
+![Ugh, I always start with adding a border around my boxes for clarity, and it NEVER looks good.](captain-flip-tile-sketches.webp)
 
 ### Fonts
 
@@ -175,9 +175,9 @@ The colors are simply chosen from a list of "most contrasting colors". I saved s
 
 It took me about half a day to prepare the data/generators, create all the graphics, and write the drawing code. The next day, I fixed any issues and polished it to get the final generated material.
 
-![The 2-action tiles of the final material.](captain_flip_final_material_1.webp)
+![The 2-action tiles of the final material.](captain-flip-final-material-1.webp)
 
-![The 1-action and 0-action tiles of the final material.](captain_flip_final_material_2.webp)
+![The 1-action and 0-action tiles of the final material.](captain-flip-final-material-2.webp)
 
 I think it looks quite colorful and suitable for children too, without being too busy or complicated. Which is especially good because it's a memory game. I like it.
 

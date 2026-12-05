@@ -1049,7 +1049,7 @@ to increase the *quality* and *performance* of the maps in the game:
     -   And because I control the "maximum size", it works for big rooms
         and small rooms alike.
 
-![One of the rare screenshots I made during development](debug_sheepe_5.webp)
+![One of the rare screenshots I made during development](debug-sheepe-5.webp)
 
 I disabled some things for the image here, such as the lighting effect.
 I feel like it shouldn't be so dramatic. Or only used during "night
@@ -1083,8 +1083,8 @@ as possible.)
 
 This works great, as you can see here:
 
-![Adding slopes](debug_sheepe_6.webp)
-![Adding slopes again](debug_sheepe_7.webp)
+![Adding slopes](debug-sheepe-6.webp)
+![Adding slopes again](debug-sheepe-7.webp)
 
 Because anything *outside* the room is *also* "a different room than
 us", none of the tiles are placed against the edge, ensuring we have a
@@ -1312,7 +1312,7 @@ So, how do we create a system like that?
 Here's what that looks like. (Ignore my extremely crappy art for the
 spikes, I needed something to test.)
 
-![Special elements (in this case, spikes) are just an extension of existing filled tiles](debug_sheepe_10.webp)
+![Special elements (in this case, spikes) are just an extension of existing filled tiles](debug-sheepe-10.webp)
 
 That was quite easy. Should work well.
 

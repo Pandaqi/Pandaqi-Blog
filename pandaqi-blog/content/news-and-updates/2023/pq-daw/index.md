@@ -2,7 +2,7 @@
 title: "PQ_DAW: A music editor for the web"
 date: 2023-02-28
 emoji: "🎼"
-thumbnail_media: "pq_daw-header2.webp"
+thumbnail_media: "pq-daw-header2.webp"
 ---
 
 PQ_DAW ( = Pandaqi DAW) is a small, limited web implementation of a "Digital Audio Workstation". It uses vanilla website code (HTML, CSS, JavaScript) and was designed to plug into the Hugo static website generator.
@@ -13,7 +13,7 @@ I created it to add interactive examples to my free [Music Mixing](https://tutor
 
 In the future, it might be used in more guides on [Pandaqi Tutorials](https://tutorials.pandaqi.com). Because, well, I went a bit overboard and turned it into much more than just small example.
 
-![An example of what the DAW looks like](pq_daw-header2.webp)
+![An example of what the DAW looks like](pq-daw-header2.webp)
 
 ## How to use it?
 

@@ -2,7 +2,7 @@
 title: "Folly & Fortune"
 date: 2025-11-26
 emoji: "🤥"
-thumbnail_media: "folly_and_fortune_header.webp"
+thumbnail_media: "folly-and-fortune-header.webp"
 ---
 
 Welcome to the devlog for my game [Folly & Fortune](https://pandaqi.com/the-luck-legends/roll/folly-and-fortune/). 
@@ -125,9 +125,9 @@ If I don't add _too many_ of these---which would grind the game to a halt---they
 
 Below are my sketches for the cards. For some reason, I have two images (v1 and v2), with seemingly very minor differences. But I'll show them both in case I forgot the reason my old self wanted two images.
 
-![v1](folly_and_fortune_sketches.webp)
+![v1](folly-and-fortune-sketches.webp)
 
-![v2](folly_and_fortune_sketches_v2.webp)
+![v2](folly-and-fortune-sketches-v2.webp)
 
 As you see, I tried to use a cartoony, wonky, scribbly, outlined style. This inherently makes it a bit more messy and "busy", so I tried to balance it ...
 
@@ -158,7 +158,7 @@ As such, I don't have much more to say here!
 
 Below is an image of the final material.
 
-![Even the expansion cards look pretty similar to this, so I thought one screenshot would suffice.](folly_material_1.webp)
+![Even the expansion cards look pretty similar to this, so I thought one screenshot would suffice.](folly-material-1.webp)
 
 ## Conclusion
 

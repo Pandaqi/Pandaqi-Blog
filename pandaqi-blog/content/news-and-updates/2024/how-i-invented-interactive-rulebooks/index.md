@@ -4,7 +4,7 @@ date: 2023-02-22
 emoji: "📖"
 ---
 
-The past few months, I've made some huge updates to this website and my (board) games on it. (Check out the other articles, like [this one](../pandaqi-games-2023-update/)) 
+The past few months, I've made some huge updates to this website and my (board) games on it. (Check out the other articles, like [this one](../2023/pandaqi-games-2023-update/)) 
 
 While I did that, a question popped up in the back of my mind. It nagged and nagged until I gave in.
 

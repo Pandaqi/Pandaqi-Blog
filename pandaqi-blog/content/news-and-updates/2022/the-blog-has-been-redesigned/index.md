@@ -2,7 +2,7 @@
 title: 'The blog has been redesigned!'
 date: 2022-10-29 10:26:32
 tags: ["update"]
-thumbnail_media: 'pandaqi_blog_consistency.webp'
+thumbnail_media: 'pandaqi-blog-consistency.webp'
 emoji: "🚧"
 ---
 
@@ -22,9 +22,9 @@ This felt like the right time to transfer the whole blog to a Hugo website. It w
 
 Here are some images of the old blog. It's very simple, very plain, very rectangular.
 
-![Old blog, homepage](pandaqi_blog_old_1.webp)
+![Old blog, homepage](pandaqi-blog-old-1.webp)
 
-![Old blog, article page](pandaqi_blog_old_2.webp)
+![Old blog, article page](pandaqi-blog-old-2.webp)
 
 ## Step 1: downloading the original website
 Fortunately, this is easy. Grav has a backup option: click it, download the zip, it has your whole website.
@@ -150,7 +150,7 @@ All that remained was grabbing the code out of all GitHub Gists and throwing the
 
 Here's an image of what a very long code block looks like:
 
-![Very long syntax highlighted code, grabbed from Timely Transports devlog](pandaqi_long_code_block.webp)
+![Very long syntax highlighted code, grabbed from Timely Transports devlog](pandaqi-long-code-block.webp)
 
 ### More consistency
 I _did_ alter the layout to be more consistent with the main website. So it uses ...
@@ -166,7 +166,7 @@ Now the blog and the main (game studio) website are more closely linked.
 
 This image of the front page shows the wobbly rectangles and fonts. I _did_ dial back the curvy underlines, because it could be overwhelming.
 
-![Image of new front page with consistent elements](pandaqi_blog_consistency.webp)
+![Image of new front page with consistent elements](pandaqi-blog-consistency.webp)
 
 ## Step 4: Cleaner content
 Because I couldn't get Grav to structure things how I liked, I ended up introducing some stupid things into the content.
@@ -207,9 +207,9 @@ I'm very much about staying small, lean, streamlined. I _need_ that because I do
 
 Here's an image of the final look. Notice how it looks way more soft and round. How it reuses those wobbly rectangles more. How it displays actual metadata in the front, instead of only a title and the first sentence. How there's a button for the table of contents.
 
-![New blog layout, front page (list)](pandaqi_blog_new_1.webp)
+![New blog layout, front page (list)](pandaqi-blog-new-1.webp)
 
-![New blog layout, single page (article)](pandaqi_blog_new_2.webp)
+![New blog layout, single page (article)](pandaqi-blog-new-2.webp)
 
 ### Emojis
 
@@ -228,7 +228,7 @@ It's not perfect. Not all icons look equally great in all browsers, and I'm some
 
 But it's a nice addition that I'll probably add to other sites as well. Very simple, but changes a lot.
 
-![Example of emoji on overview page](pandaqi_blog_emojis.webp)
+![Example of emoji on overview page](pandaqi-blog-emojis.webp)
 
 (Additionally, it helps with streamlining your ideas. If I can't find an emoji to match the article I'm writing/game I'm making ... it's probably too vague, abstract or complicated.)
 

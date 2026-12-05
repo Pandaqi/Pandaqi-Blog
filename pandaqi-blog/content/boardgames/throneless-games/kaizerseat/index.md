@@ -2,7 +2,7 @@
 title: "Kaizerseat"
 date: 2025-11-12
 emoji: "👑"
-thumbnail_media: "kaizerseat_header.webp"
+thumbnail_media: "kaizerseat-header.webp"
 ---
 
 Welcome to the devlog for my game [Kaizerseat](https://pandaqi.com/throneless-games/conquer/kaizerseat/). It's the final (and most "complex") entry in the [Throneless Games](https://pandaqi.com/throneless-games/) collection.
@@ -141,11 +141,11 @@ Drawing, of course, required some sketching and trial-and-error. You want things
 
 I guess I'm just describing the general skill of design now, so let's look at some images. Notice the part at the bottom that shows the action _type_ (text + icons around it).
 
-![This is the "small" size, so I could get a few more cards in the image. And it draws much faster during debugging.](kaizerseat_final_cards.webp)
+![This is the "small" size, so I could get a few more cards in the image. And it draws much faster during debugging.](kaizerseat-final-cards.webp)
 
 And these are the Thronecards / Seatcards. I'm still playing with font size, text alignment, and spacing / how to write these actions. Some of them can get quite long and not as easy to read if it's just one block of text. But the general idea is there.
 
-![This is the "large" size, 9 cards per standard A4 page.](kaizerseat_final_cards_thronecards.webp)
+![This is the "large" size, 9 cards per standard A4 page.](kaizerseat-final-cards-thronecards.webp)
 
 With that, the entire game was done.
 

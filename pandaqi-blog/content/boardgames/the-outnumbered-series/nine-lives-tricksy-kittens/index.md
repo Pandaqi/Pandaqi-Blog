@@ -2,7 +2,7 @@
 title: "Nine Lives: Tricksy Kittens"
 date: 2024-09-11
 emoji: "🐈"
-thumbnail_media: "nine_lives_tricksy_kittens_header.webp"
+thumbnail_media: "nine-lives-tricksy-kittens-header.webp"
 ---
 
 
@@ -407,7 +407,7 @@ All of these things are relatively minor tweaks that lead to a huge improvement 
 ### But does it work now?
 Yeah, yeah, it does. The final code is actually _really_ short and simple for these cards, as they're all the same type and very consistent in look. (The benefit of working from an established genre, namely trick-taking, instead of inventing your own completely unique game.)
 
-![A screenshot of all the 1-cards in the game.](nine_lives_tricksy_card_look.webp)
+![A screenshot of all the 1-cards in the game.](nine-lives-tricksy-card-look.webp)
 
 On the website, you can completely remove those "powers". I moved those (and a few rules to balance them) to an expansion or variant for after your first game. The game works fine without them, especially if this is your first shot at trick-taking.
 

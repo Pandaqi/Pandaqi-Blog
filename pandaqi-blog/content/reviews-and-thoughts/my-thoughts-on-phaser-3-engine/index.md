@@ -2,7 +2,7 @@
 title: "My Thoughts on Phaser 3"
 tags: ["review"]
 date: 2024-07-07
-thumbnail_media: "phaser_banner.webp"
+thumbnail_media: "phaser-banner.webp"
 ---
 
 This isn't necessarily a review of the **Phaser 3 framework**, as I think that's not terribly useful. There are so many different workflows, types of games, use cases ... that you can't really "review" whether a game engine works for everyone.

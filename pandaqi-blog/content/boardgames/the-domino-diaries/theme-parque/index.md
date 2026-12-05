@@ -2,7 +2,7 @@
 title: "Theme Parque"
 date: 2025-06-26
 emoji: "🎢"
-thumbnail_media: "theme_parque_header.webp"
+thumbnail_media: "theme-parque-header.webp"
 ---
 
 Welcome to the devlog ("developer diary") for my game [Theme Parque](https://pandaqi.com/the-domino-diaries/place/theme-parque/)
@@ -170,11 +170,11 @@ Because, whatever I tried, generative AI just didn't understand 99% of rides (an
 
 Below are three images of me trying to figure out a style, while becoming progressively more detailed or more simplified.
 
-![Iteration 1: Just to get a basic layout down.](theme_parque_sketches_1.webp)
+![Iteration 1: Just to get a basic layout down.](theme-parque-sketches-1.webp)
 
-![Iteration 2: Fully AI, side-view, use texturing and lights/shadows to make the rest match.](theme_parque_sketches_2.webp)
+![Iteration 2: Fully AI, side-view, use texturing and lights/shadows to make the rest match.](theme-parque-sketches-2.webp)
 
-![Iteration 3: Fully hand-drawn, more simplified and abstract, if not as the final look then as an in-between option.](theme_parque_sketches_3.webp)
+![Iteration 3: Fully hand-drawn, more simplified and abstract, if not as the final look then as an in-between option.](theme-parque-sketches-3.webp)
 
 Also, notice how I initially added paths below the rides ... then immediately saw this was ugly and ditched the entire thing (both in the graphics and the code). The idea was "well, rides need to connect too, so they need a path". But in practice, it just looks odd, and allowing connections from _all sides_ (to any ride) made my test games much more fun and playable.
 
@@ -186,7 +186,7 @@ I've only made quick illustrations for the base game now. I'll probably do more 
 
 But this is most of the way towards what it should be.
 
-![A screenshot of a randomly generated PDF.](theme_parque_final_material.webp)
+![A screenshot of a randomly generated PDF.](theme-parque-final-material.webp)
 
 Now I can print, cut and test!
 

@@ -2,10 +2,10 @@
 title: "Photomone"
 date: 2023-07-20
 emoji: "🐜"
-thumbnail_media: "photomone_header.webp"
+thumbnail_media: "photomone-header.webp"
 ---
 
-Welcome to my devlog for the game [Photomone](/photomone-games/draw/photomone/). It's a simple (party?) game I wanted to make for a while, but I could never quite figure out the details. That is, until I made some more games, updated my gaming website to be way more interactive, and realized what needed to happen.
+Welcome to my devlog for the game [Photomone](https://pandaqi.com/photomone-games/draw/photomone/). It's a simple (party?) game I wanted to make for a while, but I could never quite figure out the details. That is, until I made some more games, updated my gaming website to be way more interactive, and realized what needed to happen.
 
 Let me take you on that journey!
 
@@ -85,7 +85,7 @@ That's the first thing I want to make. A small library that can turn any element
 
 Below is the first barebones version of this.
 
-![First version of interactive, drawable canvas on website.](photomone_interactive_drawing.webp)
+![First version of interactive, drawable canvas on website.](photomone-interactive-drawing.webp)
 
 ### Random maps
 
@@ -111,7 +111,7 @@ I've needed this so often, that the function "getRandomWeighted" is part of my g
 
 Below is the barebones implementation of this algorithm.
 
-![First version of the map generation.](photomone_random_maps.webp)
+![First version of the map generation.](photomone-random-maps.webp)
 
 As you see, there are issues here. The edges are ugly and get "bunched up". I also immediately realized I need a _lot_ of points for this game to work. It's actually really tough to draw something this way! (Which is another reason why I want to create more interactive tools for my games, so it's easier to test gameplay _by myself_.) But those are problems for later.
 
@@ -144,9 +144,9 @@ But these worries are for later. For now, I just need to support all three metho
 
 Below are the first versions of the printable word cards (for which I really need to find some decoration that makes it look less bland) and the simple game interface (to get words on your smartphone).
 
-![Screenshot of printable word cards in PDF, randomly generated.](photomone_early_word_cards.webp)
+![Screenshot of printable word cards in PDF, randomly generated.](photomone-early-word-cards.webp)
 
-![Screenshot of digital interface for drawing random words](photomone_early_interface.webp)
+![Screenshot of digital interface for drawing random words](photomone-early-interface.webp)
 
 ## Now the actual rules
 
@@ -359,9 +359,9 @@ That was _actually_ 80% of the reason why the original, square boards looked bad
 
 I'd already implemented the elliptical/oval outline, so here's a comparison. Also, you can see I've added the target score (top left) and the option to print words on paper (and it doesn't look ugly).
 
-![Screenshot of random maps with a SQUARE border.](photomone_square_edge_example.webp)
+![Screenshot of random maps with a SQUARE border.](photomone-square-edge-example.webp)
 
-![Screenshot of random maps with a JAGGED ELLIPSE border.](photomone_ellipse_edge_example.webp)
+![Screenshot of random maps with a JAGGED ELLIPSE border.](photomone-ellipse-edge-example.webp)
 
 {{% remark %}}
 I didn't completely "randomly" change the ellipse edge points. I used a simple noise function to make sure the ellipse outline was pulled apart in a somewhat regular way. So, if one point was pulled 50px more to the left, the point next to it wouldn't completely go 100px _the other way_, creating an ugly saw-like pattern across the border. Their randomness transitions smoothly.
@@ -408,7 +408,7 @@ Let me show you what I mean with this "style".
 
 I drew the icons for special locations.
 
-![Current spritesheet for all point types (not final, but close).](photomone_devlog_point_types.webp)
+![Current spritesheet for all point types (not final, but close).](photomone-devlog-point-types.webp)
 
 By now, we know that we need _a lot of points_, which means they _can't be very large_. So the icons had to be extremely simple. Easy to see and identify on small sizes.
 
@@ -423,7 +423,7 @@ Similarly, I've decided to include **no** special dots in the base game. In my e
 
 This does make the maps even more boring. (All dots are the same tiny, black one.) So, I decided to just assign random colors to points in the base game :p
 
-![Image example of final (pre-playtest) Photomone map](photomone_devlog_final_map.webp)
+![Image example of final (pre-playtest) Photomone map](photomone-devlog-final-map.webp)
 
 ### "Pausing" a drawing
 
@@ -513,7 +513,7 @@ I made this---and then realized I was being stupid again. The whole point of the
 
 So I conceded and marked this expansion as "not usable with the digital word interface".
 
-![Image of the word interface (with expansions enabled, so buttons to +/- anything.)](photomone_devlog_word_interface.webp)
+![Image of the word interface (with expansions enabled, so buttons to +/- anything.)](photomone-devlog-word-interface.webp)
 
 ### Issue 3: word difficulty
 
@@ -558,10 +558,10 @@ The boards were near perfect. Enough points to draw something, but also enough s
 Below are images of some test games (using different expansions/ways to play).
 
 {{% image-gallery columns="2" %}}
-![Base game, words on the board](photomone_playtest_base_wordsonpaper.webp)
-![Base game, no words on the board](photomone_playtest_base_regular.webp)
-![First expansion (sneaky spots)](photomone_playtest_expansions_sneaky.webp)
-![First + second expansion (sneaky spots + action ants)](photomone_playtest_expansions_both.webp)
+![Base game, words on the board](photomone-playtest-base-wordsonpaper.webp)
+![Base game, no words on the board](photomone-playtest-base-regular.webp)
+![First expansion (sneaky spots)](photomone-playtest-expansions-sneaky.webp)
+![First + second expansion (sneaky spots + action ants)](photomone-playtest-expansions-both.webp)
 {{% /image-gallery %}}
 
 Games took 20-30 minutes, as expected. Because you can freely rotate the paper (while drawing or guessing), orientation is also never an issue.

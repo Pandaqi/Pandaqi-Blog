@@ -115,16 +115,6 @@ Give each type a distinct color and you get a map that both *looks good* and *is
 
 ## Lesson #1: Sloppy random generation is fine
 
-Below are some images of my work-in-progress random world generator:
-
-![The basic setup, first try.](devlog-tackling-tourists.webp)
-
-![Making it look prettier.](devlog-tackling-tourists-2.webp)
-
-![Making it look prettier again.](devlog-tackling-tourists-2.webp)
-
-![Added height differences between countries to set them apart and add variation.](devlog-tackling-tourists-heightdiffs.webp)
-
 It actually generates quite awesome worlds, with well-defined countries and seas and stuff. But there's no "genius algorithm" behind it.
 
 It does this:
@@ -152,14 +142,6 @@ With my "dumb" method, I can control country size, amount of sea, height differe
 (The rest of the week was spent *adding stuff to ensure each random world was actually fun to play*, which had nothing to do with the random generation algorithm anymore.)
 
 The code isn't even (terribly) optimized. I know that each level is a single screen, and needs to have large enough tiles for 4 players, which restricts the scope. Yeah, I would need that performance if I needed worlds that are 1000x1000 tiles. But right now, the biggest one (I would consider "fun to play") is more like 50x25.
-
-Below are some more images of the maps a few days later.
-
-![Already getting some UI going and getting a feel for how big/varied things should be.](devlog-tackling-tourists-maplater1.webp)
-
-![Same thing, just a different generation.](devlog-tackling-tourists-maplater2.webp)
-
-![A few days later, we have actual tourists spawning + checking if they visited.](devlog-tackling-tourists-firstlandmarks.webp)
 
 ## Lesson #2: Flock behavior is cool, but not what I needed
 
@@ -430,9 +412,9 @@ As it turns out, I could! One day, when I just went to bed, the idea popped into
 
 "What if we display the tutorial as *cards*? Each level has 1-3 cards. Pressing a button *flips* the first card and shows its content. Press a button again to flip the next one, and so on until you've seen all cards. Then the game starts."
 
-![This wasn't the first version, but one with lots of other things already implemented. I forgot to take a screenshot while developing this.](tourists_tutorial_1.webp)
+![This wasn't the first version, but one with lots of other things already implemented. I forgot to take a screenshot while developing this.](tourists-tutorial-1.webp)
 
-![But the general idea of the tutorial system is hopefully clear.](tourists_tutorial_2.webp)
+![But the general idea of the tutorial system is hopefully clear.](tourists-tutorial-2.webp)
 
 This has several clear benefits:
 

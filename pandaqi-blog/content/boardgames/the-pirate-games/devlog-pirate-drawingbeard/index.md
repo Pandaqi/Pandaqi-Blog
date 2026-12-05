@@ -1,6 +1,6 @@
 ---
 title: 'Pirate Drawingbeard'
-thumbnail_media: pirate_drawingbeard_header.webp
+thumbnail_media: pirate-drawingbeard-header.webp
 categories: ["blog"]
 tags: ["devlog"]
 date: 2022-07-28 12:00:00
@@ -59,9 +59,9 @@ making the same mistakes:
 
 I created these sketches to get an idea of how this game will work:
 
-![First Sketch of Hint Icons](first_sketch_hint_types.webp)
+![First Sketch of Hint Icons](first-sketch-hint-types.webp)
 
-![First Sketch of Map & Hints](first_sketch_maps.webp)
+![First Sketch of Map & Hints](first-sketch-maps.webp)
 
 ## Map
 
@@ -231,9 +231,9 @@ This is okay for now. We'll improve later if needed.
 
 ### The result
 
-![Look of the final map, for now, picture 1](pirate_drawingbeard_maps_1.webp)
+![Look of the final map, for now, picture 1](pirate-drawingbeard-maps-1.webp)
 
-![Look of the final map, for now, picture 2](pirate_drawingbeard_maps_2.webp)
+![Look of the final map, for now, picture 2](pirate-drawingbeard-maps-2.webp)
 
 I think they look great already.
 
@@ -413,9 +413,9 @@ text for me to check.
 
 That's working now. Let's see:
 
-![Hints for the map, written like text for now](pirate_drawingbeard_hints_text_1.webp)
+![Hints for the map, written like text for now](pirate-drawingbeard-hints-text-1.webp)
 
-![Hints for the map, written like text for now](pirate_drawingbeard_hints_text_2.webp)
+![Hints for the map, written like text for now](pirate-drawingbeard-hints-text-2.webp)
 
 ### Visualizing the hints
 
@@ -471,11 +471,11 @@ above the map, for debugging purposes.
 
 Here's what it looks like:
 
-![Map with visual hints above it, picture 1](pirate_drawingbeard_hints_visual_1.webp)
+![Map with visual hints above it, picture 1](pirate-drawingbeard-hints-visual-1.webp)
 
-![Map with visual hints above it, picture 2](pirate_drawingbeard_hints_visual_1.webp)
+![Map with visual hints above it, picture 2](pirate-drawingbeard-hints-visual-1.webp)
 
-![Map with visual hints above it, picture 3](pirate_drawingbeard_hints_visual_1.webp)
+![Map with visual hints above it, picture 3](pirate-drawingbeard-hints-visual-1.webp)
 
 I think that's pretty nice :) I'm not sure about the clarity of some
 hints, but I can always change that later. The important thing is that
@@ -503,7 +503,7 @@ possible for water.
 
 It just looked and felt better/simpler that way.
 
-![Map with improved placement of water tiles](pirate_drawingbeard_water_generation.webp)
+![Map with improved placement of water tiles](pirate-drawingbeard-water-generation.webp)
 
 ### Redundant Hints
 
@@ -596,7 +596,7 @@ create too much visual chaos.
 (Especially because I did my best to push them as far into the edge as
 possible, leaving enough whitespace around the tile type icon.)
 
-![Map with correct edge symbols on the tiles](pirate_drawingbeard_edge_symbols.webp)
+![Map with correct edge symbols on the tiles](pirate-drawingbeard-edge-symbols.webp)
 
 ### Speed & Optimizations
 
@@ -681,9 +681,9 @@ length. The hints about them are now useful again.
 list of options that's equal to the total number of *network tiles* (or
 close to it), I deem it a bad hint and skip it.)
 
-![Map with networks generated between the tiles, picture 1](pirate_drawingbeard_networks_1.webp)
+![Map with networks generated between the tiles, picture 1](pirate-drawingbeard-networks-1.webp)
 
-![Map with networks generated between the tiles, picture 2](pirate_drawingbeard_networks_2.webp)
+![Map with networks generated between the tiles, picture 2](pirate-drawingbeard-networks-2.webp)
 
 ## Finalizing the game
 
@@ -876,9 +876,9 @@ Small stuff like that. I think I've covered everything now.
 
 Here are pictures of the final maps, including visual hints and expansions.
 
-![Final map, everything turned on](pirate_drawingbeard_final_1.webp)
+![Final map, everything turned on](pirate-drawingbeard-final-1.webp)
 
-![Final map, everything turned off](pirate_drawingbeard_final_2.webp)
+![Final map, everything turned off](pirate-drawingbeard-final-2.webp)
 
 ## Testing & Improving
 

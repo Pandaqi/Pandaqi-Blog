@@ -2,10 +2,10 @@
 title: "Photomone: Digital Antists"
 date: 2023-08-20
 emoji: "🐜"
-thumbnail_media: "photomone_digital_antists_header.webp"
+thumbnail_media: "photomone-digital-antists-header.webp"
 ---
 
-Welcome to my devlog for the game [Photomone: Digital Antists](/photomone-games/draw/photomone-digital-antists/). As expected, it's part of the [Photomone Games](/photomone-games/) project.
+Welcome to my devlog for the game [Photomone: Digital Antists](https://pandaqi.com/photomone-games/draw/photomone-digital-antists/). As expected, it's part of the [Photomone Games](https://pandaqi.com/photomone-games/) project.
 
 While developing that game, I invented some "expansions", that quickly turned into completely separate ideas that should just be separate games. This was the second of those.
 
@@ -67,9 +67,9 @@ Even then, I wanted to conserve space. How could I do that?
 
 Any other information is only shown _between turns_. (Such as your total score or how many turns are left.)
 
-![Image of the drawing phase, with highly simplified interface.](photomone_digital_draw_phase.webp) 
+![Image of the drawing phase, with highly simplified interface.](photomone-digital-draw-phase.webp) 
 
-![Image of the drawing phase, after drawing some lines and doing stuff.](photomone_digital_draw_phase_active.webp) 
+![Image of the drawing phase, after drawing some lines and doing stuff.](photomone-digital-draw-phase-active.webp) 
 
 ## Creating the tutorial
 
@@ -81,9 +81,9 @@ It's a digital game, so there is no rulebook. Instead, the game has to teach its
 
 On the main page, there's a (small) settings box for starting the game. You can disable this tutorial there, if you already know the game. Similarly, that's where you choose the difficulty of words, the length of the game, any expansions, etcetera.
 
-![Image of the tutorial interface](photomone_digital_tutorial.webp) 
+![Image of the tutorial interface](photomone-digital-tutorial.webp) 
 
-![Image of the word picking interface beneath it, once you clicked away the tutorial](photomone_digital_word_pick.webp) 
+![Image of the word picking interface beneath it, once you clicked away the tutorial](photomone-digital-word-pick.webp) 
 
 ## Adding depth
 
@@ -134,7 +134,7 @@ In the end, I decided to remove any UI for this, and make it entirely interactiv
 * First of all, because that is just the most efficient and useful way to do it. People want to know what a point does _when they encounter it on their turn_, not before or after.
 * Secondly, because I didn't have space for more UI elements. The game now fits neatly on a mobile screen (with no or minimal scrolling ever needed) and looks clean---I didn't want to introduce even more icons/buttons.
 
-![Image of the powerup hints, a simple overlay you can toggle on top of the canvas](photomone_digital_powerup_hints.webp) 
+![Image of the powerup hints, a simple overlay you can toggle on top of the canvas](photomone-digital-powerup-hints.webp) 
 
 {{% remark %}}
 Also, this means that the main page for this game is very short and simple. It doesn't explain anything. There is no rulebook, no overview of all powerups, nothing. Because it's not needed.

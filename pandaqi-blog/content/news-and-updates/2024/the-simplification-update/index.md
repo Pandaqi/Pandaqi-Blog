@@ -69,9 +69,9 @@ Similarly, some of those oldest games did NOT have an icon or header, so I had t
 
 **Simplification:** headers are ALWAYS darkened, the colors for the text are standardized to the same thing, and every game MUST have a header and square icon.
 
-![A screenshot of the current front page of the public website.](pandaqi_banners_old.webp)
+![A screenshot of the current front page of the public website.](pandaqi-banners-old.webp)
 
-![A screenshot of the new banners. Smaller text, tags to help out, standardized colors, only the button changes color based on overall game setting.](pandaqi_banners_new.webp)
+![A screenshot of the new banners. Smaller text, tags to help out, standardized colors, only the button changes color based on overall game setting.](pandaqi-banners-new.webp)
 
 ### Styles
 
@@ -85,7 +85,7 @@ In the metadata of game pages, I can set `invertStyles` to true. This simply mea
 
 Below is an image of one of my oldest games in this new default style. I made it in a period where I really wasn't feeling it, so the page was barebones and ugly, so I decided to just remove all styles and use it as the test ground for these default styles.
 
-![Just white background, black text, some things to make it look a little nicer, that's it.](pandaqi_default_style.webp)
+![Just white background, black text, some things to make it look a little nicer, that's it.](pandaqi-default-style.webp)
 
 Then, each project should only have **one** `shared.scss` file. To make this conversion, I
 
@@ -129,7 +129,7 @@ In this situation, I _still_ have to actually type the shortcode ( = a made-up k
 
 Below is an example of a page (of an upcoming game) that completely uses those automatic templates.
 
-![The tagline+metadata is taken from my metadata. The download instructions are identical to almost all other games. The first sentence of the material section is auto-added as well.](pandaqi_auto_templates.webp)
+![The tagline+metadata is taken from my metadata. The download instructions are identical to almost all other games. The first sentence of the material section is auto-added as well.](pandaqi-auto-templates.webp)
 
 As you can imagine, this shrank the size/complexity of this game page (and basically every other one) to just a few keywords and the custom settings for this game.
 

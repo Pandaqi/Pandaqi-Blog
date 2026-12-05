@@ -4,7 +4,7 @@ date: 2023-04-08
 emoji: "🎮"
 ---
 
-A few months ago, I already [wrote an article](/news-and-updates/pandaqi-games-2023-update) about a huge update to Pandaqi games. Behind the scenes, lots of code was removed and improved, leading to the creation of a few "tools" that handle everything for all pages.
+A few months ago, I already [wrote an article](/news-and-updates/2023/pandaqi-games-2023-update/) about a huge update to Pandaqi games. Behind the scenes, lots of code was removed and improved, leading to the creation of a few "tools" that handle everything for all pages.
 
 A great, great improvement. It allowed me to create 5+ polished, finished games in the mean time. 
 

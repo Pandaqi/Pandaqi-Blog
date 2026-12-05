@@ -21,7 +21,7 @@ You can find it [on GitHub](https://github.com/pandaqi/pq-bamboo).
 
 Below is an overview of the Bamboo "grammar", with technical details left out.
 
-![Overview of (almost) full Bamboo grammar](bamboo_grammar.webp)
+![Overview of (almost) full Bamboo grammar](bamboo-grammar.webp)
 
 ## Why?
 
@@ -42,7 +42,7 @@ Below, both are explained (in this order).
 
 Here's a screenshot of what Bamboo looks like on my website.
 
-![Visual of a highlighted Bamboo code block](pq_bamboo-header.webp)
+![Visual of a highlighted Bamboo code block](pq-bamboo-header.webp)
 
 Having created this language, though, I know have a much better understanding of how to do it _well_. So I might build on this language and create a proper (fast, robust) parser in the future.
 

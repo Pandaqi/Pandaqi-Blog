@@ -2,7 +2,7 @@
 title: "Booksmack"
 date: 2025-07-26
 emoji: "📖"
-thumbnail_media: "booksmack_final_material.webp"
+thumbnail_media: "booksmack-final-material.webp"
 ---
 
 Welcome to the devlog for my game [Booksmack](https://pandaqi.com/swiftsmash-saga/tap/booksmack/). The game is part of the _SwiftSmash Saga_ collection, which is all about games where you simultaneously reveal cards and must then be the first to _smash_ (or just tap/pick) the "right card".
@@ -95,13 +95,13 @@ That's it. It took me a few minutes to sketch, then a few minutes to code, and i
 
 Below are the sketches and my notes.
 
-![The colors were for the possibility that I wanted to give expansions/types of cards differently colored backgrounds. I decided to NOT do that, however. Mostly for consistency and because of that challenge.](booksmack_sketch.webp)
+![The colors were for the possibility that I wanted to give expansions/types of cards differently colored backgrounds. I decided to NOT do that, however. Mostly for consistency and because of that challenge.](booksmack-sketch.webp)
 
 This transferred quite easily to my website, wich draws all cards on the fly and generates the final PDF. A few sizes and positions changed slightly, but that's all.
 
 Below is the final material. I purposely exported a PDF with _all_ expansions (small size), so I could get a screenshot with multiple types of cards.
 
-![Some regular letters and some punctuation cards.](booksmack_final_material.webp)
+![Some regular letters and some punctuation cards.](booksmack-final-material.webp)
 
 {{% remark %}}
 Because this game is all about LETTERS and GLYPHS, the graphics needed for all the material ... are just two simple images. Background + Box for action text. Nothing else. This is extremely minimal compared to all other games I've made, and a reason why this development felt effortless and quick. In fact, I am tempted to use this more often from now on---just use more text or the pretty font I've chosen for an interesting card, instead of drawing all these graphics and icons :p

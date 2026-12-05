@@ -2,7 +2,7 @@
 title: "Fiddlefoo"
 date: 2025-12-26
 emoji: "🎻"
-thumbnail_media: "fiddlefoo_header.webp"
+thumbnail_media: "fiddlefoo-header.webp"
 ---
 
 Welcome to the devlog for the game [Fiddlefoo](https://pandaqi.com/fiddlefoo/). In this article, I'll talk about the process behind developing the game, problems I solved, why I made certain decisions, and hopefully more interesting or instructive bits.
@@ -130,7 +130,7 @@ But I don't want to overcomplicate simple card games that _just work_. So I stop
 
 You can see some general early sketches below.
 
-![A few steps in the exploration process to find a suitable card design.](fiddlefoo_sketches.webp)
+![A few steps in the exploration process to find a suitable card design.](fiddlefoo-sketches.webp)
 
 After all this time, I'm quite good at finding fonts, and I also have a big library/backlog of "pretty fonts to use for a project of type X or Y". This quickly led me to a nice and readable serif font for longer text (such as actions on cards), and a classical-music-like font for the numbers and headings. I especially liked that this heading font was very _thick_, which always helps make things more readable and approachable in general.
 

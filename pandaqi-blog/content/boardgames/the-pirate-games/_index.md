@@ -1,6 +1,6 @@
 ---
 title: 'The Pirate Games'
-thumbnail_media: 'devlog-pirate-drawingbeard/pirate_drawingbeard_header.webp'
+thumbnail_media: 'devlog-pirate-drawingbeard/pirate-drawingbeard-header.webp'
 date: 2022-07-17 12:00:00
 emoji: "🏴‍☠️"
 ---

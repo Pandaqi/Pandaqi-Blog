@@ -2,7 +2,7 @@
 title: "I Bid You Not"
 date: 2025-02-26
 emoji: "🏷️"
-thumbnail_media: "i_bid_you_not_header.webp"
+thumbnail_media: "i-bid-you-not-header.webp"
 ---
 
 Welcome to the devlog for [I Bid You Not](https://pandaqi.com/i-bid-you-not/)
@@ -117,7 +117,7 @@ This also meant the rest of the tile had to match. I thought about things relate
 
 All of this has simple, black, not-perfectly-straight borders around it. As if it's all a cartoony sketch somebody did. (In which case the trick is always to make it just _clean enough_ that it's not messy or annoying.)
 
-![As usual, I leave remarks or todos for myself through these sketches as well. My workflow is messy by design, but I DO write everything down.](i_bid_you_not_sketches_v1.webp)
+![As usual, I leave remarks or todos for myself through these sketches as well. My workflow is messy by design, but I DO write everything down.](i-bid-you-not-sketches-v1.webp)
 
 {{% remark %}}
 Never trust the colors on those sketches. They're usually made late at night, as the last todo item of the day, which means my screen has a blue light filter on and I can't judge colors. In this case, also don't trust the fonts, they were placeholders from a previous game.
@@ -133,9 +133,9 @@ Thanks to a relatively simple art style and minimal material requirements, the j
 
 So, here are screenshots of the final material.
 
-![The first few tiles.](i_bid_you_not_final_1.webp)
+![The first few tiles.](i-bid-you-not-final-1.webp)
 
-![Some of the middle tiles, including one without action.](i_bid_you_not_final_2.webp)
+![Some of the middle tiles, including one without action.](i-bid-you-not-final-2.webp)
 
 Including both expansions, this comes down to 8 pages to print and cut. That's pretty much the maximum amount I've established over the years, so that's fine. (Base game 4 or 5 pages, expansions should add only 1 or 2 each.)
 

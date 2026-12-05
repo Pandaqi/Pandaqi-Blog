@@ -15,7 +15,7 @@ I write this to help anybody else with such problems, but also to help _myself_ 
 
 In my GridMapper, I can define the size and margins of a page. All games on my website simply reuse the same default value for this, but it can obviously be anything. (If you want to print on another paper size, or with more space around it, change those variables.)
 
-![The basic structure of the page: what input we want and what output we produce.](1_gridmapper_input_output.webp)
+![The basic structure of the page: what input we want and what output we produce.](1-gridmapper-input-output.webp)
 
 The only important variable from now on is the `innerSize`, because that is the space we actually have for our elements.
 
@@ -44,7 +44,7 @@ This works because rectangles are simple and predictable. When placing them, the
 
 In other words: for rectangles the **distance between elements** is equal to the **size of the element**. This is _not_ true for other grid types, which is where the problems will arise.
 
-![Simple example of calculating values for a basic rectangular grid.](2_gridmapper_rectangle_grids.webp)
+![Simple example of calculating values for a basic rectangular grid.](2-gridmapper-rectangle-grids.webp)
 
 You might not want elements to be full size. Or maybe you want elements to fill all available space, but be _square_. This will lead to empty space not being filled.
 
@@ -54,7 +54,7 @@ As such, we need to calculate how much space we have left, and distribute that e
 * Subtract this from `innerSize` (the maximum space we have)
 * Divide `spaceUsed` by the number of elements, and now you have the space needed around each element. Add half of it in the front and you've centered the element.
 
-![How extra padding and spacing around elements (for centering) is calculated automatically.](3_gridmapper_extra_spacing.webp)
+![How extra padding and spacing around elements (for centering) is calculated automatically.](3-gridmapper-extra-spacing.webp)
 
 This simple system powered my website for a good year, without issues, until I needed those other types of grids.
 
@@ -89,7 +89,7 @@ Our calculations above would be entirely correct ... if we didn't care about bro
 
 But we don't want elements to be cut off. We need to calculate the amount that is cut off and _add_ it to our fake dimensions. (So that it's taken into account _completely_.) In this case, it's literally half a triangle, so the number to add to our fake dimensions is `0.5`. Later on, we'll generalize this number for all shapes.
 
-![Explanation and example of calculating values for a triangle grid.](4_gridmapper_triangle_grids.webp)
+![Explanation and example of calculating values for a triangle grid.](4-gridmapper-triangle-grids.webp)
 
 This way, we can reuse the simple code for rectangle grids for all the details (sizing, placement, etcetera). But the elements will be scaled to fit as much space as it can.
 
@@ -125,7 +125,7 @@ Doing the same thing as before, our "fake dimensions" are
 * Horizontally, (dimX / 1.41) + (1.0 - 0.71)
 * Vertically, (dimY / 0.71) + (1.0 - 1.41)
 
-![Explanation and example of calculating values for a circular grid.](5_gridmapper_circle_grids.webp)
+![Explanation and example of calculating values for a circular grid.](5-gridmapper-circle-grids.webp)
 
 But wait ... wait wait wait ... something isn't right yet. Every second column needs to be offset entirely. As you see in the image, the second circle (in each row) is pushed downward. 
 
@@ -164,7 +164,7 @@ On odd columns, add `0.5 * 0.87 * sizeY` to the Y coordinate.
 
 The image below also provides an alternative way to see that "cut off" shape. Because we've squished the shapes together, the _last_ shape isn't included completely. That's why we need to add `1.0 - offset`, because that's the part (of that final shape) that is left out.
 
-![Explanation and example of calculating values for a hexagon grid.](6_gridmapper_hexagon_grids.webp)
+![Explanation and example of calculating values for a hexagon grid.](6-gridmapper-hexagon-grids.webp)
 
 Hexagons are awesome---they're also the bane of my existence when it comes to developing games and grids around them.
 

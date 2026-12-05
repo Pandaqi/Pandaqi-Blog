@@ -2,7 +2,7 @@
 title: "Finger Food"
 date: 2024-01-25
 emoji: "🖐️"
-thumbnail_media: "finger_food_header.webp"
+thumbnail_media: "finger-food-header.webp"
 ---
 
 Welcome to the devlog for my game [Finger Food](https://pandaqi.com/waitless-games/play/finger-food/). I'll (briefly) explain the design process for the game. Where did the idea come from? How did I develop it? What interesting problems did I have to solve?
@@ -164,7 +164,7 @@ The only thing we change is how it's _displayed_.
 
 A game about pies and candy feels like it should be colorful and playful. So what did I decide to do? Well, see for yourself.
 
-![Of course, everything else (colors, design, wobbliness) is placeholder.](wobbly_grid_v1.webp)
+![Of course, everything else (colors, design, wobbliness) is placeholder.](wobbly-grid-v1.webp)
 
 The edges of the squares are moved around randomly to create "wobbly squares". But it's not in a chaotic or uncontrolled way: they're still clearly squares of roughly the same size.
 
@@ -211,7 +211,7 @@ I also realized they could just be regular size. (No need for a 2x1 or 2x2 area 
 
 So, the final grid (at least for now) has 8 * 6 = 48 squares. This is enough for any player count or content, but still large enough to fit tutorial/explanation.
 
-![First sketches of the tutorials needed for the base game + optional expansions.](hand_pies_tutorial_squares.webp)
+![First sketches of the tutorials needed for the base game + optional expansions.](hand-pies-tutorial-squares.webp)
 
 ### Art style
 
@@ -239,7 +239,7 @@ AI can't know the exact colors I want, or dimensions, or the style of the other 
 
 Below are the initial versions of these sprites.
 
-![A screenshot from inside my graphics software, with all icons neatly laid out in a spritesheet](hand_pies_assets_overview.webp)
+![A screenshot from inside my graphics software, with all icons neatly laid out in a spritesheet](hand-pies-assets-overview.webp)
 
 You can see comments here and there about having to manually add thicker outlines, or change colors, or redraw something. Because I've already done many games with really cartoony or colorful designs, I wanted something a bit more vintage and subdued. Slightly more realistic or detailed, without going too dark.
 
@@ -263,7 +263,7 @@ So, instead, let's ...
 
 Below were my first experiments with how to _display_ such a value.
 
-![First tries at displaying extra data for one specific cell.](hand_pies_testing_money_overlay.webp)
+![First tries at displaying extra data for one specific cell.](hand-pies-testing-money-overlay.webp)
 
 I think this is a fine start. 
 
@@ -385,7 +385,7 @@ Though I do know that I have the tendency to add _too much stuff_ to my games. I
 
 After inserting all ingredients + machines + tutorials for them, boards look like this. (I also added some polish things that I'll talk about later---I took this screenshot too late and didn't have something from this actual version.)
 
-![It looks okay, but surely lacks some refinement and consistency.](hand_pies_boards_v0.8.webp)
+![It looks okay, but surely lacks some refinement and consistency.](hand-pies-boards-v0-8.webp)
 
 As you see, icons and spaces are actually quite _large_. This helps prevent the issue of not being able to see what is underneath your finger while playing ;)
 
@@ -422,7 +422,7 @@ While implementing this, I found a few minor improvements:
 * Randomly, recipes are inverted. If you (accidentally) grab these recipes, you actually get NEGATIVE points.
 * Before displaying, the recipe is sorted alphabetically, so that the same types are displayed next to each other. (Looks more neat. Otherwise you might get silly stuff like "CAKE + COOKIE + CAKE + COOKIE = 6 points")
 
-![Check the recipe book in the bottom right. The cookie is rare, so it only appears in one ingredient, but worth a LOT.](hand_pies_recipe_book.webp)
+![Check the recipe book in the bottom right. The cookie is rare, so it only appears in one ingredient, but worth a LOT.](hand-pies-recipe-book.webp)
 
 ## Fixed Fingers
 
@@ -444,7 +444,7 @@ As mentioned before, a square can only have _one_ type of extra data. They eithe
 
 Below is an example of this. (It also shows money being enabled, because I forgot to show that before, as it was one of the first things that was implemented.)
 
-![Baguettes can't be used by thumb or ring finger. Butter costs 5 money.](hand_pies_fixed_fingers_and_money.webp)
+![Baguettes can't be used by thumb or ring finger. Butter costs 5 money.](hand-pies-fixed-fingers-and-money.webp)
 
 Also notice how things are already balanced at this stage. Butter and baguette are the _strongest_ cells in this game, so they get the restrictions. 
 

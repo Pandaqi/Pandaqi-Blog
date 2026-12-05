@@ -2,10 +2,10 @@
 title: "Keebble: Knickknack"
 date: 2023-05-20
 emoji: "📘"
-thumbnail_media: "keebble_knickknack_header.webp"
+thumbnail_media: "keebble-knickknack-header.webp"
 ---
 
-Welcome to my devlog for the game [Keebble Knickknack](/keebble-games/spell/keebble-knickknack/). As expected, it's part of the [Keebble Games](/keebble-games/) project.
+Welcome to my devlog for the game [Keebble Knickknack](https://pandaqi.com/keebble-games/spell/keebble-knickknack/). As expected, it's part of the [Keebble Games](https://pandaqi.com/keebble-games/) project.
 
 When thinking about how to make an improved Scrabble-like game, I got three ideas at the same time. The original version of Keebble was the easiest one to make. This idea was the second easiest to make.
 
@@ -168,7 +168,7 @@ Usually, I need at least 10--20 of these tiny rules and exceptions to make rando
 
 Below is a quick screenshot of the interface. In Mobile Mode, on my laptop. Because I imagine most people will use it that way, instead of placing a full PC on the table :p
 
-![Screenshot of the interface, near the end of a 3-player round.](keebble_knickknack_interface_screenshot.webp)
+![Screenshot of the interface, near the end of a 3-player round.](keebble-knickknack-interface-screenshot.webp)
 
 ## Finishing
 
@@ -267,13 +267,13 @@ The first playtest for this game was actually very funny. It was a 2 player game
 
 If I hadn't been able to squeeze two extra points from my very last turn, by placing a strategic wall that formed a new word, I would have lost. Here's a picture of the game over screen on my phone:
 
-![Image of my phone at the end of the first---very close---playtest for Keebble Knickknack.](playtest_keebble_knickknack_first_one_close.webp)
+![Image of my phone at the end of the first---very close---playtest for Keebble Knickknack.](playtest-keebble-knickknack-first-one-close.webp)
 
 Yeah, I had no idea which obscure button combination takes screenshots on my phone, so my sister just took a picture with her own phone of my phone xD It works, I guess? She did quip that this felt like what older people do who don't understand technology. Like using Google to search for Google.
 
 Also, here's the actual final paper for that game (I believe). As always, we played in Dutch.
 
-![Image of the final paper for a 2-player game (no expansions)](keebble_paper_after_playtest.webp)
+![Image of the final paper for a 2-player game (no expansions)](keebble-paper-after-playtest.webp)
 
 ## Conclusion
 

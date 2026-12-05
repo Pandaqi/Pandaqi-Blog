@@ -2,7 +2,7 @@
 title: "The Mist"
 date: 2025-01-26
 emoji: "☁️"
-thumbnail_media: "the_mist_header.webp"
+thumbnail_media: "the-mist-header.webp"
 ---
 
 Welcome to the devlog ("developer diary") for my game [The Mist](https://pandaqi.com/the-mist/).
@@ -58,7 +58,7 @@ And that's really all we need.
 
 Below is a very rudimentary sketch.
 
-![This is really just to figure out how much should fit in the sidebar and basic colors.](board_sketch_v1.webp)
+![This is really just to figure out how much should fit in the sidebar and basic colors.](board-sketch-v1.webp)
 
 ### Cell Types
 I can't really say much about this. I simply brainstorm all possible ways you might _score_ in such a game. All useful _actions_ you might want to take, either to help yourself or hinder opponents.
@@ -201,13 +201,13 @@ As such, the following cycle repeated itself several times.
 
 For example, look at one of these very early boards. I tried to make the background almost entirely _dark_, just to make the icons stand out more. (Needless to say, this didn't look great _and_ it would've been murder on your ink cartridges.)
 
-![Also, yes, I still used the sidebar image from Magnetman as I hadn't replaced it with the Mist one yet.](mist_board_early_version.webp)
+![Also, yes, I still used the sidebar image from Magnetman as I hadn't replaced it with the Mist one yet.](mist-board-early-version.webp)
 
 Now compare that to the (mostly final) version. It has bright colors. The icons have a _much_ thicker outline and shadow to make them pop. (I also increased contrast and brightness for many of them, with a filter of the same name in my graphics software.) 
 
 There's a slight _world map_ texture behind the whole thing, just enough to make it look way more polished. Such polishing steps always take way longer than I want, but they do pay off in the end.
 
-![I'll still simplify some of the icons, because they're just too detailed when displayed so small, especially if you want an even larger board than this.](mist_board_later_version.webp)
+![I'll still simplify some of the icons, because they're just too detailed when displayed so small, especially if you want an even larger board than this.](mist-board-later-version.webp)
 
 ## Playtesting
 So I created some boards, printed them, and tested the game.
@@ -220,7 +220,7 @@ The bad thing is that it's not great at the moment.
 
 Below is an image of the very first test game. 
 
-![There were 3 players. All the notes scribbled around were my own ideas, feedback, potential solutions, etcetera written _after_ the game.](mist_first_playtest.webp)
+![There were 3 players. All the notes scribbled around were my own ideas, feedback, potential solutions, etcetera written _after_ the game.](mist-first-playtest.webp)
 
 ### Problem 1
 **Problem 1: Too much freedom.** You can always walk to any (free) adjacent square. This means that players quickly learn to just "snake" across the board: you move to the other players as quickly as possible to "cut off" your chunk of the board. Once done, you just finish the game by collecting all squares in your chunk (which nobody else can reach).

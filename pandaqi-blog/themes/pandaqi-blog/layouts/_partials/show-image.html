@@ -12,11 +12,11 @@
 
 {{- $contentPath := "" -}}
 {{- if hasPrefix $relative $base -}}
-	{{- $contentPath = path.Join "content" (replace $relative $base "") -}}
+	{{- $contentPath = path.Join "content" (strings.TrimPrefix $base $relative) -}}
 {{- else if hasPrefix $relative $page.Site.BaseURL -}}
-	{{- $contentPath = path.Join "content" (replace $relative $page.Site.BaseURL "") -}}
+	{{- $contentPath = path.Join "content" (strings.TrimPrefix $page.Site.BaseURL $relative) -}}
 {{- else -}}
-	{{- $contentPath = path.Join "content" (replace $page.RelPermalink $base "") $relative -}}
+	{{- $contentPath = path.Join "content" (strings.TrimPrefix $base $page.RelPermalink) $relative -}}
 {{- end -}}
 
 {{- $info := partialCached "image-info.html" $contentPath $contentPath -}}

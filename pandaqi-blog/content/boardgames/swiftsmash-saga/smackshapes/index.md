@@ -2,7 +2,7 @@
 title: "Smackshapes"
 date: 2025-07-26
 emoji: "📐"
-thumbnail_media: "smackshapes_final.webp"
+thumbnail_media: "smackshapes-final.webp"
 ---
 
 Welcome to the devlog for my game [Smackshapes](https://pandaqi.com/swiftsmash-saga/tap/smackshapes/). The game is part of the _SwiftSmash Saga_ collection, which is all about games where you simultaneously reveal cards and must then be the first to _smash_ (or just tap/pick) the "right card".
@@ -73,7 +73,7 @@ Additionally, it's hard to motivate myself when it takes 10x as long to draw the
 
 Below are my quick sketches and notes on the design.
 
-![The exact sizes and positions of things are never set in stone; I'll finetune that when the generator is making the cards.](smackshapes_sketch.webp)
+![The exact sizes and positions of things are never set in stone; I'll finetune that when the generator is making the cards.](smackshapes-sketch.webp)
 
 I used simple pencil brush strokes to mark some boxes. I used basic shapes, but with that pencil _outline_ again to set them apart.
 
@@ -93,7 +93,7 @@ Moreover, different people might have different strategies---some check the rank
 
 This means the final material looks as follows.
 
-![Please remember I always compress my images quite heavily, to keep my (free) website fast and light. The real material is never as slightly pixelated/blurry as these screenshots. Pencil brush textures somehow always do horribly under compression.](smackshapes_final.webp)
+![Please remember I always compress my images quite heavily, to keep my (free) website fast and light. The real material is never as slightly pixelated/blurry as these screenshots. Pencil brush textures somehow always do horribly under compression.](smackshapes-final.webp)
 
 ## Conclusion
 

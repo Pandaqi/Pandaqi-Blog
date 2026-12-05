@@ -2,7 +2,7 @@
 title: "The Luck Legends"
 date: 2025-11-26
 emoji: "🎲"
-thumbnail_media: "the_luck_legends_header.webp"
+thumbnail_media: "the-luck-legends-header.webp"
 ---
 
 Welcome to the devlog for my project called [The Luck Legends](https://pandaqi.com/the-luck-legends/). 
@@ -89,7 +89,7 @@ I also added some light expansions/variants to make it a bit more strategic and 
 
 These rules are literally half a page and quite intuitive. The material needed is just 3 or 4 pages of simple numbered cards. I saw this as the clear first one to make.
 
-Click the link to read the full devlog: [Champions of Chance (Devlog)](/the-luck-legends/champions-of-chance/).
+Click the link to read the full devlog: [Champions of Chance (Devlog)](https://pandaqi.com/the-luck-legends/champions-of-chance/).
 
 ## Lucky Lions
 
@@ -113,7 +113,7 @@ The answer, again, came from how to handle _ties_.
 
 Having fewer cards is an advantage, as it reduces randomness from your roll. But is it a big enough advantage to give the other player the points? Not sure. Interesting decision! (I just need to make sure that, statistically, ties don't happen too often.)
 
-Click the link to read the full devlog: [Lucky Lions (Devlog)](/the-luck-legends/lucky-lions/)
+Click the link to read the full devlog: [Lucky Lions (Devlog)](https://pandaqi.com/the-luck-legends/lucky-lions/)
 
 ## A Little White Die / Deceptidice
 
@@ -144,7 +144,7 @@ That worked! The material was just simple numbered cards, with a few actions thr
 
 A very simple game that nevertheless turns Liar's Dice into a different interesting direction.
 
-Click the link to read the full devlog: [A Little White Die (Devlog)](/the-luck-legends/a-little-white-die/)
+Click the link to read the full devlog: [A Little White Die (Devlog)](https://pandaqi.com/the-luck-legends/a-little-white-die/)
 
 The other idea was basically a variant of this that was _slightly too different_ to merge with the other game.
 
@@ -172,7 +172,7 @@ This, too, requires just a deck of cards with numbers and suits (really just _co
 
 As usual, this is a mix between paper prototyping and writing a quick simulation to play thousands of random rounds and tell me how likely combinations are.
 
-Click the link to read the full devlog: [Deceptidice (Devlog)](/the-luck-legends/deceptidice/)
+Click the link to read the full devlog: [Deceptidice (Devlog)](https://pandaqi.com/the-luck-legends/deceptidice/)
 
 ## Folly & Fortune
 
@@ -218,7 +218,7 @@ I don't really have a word for it. But the more I've designed games, the more I 
 
 Anyway, one of the simplest games, which is also very well suited for playing with kids/large groups/casual gatherings, so it was one of the first I made.
 
-Click the link to read the full devlog: [Folly & Fortune (Devlog)](/the-luck-legends/folly-and-fortune/)
+Click the link to read the full devlog: [Folly & Fortune (Devlog)](https://pandaqi.com/the-luck-legends/folly-and-fortune/)
 
 ## Tossing Tiger, Rolling Dragon
 
@@ -268,7 +268,7 @@ The entire material consists of the same "martial art moves" (which are just ani
 
 Finally, I added a slight variant that allows simultaneous fighting: one team against another, everyone is always active. I know that some people, especially young children, benefit a lot from a game that's not turn-based but that _always_ keeps their attention and allows them to do something. I also know that this isn't the best version for this particular game, and requires some extra rules, which is why it's _not_ the base game version.
 
-Click the link to read the full devlog: [Tossing Tiger, Rolling Dragon (Devlog)](/the-luck-legends/tossing-tiger-rolling-dragon/)
+Click the link to read the full devlog: [Tossing Tiger, Rolling Dragon (Devlog)](https://pandaqi.com/the-luck-legends/tossing-tiger-rolling-dragon/)
 
 {{% remark %}}
 One thing I'm glossing over at this point is the fact that the issue of "too much randomness / too little strategy" is automatically mitigated in all these Luck Legends games. Because the more turns someone takes---the more they roll their die---the more information you have about what they have exactly. As such, over time, as the number of cards grows larger ... you also have a much clearer idea about what every opponent COULD roll, and how LIKELY that is. As such, these games don't really need extra rules or mechanisms to fight "too much randomness".
@@ -316,7 +316,7 @@ This way, all these values kind of balance themselves. Because players _themselv
 
 The specifics of the contracts are explained in more detail in the individual devlog. Because that's where all the magic and gameplay lies, in the end. Just raw numbers or really simple contracts ("roll higher than 4") weren't interesting enough.
 
-Click the link to read the full devlog: [Chaos Contract (Devlog)](/the-luck-legends/chaos-contract/)
+Click the link to read the full devlog: [Chaos Contract (Devlog)](https://pandaqi.com/the-luck-legends/chaos-contract/)
 
 ## Intermezzo
 

@@ -2,7 +2,7 @@
 title: "Lucky Lions"
 date: 2025-11-26
 emoji: "🦁"
-thumbnail_media: "lucky_lions_header.webp"
+thumbnail_media: "lucky-lions-header.webp"
 ---
 
 Welcome to the devlog for my game called [Lucky Lions](https://pandaqi.com/the-luck-legends/roll/lucky-lions/). It's part of the Luck Legends series, so visit that general devlog for a high-overview of every game and what the project is. This devlog will (briefly!) discuss the process and other interesting stories for this particular game.
@@ -76,7 +76,7 @@ I purposely picked the animals to have different colors. The "missing" colors we
 
 Combining all of that into simple card designs, we get the following.
 
-![Had some issues with the orange text box on Animals. There's white in this sketch, but black text turned out more readable in the end.](lucky_lions_sketches.webp)
+![Had some issues with the orange text box on Animals. There's white in this sketch, but black text turned out more readable in the end.](lucky-lions-sketches.webp)
 
 {{% remark %}}
 I like minimalism in general. But I also find that having really involved or detailed visual designs for a really simple game ... just sets completely the wrong expectations / makes the wrong promises. People will naturally assume the game is a bit more difficult or detailed. As such, the simpler the game, the simpler I try to keep every part of the visuals.
@@ -99,7 +99,7 @@ I will suppress my urge to overcomplicate the game.
 
 Here's a screenshot of the final material.
 
-![Would've liked text to be bigger, but there's just no space for that. Also, some letters of the font are weird and mess up the text wrapping somehow, so I had to rephrase some things.](lucky_lions_final.webp)
+![Would've liked text to be bigger, but there's just no space for that. Also, some letters of the font are weird and mess up the text wrapping somehow, so I had to rephrase some things.](lucky-lions-final.webp)
 
 ### Surprise Simulation!
 

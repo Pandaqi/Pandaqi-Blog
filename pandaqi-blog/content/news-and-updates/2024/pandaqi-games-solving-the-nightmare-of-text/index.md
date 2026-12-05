@@ -480,7 +480,7 @@ Looking at the next 20+ games I have planned, I can't see anything else I might 
 
 Below is an example of the first game I quickly converted to the new system. (Before using _italics_, there was no emphasis or I CAPITALIZED important words.)
 
-![Switching this whole game to the new system took only a minute of adding EM-tags.](pandaqi_formatted_text.webp)
+![Switching this whole game to the new system took only a minute of adding EM-tags.](pandaqi-formatted-text.webp)
 
 And that's it!
 

@@ -2,7 +2,7 @@
 title: "Mapped Out"
 date: 2026-01-26
 emoji: "🗺️"
-thumbnail_media: "mapped_out_header.webp"
+thumbnail_media: "mapped-out-header.webp"
 ---
 
 Welcome to the devlog for my game called [Mapped Out](https://pandaqi.com/mapped-out/). 
@@ -158,7 +158,7 @@ That's how I ended up with a more adventurous and painterly style, with lots of 
 
 After some sketches, this is where we ended up.
 
-![Ugh, I really need to save more old versions, as now I just keep showing you the pretty-much-final-version.](mapped_out_sketches.webp)
+![Ugh, I really need to save more old versions, as now I just keep showing you the pretty-much-final-version.](mapped-out-sketches.webp)
 
 ### Final Material
 
@@ -185,9 +185,9 @@ Finally, I'd set the original _amount of material_ based on the first version of
 
 Below is a screenshot of the final material (base game, just a subset of all cards/tiles).
 
-![Some movement cards.](mapped_out_material_1.webp)
+![Some movement cards.](mapped-out-material-1.webp)
 
-![Some tiles + player pawns.](mapped_out_material_2.webp)
+![Some tiles + player pawns.](mapped-out-material-2.webp)
 
 This game looks very different from anything I made before, and I quite like that actually. Placing the fishes in a circle around the center, and putting the game on the ocean, was one of the better early decisions I made.
 

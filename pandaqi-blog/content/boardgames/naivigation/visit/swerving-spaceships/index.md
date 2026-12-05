@@ -9,7 +9,7 @@ Welcome to the devlog for my Naivigation game [Swerving Spaceships](https://pand
 
 It will be short and only talk about _that specific game_. However, because it was the _very first Naivigation game_, it also lead to many insights and developments for the Naivigation project as a whole. So it has a few paragraphs on realizations and changes you might recognize as the core Naivigation rules today. 
 
-You can also read the overall, general devlog about the project here: [Naivigation](/naivigation/project/).
+You can also read the overall, general devlog about the project here: [Naivigation](https://pandaqi.com/naivigation/project/).
 
 ## What's the idea?
 
@@ -123,9 +123,9 @@ It's the simplest thing I can come up with that ensures playable boards. (Once y
 
 Below are images (from my phone) of playing the paper prototype against myself. (In a dark room with a bright yellow light to my side.) Interestingly, the map is 5x4 here, which is probably how I realized that was too small.
 
-![Paper Prototype; before trying special tiles](paper_prototype_1.webp)
+![Paper Prototype; before trying special tiles](paper-prototype-1.webp)
 
-![Paper Prototype; after trying special tiles](paper_prototype_2.webp)
+![Paper Prototype; after trying special tiles](paper-prototype-2.webp)
 
 ### How many instructions?
 The final question I needed to answer was: how many players does this game support? How long should the row of instructions be, at most?
@@ -202,9 +202,9 @@ As I make more of these, I'll probably realize ways to change or improve further
 
 And after _aaaaaall_ that, we finally have a generator that spits out a PDF of material with which you can play Naivigation: Swerving Spaceships.
 
-![Final material part 1 (all relevant map tiles + steer card)](swerving_spaceships_final_1.webp)
+![Final material part 1 (all relevant map tiles + steer card)](swerving-spaceships-final-1.webp)
 
-![Final material part 2 (the other two vehicle cards)](swerving_spaceships_final_1.webp)
+![Final material part 2 (the other two vehicle cards)](swerving-spaceships-final-1.webp)
 
 These screenshots were taken a long time after actually finishing this game, though. The very first version, for example, didn't have those "hand icons" to signal these tiles are the collectible ones, nor did the vehicle cards look this detailed.
 

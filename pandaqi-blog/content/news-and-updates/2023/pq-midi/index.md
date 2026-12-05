@@ -1,7 +1,7 @@
 ---
 title: "PQ_MIDI: A music player for interactive tutorials"
 date: 2023-01-19
-thumbnail_media: "pq_midi_what_it_looks_like.webp"
+thumbnail_media: "pq-midi-what-it-looks-like.webp"
 emoji: "🎼"
 ---
 
@@ -26,7 +26,7 @@ You can find it on GitHub: [PQ MIDI on Github](https://github.com/pandaqi/pq-mid
 
 This is what it looks like.
 
-![What PQ MIDI looks like, visually](pq_midi_what_it_looks_like.webp)
+![What PQ MIDI looks like, visually](pq-midi-what-it-looks-like.webp)
 
 ## Why?
 
@@ -139,7 +139,7 @@ Here's an example of syntax and the result
 :A3/2 R/2 | G3/4 |
 {{< /highlight >}}
 
-![What the syntax given above will produce](pq_midi_inaction.webp)
+![What the syntax given above will produce](pq-midi-inaction.webp)
 
 ## Configuration
 

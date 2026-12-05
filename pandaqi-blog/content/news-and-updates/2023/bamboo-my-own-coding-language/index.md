@@ -2,7 +2,7 @@
 title: "Bamboo: my own coding language"
 date: 2023-02-25
 emoji: "🎍"
-thumbnail_media: "pq_bamboo-header.webp"
+thumbnail_media: "pq-bamboo-header.webp"
 ---
 
 Bamboo is my own lightweight scripting language. This article is about the whole process of creation, from start to finish. If you want to use it, read the [documentation](../bamboo-docs/).
@@ -1163,7 +1163,7 @@ Once that was sorted, though, this worked _flawlessly_.
 
 Now I could finally type inside my code examples _without_ worrying any change might destroy everything :p
 
-![Example of syntax highlighted block](pq_bamboo-header.webp)
+![Example of syntax highlighted block](pq-bamboo-header.webp)
 
 ## Conclusion
 
@@ -1207,5 +1207,5 @@ Anyway, that's pretty much the whole journey from "hey wouldn't it be cool to cr
 
 Below is the final image of the grammar (as it stands now, March 2023) of Bamboo.
 
-![Overview of (almost) full Bamboo grammar](bamboo_grammar.webp)
+![Overview of (almost) full Bamboo grammar](bamboo-grammar.webp)
 

@@ -1,6 +1,6 @@
 ---
 title: 'Own Goals Not Allowed'
-thumbnail_media: own_goals-header.webp
+thumbnail_media: own-goals-header.webp
 tags: ["devlog", "technical devlog"]
 date: 2022-10-25 14:00:00
 emoji: "⚽"

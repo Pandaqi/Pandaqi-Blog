@@ -1,6 +1,6 @@
 ---
 title: 'Carving Pumpkins & Dwarfing Dumplings'
-thumbnail_media: 'carvingpumpkins_header.webp'
+thumbnail_media: 'carvingpumpkins-header.webp'
 tags: ["devlog", "technical devlog"]
 date: 2022-01-30 14:00:00
 emoji: "🎃"
@@ -449,7 +449,7 @@ Here\'s a mockup I made for the "game configuration" screen. (The final
 one will probably look slightly different, as I figure things out along
 the way.)
 
-![Mockup of UI](game_config_mockup.webp)
+![Mockup of UI](game-config-mockup.webp)
 
 In *Totems of Tag*, I added the configuration as different "screens".
 First you had input. Then you got a grid with *all* ball types in the
@@ -733,7 +733,7 @@ might never even see the light of day.)
 I decided it might be better to start with a "simpler" map that was a
 bit more intuitive, so I created "the spooky forest".
 
-![Forest Arena](spooky_forest.webp)
+![Forest Arena](spooky-forest.webp)
 
 This screenshot made me realize the light was too dark and players
 probably need their own (weak) circle of light anyways. Some of the
@@ -1000,7 +1000,7 @@ something unique here.)
 After some more testing (and more ideas implemented), I realized I
 needed an *even simpler* starting arena. That's how Ghost Town was born:
 
-![Ghost Town random screenshot](ghost_town.webp)
+![Ghost Town random screenshot](ghost-town.webp)
 
 It's a mostly open arena, with the ruins of an old town. The openness
 was necessary to allow good movement and knife throwing lines, making it

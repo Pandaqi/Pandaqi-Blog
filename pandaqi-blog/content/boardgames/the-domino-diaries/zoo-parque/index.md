@@ -2,7 +2,7 @@
 title: "Zoo Parque"
 date: 2025-06-26
 emoji: "🐼"
-thumbnail_media: "zoo_parque_header.webp"
+thumbnail_media: "zoo-parque-header.webp"
 ---
 
 Welcome to the devlog ("developer diary") for my game [Zoo Parque](https://pandaqi.com/the-domino-diaries/place/zoo-parque/)
@@ -178,7 +178,7 @@ I love cute and cartoony animals, but I've already done them several times and t
 
 But if we get too realistic, then we run into other issues: animals that don't fit neatly within a square frame, animals that look a bit too sombre or bland or dully colored, animals the AI really struggles to make realistic and painterly at the same time.
 
-![An assortment of the main animals I think would be fun, jumping between slightly different styles.](zoo_parque_style_doubts.webp)
+![An assortment of the main animals I think would be fun, jumping between slightly different styles.](zoo-parque-style-doubts.webp)
 
 In the end, I managed to find a mix between the two. It's not as consistent or robust as I'd like, but I think most animals clearly fit within the same style and within the game.
 
@@ -190,7 +190,7 @@ I added a shadow to the terrains to make them stand out more from the beige back
 
 I still need to decide on the final set of base animals, but for now I just had a set that provided a good spread over the terrains. (Every base terrain type is "preferred" roughly equally often.)
 
-![Ignore the "Done!" in the center, that's just the overlay from the regular progress feedback for my generation system.](zoo_parque_material_v0.webp)
+![Ignore the "Done!" in the center, that's just the overlay from the regular progress feedback for my generation system.](zoo-parque-material-v0.webp)
 
 I really do love me some nice animal paintings, though. It would be a shame to only include 4 or 5 of them in the whole game. And, realistically, a zoo will have more than that.
 
@@ -222,11 +222,11 @@ When it came to providing the details for each animal (herbivore/carnivore, soli
 
 And so I fixed the final graphical issues (with the fences, missing illustrations, forgot to add the entrance tile that starts every game, etcetera) and arrived at our final material.
 
-![Empty and half-empty domino tiles, to be placed overlapping/on top.](zoo_parque_final_1.webp)
+![Empty and half-empty domino tiles, to be placed overlapping/on top.](zoo-parque-final-1.webp)
 
-![Full background domino tiles, to be placed on the table/bottom layer.](zoo_parque_final_2.webp)
+![Full background domino tiles, to be placed on the table/bottom layer.](zoo-parque-final-2.webp)
 
-![Some of the animal passports. Still playing around with their final size, because they should be big enough to read at a glance from any angle.](zoo_parque_final_3.webp)
+![Some of the animal passports. Still playing around with their final size, because they should be big enough to read at a glance from any angle.](zoo-parque-final-3.webp)
 
 While doing so, I found a few more improvements to the rules:
 
@@ -246,7 +246,7 @@ While making the images for the rulebook, some time later, I was already able to
 
 For example,
 
-* By finishing the game [Theme Parque](/the-domino-diaries/theme-parque/), I figured out better rules for when the game should end. I simply copied those to Zoo Parque. (It's a long story; I'd suggest reading the end of the devlog for that game.)
+* By finishing the game [Theme Parque](https://pandaqi.com/the-domino-diaries/place/theme-parque/), I figured out better rules for when the game should end. I simply copied those to Zoo Parque. (It's a long story; I'd suggest reading the end of the devlog for that game.)
 * I improved the feeding phase by making the player who triggered it the _exception_. (Otherwise, you'd often be punished more than rewarded for finishing an exhibit.)
 * Scoring was simplified: instead of counting the "biggest area", just count which terrain appears "most often".
 * Some things were renamed to shorter + more consistent terms.

@@ -2,10 +2,10 @@
 title: "Keebble: Domino"
 date: 2023-06-20
 emoji: "📗"
-thumbnail_media: "keebble_domino-header.webp"
+thumbnail_media: "keebble-domino-header.webp"
 ---
 
-Welcome to my devlog for the game [Keebble Domino](/keebble-games/spell/keebble-domino/). As expected, it's a part of the [Keebble Games](/keebble-games/) project.
+Welcome to my devlog for the game [Keebble Domino](https://pandaqi.com/keebble-games/spell/keebble-domino/). As expected, it's a part of the [Keebble Games](https://pandaqi.com/keebble-games/) project.
 
 When thinking about how to make an improved Scrabble-like game, I got three ideas at the same time. The original version of Keebble was the easiest one to make. This was the hardest one to make, which is why I made it last.
 
@@ -89,7 +89,7 @@ This, again, led to an imperfect compromise. Some uncommon letters just combine 
 
 After a few days of "drawing as many combinations of letters as I can imagine" in the evening (after my regular work was done), I had a solid set of symbols.
 
-![Image of the final symbols for my own (ambigram) font.](ambigram_font_devlog_keebble_domino.webp)
+![Image of the final symbols for my own (ambigram) font.](ambigram-font-devlog-keebble-domino.webp)
 
 Even with these symbols, I need to set some probability for picking each of them (when generating material). Because they're still not created equally: the XXXX (... just an X on all 4 sides) should be very rare, while symbols with vowels should appear a lot on dominoes.
 
@@ -100,7 +100,7 @@ In the other Keebble variants, I used a simple trick for this:
 
 I did the same thing here, but averaging the probabilities of the four letters in the symbol. Sides that mean nothing get some other, fixed probability.
 
-![The calculated probabilities for letters using the trick above.](keebble_domino_letter_probs.webp)
+![The calculated probabilities for letters using the trick above.](keebble-domino-letter-probs.webp)
 
 {{% remark %}}
 I took this image a few weeks later, when the code was done. "probCustom" is a custom scalar to change the probability calculated using the trick above. For most letters, it is great! But for some I wasn't happy with it, hence reducing their probability by some hand-picked factor.
@@ -307,9 +307,9 @@ As such, I sought to replicate this. I tried to add a wood texture of some sort 
 
 The ramp part was quite clear: it was very easy to see if a letter should mean something for you or not. But otherwise, it just felt ... dirty? That wood texture made me feel like I had specks of dust on my screen covering the dominoes. Which you obviously never want :p
 
-![First try at better-looking dominoes (woody texture, ramps, colors)](keebble_dominoes_v1.webp)
+![First try at better-looking dominoes (woody texture, ramps, colors)](keebble-dominoes-v1.webp)
 
-![Second try at better-looking dominoes](keebble_dominoes_v2.webp)
+![Second try at better-looking dominoes](keebble-dominoes-v2.webp)
 
 Okay, let's try a variation. If I set the wood texture to _multiply_, I can make it more visible (clearly showing it's wood) without destroying contrast. Let's also add some glow/shadow around the letters to make them stand out more.
 
@@ -317,7 +317,7 @@ It's ... fine, I guess. But it just didn't feel great. The Keebble games have a 
 
 Nearing despair, I decided to at least create that "barebones" version as a fallback. If all else fails, or visitors agree that the dominoes look messy, they can choose to pick this version. Again, it's ... fine, but certainly not pretty to look at.
 
-![Third try at better-looking dominoes (barebones default)](keebble_dominoes_v3.webp)
+![Third try at better-looking dominoes (barebones default)](keebble-dominoes-v3.webp)
 
 Then I decided to create that more soft, round, "playful" design. One that also allowed me to put the correct letter on the side of the domino, because I felt like that would be a nice option to have anyway. Finally, I changed the symbols so I could "tint" them (change their color on the fly). 
 
@@ -325,9 +325,9 @@ That's always a big reason why designs stand out as "amateur" or "boring": becau
 
 And yes, with those changes, the dominoes were finally something I wanted to look at!
 
-![Fourth try: in progress, more playful and soft](keebble_dominoes_v4.0.webp)
+![Fourth try: in progress, more playful and soft](keebble-dominoes-v4-0.webp)
 
-![Fourth try: done, probably the final look](keebble_dominoes_v4.5.webp)
+![Fourth try: done, probably the final look](keebble-dominoes-v4-5.webp)
 
 ## Interactive example
 
@@ -416,9 +416,9 @@ As I said, the very first word of the game is hard, because you have to rely ent
 
 I think this might be my best game yet. Absolutely unique, but balanced in every area, and always challenging and fun. I have nothing more to add, except for a few pictures I made of a 2-player test game. (I always forget to make pictures/videos of all the playtests. I really have to do it more consistently.) Also, these games were played in _Dutch_, in case you wonder what on earth the words are. That's one downside of such games that cannot be solved: the letter frequency should ideally depend on the language used. Oh well.
 
-![Keebble Domino in action (halfway game)](keebble_domino_in_action_1.webp)
+![Keebble Domino in action (halfway game)](keebble-domino-in-action-1.webp)
 
-![Keebble Domino in action (game over)](keebble_domino_in_action_2.webp)
+![Keebble Domino in action (game over)](keebble-domino-in-action-2.webp)
 
 Until the next devlog,
 

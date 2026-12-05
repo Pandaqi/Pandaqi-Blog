@@ -2,7 +2,7 @@
 title: "PQ_WORDS: A dictionary for games"
 date: 2023-02-27
 emoji: "📋"
-thumbnail_media: "pq_words-header.webp"
+thumbnail_media: "pq-words-header.webp"
 ---
 
 I made a thing! One that others might like as well: a library of **word lists**. Use them for word games. Use them to quickly prototype new ideas or generate random words / concepts for inspiration. Use them for a spelling contest. Use them however you like!

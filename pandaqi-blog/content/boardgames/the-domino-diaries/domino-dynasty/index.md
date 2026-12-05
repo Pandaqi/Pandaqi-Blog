@@ -2,7 +2,7 @@
 title: "Domino Dynasty"
 date: 2025-06-26
 emoji: "👑"
-thumbnail_media: "domino_dynasty_header.webp"
+thumbnail_media: "domino-dynasty-header.webp"
 ---
 
 Welcome to the devlog ("developer diary") for my game [Domino Dynasty](https://pandaqi.com/the-domino-diaries/place/domino-dynasty/)
@@ -205,15 +205,15 @@ No, most time/energy here was spent on finding a consistent visual style again a
 
 Below are some of the first sketches for the general style and templates.
 
-![These sketches aren't that involved, because I'd made enough domino games now to know where stuff should be placed and what it would roughly look like.](domino_dynasty_sketches_v1.webp)
+![These sketches aren't that involved, because I'd made enough domino games now to know where stuff should be placed and what it would roughly look like.](domino-dynasty-sketches-v1.webp)
 
 Once done, I put them all on my website and let the code randomly generate the material + draw + put into a PDF. In this process, some new tiny problems always crop up, as well as ways to be more efficient (... or things I just don't feel like coding). So the final look is always slightly different, hopefully better.
 
 The final generated PDF looks like this. (Not "final final" of course. In fact, you can still see a mistake in this screenshot if you look closely at the Roles.)
 
-![Some of the Role tiles + Starting tiles that you need for every game.](domino_dynasty_final_1.webp)
+![Some of the Role tiles + Starting tiles that you need for every game.](domino-dynasty-final-1.webp)
 
-![Some randomly generated Regular tiles + Mission tiles](domino_dynasty_final_2.webp)
+![Some randomly generated Regular tiles + Mission tiles](domino-dynasty-final-2.webp)
 
 From the start, I've added balancing factors and ways to _remove_ dominoes into the game, to prevent needing too much material. For example, a majority of the penalties (for failing a mission) make you remove 1 or more dominoes.
 

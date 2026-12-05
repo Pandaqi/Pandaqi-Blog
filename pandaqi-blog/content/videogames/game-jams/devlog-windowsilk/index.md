@@ -1,6 +1,6 @@
 ---
 title: 'Windowsilk'
-thumbnail_media: itch_logo.webp
+thumbnail_media: itch-logo.webp
 tags: ["devlog", "technical devlog", "jam"]
 date: 2021-11-27 14:00:00
 emoji: "🕷️"
@@ -102,7 +102,7 @@ overlap, and split the old edge in two. (This keeps the web consistent
 and easy to traverse: no overlapping edges, you can choose a different
 direction to travel at teach point.)
 
-![How to jump across the web](Devlog1.webp)
+![How to jump across the web](devlog1.webp)
 
 Step 2: Weaving a Web
 ---------------------
@@ -130,7 +130,7 @@ I wrote a function that does the following:
 -   Create a new edge from the starting point to the new point
 
 
-![How to add new lines to the web in real-time](Devlog2.webp)
+![How to add new lines to the web in real-time](devlog2.webp)
 
 Using this, the player can jump in any direction, and it will accurately
 move the player *and* create a new edge from start to end, growing the
@@ -238,7 +238,7 @@ alike*. And that's why we want the edge with the highest dot product.
 *normalized*, which means that their size is exactly 1. If not, the rule
 of "higher = more alike" is still true, the values are simply different.
 
-![Moving over the web: along points](Devlog3.webp)
+![Moving over the web: along points](devlog3.webp)
 
 ### Moving along an edge
 
@@ -260,7 +260,7 @@ Hopefully you can also see *why* this is true. If the dot product is
 above 0, it means our movement input is more alike the edge vector than
 the reverse of it. So we move forward, instead of backward.
 
-![Moving over the web: along edges](Devlog1.webp)
+![Moving over the web: along edges](devlog1.webp)
 
 ### Important remarks
 
@@ -577,7 +577,7 @@ the same vein. A bug that leaves the "move faster" terrain, will also
 make your spider faster when eaten. (It just makes sense. Helps remember
 what it does.)
 
-![A few examples of the final bugs and how they work](windowsilk_bugcollection.webp)
+![A few examples of the final bugs and how they work](windowsilk-bugcollection.webp)
 
 ### Movement
 
@@ -658,7 +658,7 @@ I just realized I never explained that the game also has "worms" (or worm-like) 
 
 Here's an image that explains my implementation for that:
 
-![Worm movement](WormMovement.webp)
+![Worm movement](worm-movement.webp)
 
 ### About eating (and getting eaten)
 
@@ -1158,7 +1158,7 @@ Here's a mockup I made beforehand. (Which might look a bit odd or
 confusing, without any context. But I've lost my more detailed workflow
 sketch.)
 
-![My mockup for the interactive web](interactive_menu_mockup.webp)
+![My mockup for the interactive web](interactive-menu-mockup.webp)
 
 ### Before we can do that ...
 

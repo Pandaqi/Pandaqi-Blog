@@ -2,7 +2,7 @@
 title: "Split the Foody"
 date: 2024-05-26
 emoji: "☠️"
-thumbnail_media: "split_the_foody_header.webp"
+thumbnail_media: "split-the-foody-header.webp"
 ---
 
 Welcome to the devlog ("developer diary") for my game [Split the Foody](https://pandaqi.com/split-the-foody/)
@@ -245,7 +245,7 @@ After lots of different creative combinations of food + treasure, and some heavy
 For example, it just would not understand the idea of a rotten egg. I had to guide it to blue, cracked, ugly, dirty eggs, then edit to get a variety of them, then place them into a dark pirate chest myself.
 {{% /remark %}}
 
-![The style of the illustrations is allowed to differ a bit at this stage, because the consistent card TEMPLATE will pull everything together later.](split_the_foody_main_illustrations.webp)
+![The style of the illustrations is allowed to differ a bit at this stage, because the consistent card TEMPLATE will pull everything together later.](split-the-foody-main-illustrations.webp)
 
 ### Card Design
 This game has rather simple cards:
@@ -282,7 +282,7 @@ The origins of these elements are interesting.
 
 In the end, we get something like this.
 
-![Obviously this isn't a correct card, as a pizza is not an egg, it's just a sketch putting all elements together.](split_the_foody_card_layout.webp)
+![Obviously this isn't a correct card, as a pizza is not an egg, it's just a sketch putting all elements together.](split-the-foody-card-layout.webp)
 
 {{% remark %}}
 Yes, I should really keep "in-progress screenshots", but I forgot to do so for this project.
@@ -302,7 +302,7 @@ With all that figured out, I wrote the code to generate the material, and before
 
 Below is a screenshot of the final PDF I generated and used for the "official playtests".
 
-![I took the higher cards because they appear less, so there was more diversity in this screenshot.](split_the_foody_final_cards.webp)
+![I took the higher cards because they appear less, so there was more diversity in this screenshot.](split-the-foody-final-cards.webp)
 
 How did playtesting go? Pretty much how you'd expect it to.
 

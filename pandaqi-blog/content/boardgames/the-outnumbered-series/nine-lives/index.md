@@ -2,7 +2,7 @@
 title: "Nine Lives"
 date: 2024-08-25
 emoji: "🐈"
-thumbnail_media: "nine_lives_header.webp"
+thumbnail_media: "nine-lives-header.webp"
 ---
 
 Welcome to the devlog for the game [Nine Lives](https://pandaqi.com/the-outnumbered-series/count-to/nine-lives/). 
@@ -119,14 +119,14 @@ That's why I eventually switched to a different design. One where the heart is e
 
 Below are those initial sketches for the card design. (Also notice how I switched to _outlined_ hearts in the background pattern for the middle heart, because the other pattern was just too busy and took away from the clarity there.)
 
-![Some sketches for cards, trying to find something that'll work for all icons/numbers.](nine_lives_base_game_layout_sketch.webp)
+![Some sketches for cards, trying to find something that'll work for all icons/numbers.](nine-lives-base-game-layout-sketch.webp)
 
 ### Finishing touches
 I added some more icons that can appear. I learned a lot from studying some different styles that the AI gave me and think the life/action icons from this game look really unique and stylish.
 
 Oh, completely forgot to actually _show_ that! Here's an image of the spritesheet. All icons completely manual, no AI.
 
-![The spritesheet of icons as it exists in my graphics software](nine_lives_base_power_icons.webp)
+![The spritesheet of icons as it exists in my graphics software](nine-lives-base-power-icons.webp)
 
 I split the icons into a _simple set_ and an _advanced set_. (So you can decide to only use the simple icons for your first games, which means it only includes the 8 simplest icons with the most intuitive actions. Less learning icons, more playing the game.)
 

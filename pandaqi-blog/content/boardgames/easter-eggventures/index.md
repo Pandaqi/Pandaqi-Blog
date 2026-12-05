@@ -2,7 +2,7 @@
 title: "Easter Eggventures"
 date: 2025-03-26
 emoji: "🥚"
-thumbnail_media: "easter_eggventures_header.webp"
+thumbnail_media: "easter-eggventures-header.webp"
 ---
 
 Welcome to the devlog for the [Easter Eggventures](https://pandaqi.com/easter-eggventures/) games! In this article I track my process for creating the games, from start to finish, and discuss any interesting problems or ideas I encountered. Hopefully it's fun to read!
@@ -56,7 +56,7 @@ That's the main font for now, but it might change if I _do_ end up creating my o
 
 Below is a hasty screenshot I made of some mockups at night.
 
-![Trying to find something simple and reusable that's still clearly Easter themed.](bunny_bidding_first_mockup.webp)
+![Trying to find something simple and reusable that's still clearly Easter themed.](bunny-bidding-first-mockup.webp)
 
 {{% remark %}}
 Ignore the text, it's just a list of things I had to change in the drawing code for this design to work. At the time, I kept being forced to work in different locations and on different devices, so I used screenshots like these and moved them around as reminders and to-do lists.
@@ -157,9 +157,9 @@ A few nights in a row, I had to draw a lot and further finetune the AI generated
 
 Until we arrived at the final material.
 
-![The regular cards for bidding/playing.](bunny_bidding_final_1.webp)
+![The regular cards for bidding/playing.](bunny-bidding-final-1.webp)
 
-![The action cards (which use multiples of 4 for numbers).](bunny_bidding_final_1.webp)
+![The action cards (which use multiples of 4 for numbers).](bunny-bidding-final-1.webp)
 
 ### Playtesting
 
@@ -328,9 +328,9 @@ I ... made what I just explained I'd make. So there's nothing special to mention
 
 The final material looks as follows:
 
-![The pawns (2 per square) and a few eggs with numbers that might become prettier later.](egghunt_esports_final_1.webp)
+![The pawns (2 per square) and a few eggs with numbers that might become prettier later.](egghunt-esports-final-1.webp)
 
-![The map tiles, both empty ones and those with an action.](egghunt_esports_final_2.webp)
+![The map tiles, both empty ones and those with an action.](egghunt-esports-final-2.webp)
 
 ### Playtesting & Polishing
 
@@ -455,7 +455,7 @@ With 3+ egg types, each with 10 tokens, this doesn't actually end the game too q
 
 Now, I wanted to show the "process" of finding the tile layouts for this game again. But my process was rather quick and pretty much straight towards the end product, so, well, here is a screenshot of "sketches" of the different tile types.
 
-![This is basically what you get when you randomly try to one-shot a tile design late at night. With the only prompt being "fantasy-like-thingies".](reggverse_riddles_tile_sketches.webp)
+![This is basically what you get when you randomly try to one-shot a tile design late at night. With the only prompt being "fantasy-like-thingies".](reggverse-riddles-tile-sketches.webp)
 
 ### Let's Make That
 
@@ -463,9 +463,9 @@ Again, a good preparation meant I "just" had to create all the images, put them 
 
 This yielded the following final material.
 
-![The tiles showing both a movement and a hiding rule.](reggverse_riddles_final_1.webp)
+![The tiles showing both a movement and a hiding rule.](reggverse-riddles-final-1.webp)
 
-![Some examples of action tiles and secret objective tiles (both expansions).](reggverse_riddles_final_2.webp)
+![Some examples of action tiles and secret objective tiles (both expansions).](reggverse-riddles-final-2.webp)
 
 In the top right of the first image, you can see an image of a map tile. Those are really nothing special: we just need _some type_ to be assigned to each tile, nothing more. 
 
@@ -615,7 +615,7 @@ This way, all score cards will be "equally good" (because each iteration adds ze
 
 Below is the playtest version of these cards, to give an idea.
 
-![I was too sick at the time to make the cards look prettier. I'll surely do that later.](quizhide_score_cards_final.webp)
+![I was too sick at the time to make the cards look prettier. I'll surely do that later.](quizhide-score-cards-final.webp)
 
 ### Finalizing the tiles
 
@@ -638,7 +638,7 @@ UPDATE! Actually, no. I saved the absolute coordinates anyway, because it's much
 
 Below is the final material for this (a screenshot of one page of the PDF).
 
-![Notice the one or two predetermined "hiding spaces" on each room.](quizhide_tiles_final.webp)
+![Notice the one or two predetermined "hiding spaces" on each room.](quizhide-tiles-final.webp)
 
 ### Finalizing the game
 
@@ -658,7 +658,7 @@ Firefox can generate the material for this game in almost no time. Chrome takes 
 
 Below is a screenshot of the first few clue cards in the material PDF. I decided to make them a bit smaller than I'd usually make cards (at this chosen material size), because otherwise the amount of printing and cutting for this game would get out of hand!
 
-![They look pretty. Let's hope they also work in-game.](quizhide_clue_cards_final.webp)
+![They look pretty. Let's hope they also work in-game.](quizhide-clue-cards-final.webp)
 
 ### Playtesting & Polishing
 
@@ -903,7 +903,7 @@ The generator then ...
   * Because it's a random walk, all the slots will be _together_, which looks much better and more intuitive.
 * (If we have enough space left, randomly add decorations inside of one or two squares.)
 
-![Iterative sketches/experiments to try and find a good tile layout for this game.](colorout_tile_sketching_process.webp)
+![Iterative sketches/experiments to try and find a good tile layout for this game.](colorout-tile-sketching-process.webp)
 
 If this generation went well, we now simply have a grid where each square remembers exactly what should be inside. To draw it, we just loop through all the squares and listen to that.
 
@@ -921,9 +921,9 @@ As usual, I took a few hours in the morning and _made_ all the things I explaine
 
 In the end, the final material looks as you can see below.
 
-![The starter tile reminding you of egg actions + the general tiles.](chicken_colorout_final_1.webp)
+![The starter tile reminding you of egg actions + the general tiles.](chicken-colorout-final-1.webp)
 
-![Tiles from the expansion that adds more possible requirements + added score texts](chicken_colorout_final_2.webp)
+![Tiles from the expansion that adds more possible requirements + added score texts](chicken-colorout-final-2.webp)
 
 As you can see, with our dynamic grid approach we get endless _variety_ on the tiles, without ever running into issues. The tiles aren't overcrowded, nothing overlaps, simple symbols explain the restrictions on what you can or can't place.
 

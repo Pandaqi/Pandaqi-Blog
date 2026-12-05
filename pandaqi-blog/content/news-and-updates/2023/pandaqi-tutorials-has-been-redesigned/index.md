@@ -1,6 +1,6 @@
 ---
 title: 'Pandaqi Tutorials has been redesigned!'
-thumbnail_media: "pandaqi_new_hexagon_grids.webp"
+thumbnail_media: "pandaqi-new-hexagon-grids.webp"
 date: 2023-01-11 10:26:32
 emoji: "🚧"
 ---
@@ -98,11 +98,11 @@ The new one only has 6. (It's a tutorial website about _anything and everything_
 
 And then I simply removed the header. Where possible, there's navigation within the articles, their metadata, and the footer.
 
-![Image of the old header.](pandaqi_header.webp)
+![Image of the old header.](pandaqi-header.webp)
 
 There's only a small button in the corner to "go to bottom". There, you'll find all navigation in the _footer_. So it's never in the way, but you also don't miss it.
 
-![Imageof the new footer.](pandaqi_new_footer.webp)
+![Imageof the new footer.](pandaqi-new-footer.webp)
 
 ### Syntax Highlighting
 
@@ -110,11 +110,11 @@ As I said, I used tons of custom CSS and an external JS library to highlight cod
 
 This was the old code block.
 
-![Image of the old code block](pandaqi_highlighting_and_double_view.webp)
+![Image of the old code block](pandaqi-highlighting-and-double-view.webp)
 
 This is the new one.
 
-![Image of the new code block](pandaqi_double_view.webp)
+![Image of the new code block](pandaqi-double-view.webp)
 
 ### Hyphenator
 
@@ -122,7 +122,7 @@ I thought it was a good idea to use justified text and hyphenate. I was wrong. W
 
 An example of justified text in action.
 
-![Image of justified text blocks.](pandaqi_about.webp)
+![Image of justified text blocks.](pandaqi-about.webp)
 
 It was a bad idea, because I needed a _lot_ of custom PHP code and a JavaScript library to make it work. And it can create ugly gaps within the text.
 
@@ -134,7 +134,7 @@ The gaps in the lines of text are reduced as well, because I rewrote/updated man
 
 When I created this website, everyone that was _cool_ had its own live editor. Where you could immediately write HTML/CSS/JS ad play with it.
 
-![Image of the old live / "try it now" editor.](pandaqi_code_highlight_and_live_editor.webp)
+![Image of the old live / "try it now" editor.](pandaqi-code-highlight-and-live-editor.webp)
 
 Now it isn't cool anymore. You can create websites literally anywhere. There are tons of amazing, free, well-known websites that are _much_ better than my half-hearted attempt at a live editor.
 
@@ -156,7 +156,7 @@ The old website had a search function. I even spend quite some time on it, to ma
 
 Below is an image of the search bar that was visible _at the bottom of EVERY page_!
 
-![Old footer and fixed search bar.](pandaqi_footer_and_search_bar.webp)
+![Old footer and fixed search bar.](pandaqi-footer-and-search-bar.webp)
 
 I don't see why on earth you'd need a search function. In the time you can type "visual design", you can also click on one of the many buttons for the "visual" category or the "design" course.
 
@@ -168,7 +168,7 @@ It goes away.
 
 I used to be a big fan of those. So I used them everywhere on the website.
 
-![An example of small caps, used for the first line of every tutorial.](pandaqi_tutorial_heading_and_quick_contents.webp)
+![An example of small caps, used for the first line of every tutorial.](pandaqi-tutorial-heading-and-quick-contents.webp)
 
 And again, it isn't bad, or cringe, or terrible practice. It's just not necessary and often hinders legibility more than it helps. 
 
@@ -184,9 +184,9 @@ It just doesn't work. And the code for making this look nice (and work well with
 
 Instead, there are now some simple buttons to modern well-known support website. And to my other work, because the best way to support me is simply by buying something I made that you like.
 
-![The old donation block.](pandaqi_navigation_and_donation.webp)
+![The old donation block.](pandaqi-navigation-and-donation.webp)
 
-![The new support block.](pandaqi_new_donation_block.webp)
+![The new support block.](pandaqi-new-donation-block.webp)
 
 ### Hexagons
 
@@ -198,9 +198,9 @@ But back then, you had to hack your way to a hexagon. Now I can just use image m
 
 So I changed that CSS. And then tried to find _as many locations as possible_ to reuse hexagons and reinforce this visual design.
 
-![Hexagons on the old website, most prominent in the menu. The menu that's gone now.](pandaqi_header_clicked.webp)
+![Hexagons on the old website, most prominent in the menu. The menu that's gone now.](pandaqi-header-clicked.webp)
 
-![The new grids actually use hexagons.](pandaqi_new_hexagon_grids.webp)
+![The new grids actually use hexagons.](pandaqi-new-hexagon-grids.webp)
 
 ### Everything is a course, everything is a tutorial
 
@@ -212,7 +212,7 @@ Similarly, the website had _two_ display modes for content: in a square grid, or
 
 This was the front page of the old website. Where I needed that sentence on _every page_, so you could switch between the two modes. (The default mode were these square blocks.)
 
-![Block and list modes on old website, and link to switch.](pandaqi_header.webp)
+![Block and list modes on old website, and link to switch.](pandaqi-header.webp)
 
 So just use it like that.
 
@@ -226,7 +226,7 @@ But it was a bit long and overwhelming. I forgot to update these texts. I forgot
 
 In the new version, I simply made everything _shorter_ and more _to the point_.
 
-![An example of the wall of text that accompanied every page.](pandaqi_course_overview.webp)
+![An example of the wall of text that accompanied every page.](pandaqi-course-overview.webp)
 
 ### Consistency with the main Pandaqi brand
 

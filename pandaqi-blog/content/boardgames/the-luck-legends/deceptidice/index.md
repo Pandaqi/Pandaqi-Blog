@@ -2,7 +2,7 @@
 title: "Deceptidice"
 date: 2025-11-26
 emoji: "🤥"
-thumbnail_media: "deceptidice_header.webp"
+thumbnail_media: "deceptidice-header.webp"
 ---
 
 Welcome to the devlog for my game [Deceptidice](https://pandaqi.com/the-luck-legends/roll/deceptidice/). 
@@ -138,7 +138,7 @@ I had no plan beforehand, just that name ("Deceptidice") and the general feeling
 
 Well, with that I just started sketching cards until I had a nice look.
 
-![No comment; the notes in the sketch are self-explanatory.](deceptidice_sketches.webp)
+![No comment; the notes in the sketch are self-explanatory.](deceptidice-sketches.webp)
 
 The biggest struggle here was that circle of numbers in the center. Placing numbers in a circle is easy in code. But then I needed a shadow. (The numbers are the most important part of the card, so I want them to "pop", to get attention, to be clearly readable at a glance.)
 
@@ -177,9 +177,9 @@ The biggest change was to the core rules.
 
 Below is a screenshot of the final material. 
 
-![Two of the suits in the game. Regular base game cards.](deceptidice_material_1.webp)
+![Two of the suits in the game. Regular base game cards.](deceptidice-material-1.webp)
 
-![A few of the (middle of the pack) special power cards.](deceptidice_material_2.webp)
+![A few of the (middle of the pack) special power cards.](deceptidice-material-2.webp)
 
 ## Conclusion
 

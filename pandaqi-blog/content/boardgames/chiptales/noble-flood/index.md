@@ -2,7 +2,7 @@
 title: "Noble Flood"
 date: 2025-05-26
 emoji: "🃏"
-thumbnail_media: "noble_flood_header.webp"
+thumbnail_media: "noble-flood-header.webp"
 ---
 
 Welcome to the devlog for my game [Noble Flood](https://pandaqi.com/chiptales/bet/noble-flood/). In this article, I keep track of the entire process, discuss any problems I found and how I solved them, and why I did certain things. Hopefully it's interesting or instructive to read!
@@ -246,7 +246,7 @@ I wanted to keep this very simple, mostly white/light gray backgrounds with litt
 
 So, one evening, I sketched these general designs.
 
-![The first general design sketches for the different card types.](noble_flood_card_sketches_v1.webp)
+![The first general design sketches for the different card types.](noble-flood-card-sketches-v1.webp)
 
 You'll see, at the final material, that I still ended up tweaking this a lot and making a few different choices. But the general idea was there---good enough for me to continue.
 

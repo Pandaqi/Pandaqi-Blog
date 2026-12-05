@@ -37,11 +37,9 @@
 		{{- else -}}
 			{{- $contentPath := "" -}}
 			{{- if hasPrefix . "/" -}}
-				{{- $contentPath = path.Join "content" (replace . "/" "") -}}
-			{{- else if hasPrefix . "/" -}}
 				{{- $contentPath = path.Join "content" (strings.TrimPrefix "/" .) -}}
 			{{- else -}}
-				{{- $contentPath = path.Join "content" (replace $.RelPermalink "/" "") . -}}
+				{{- $contentPath = path.Join "content" (strings.TrimPrefix "/" $.RelPermalink) . -}}
 			{{- end -}}
 			{{- $info := partialCached "image-info.html" $contentPath $contentPath -}}
 			{{- if $info.exists -}}

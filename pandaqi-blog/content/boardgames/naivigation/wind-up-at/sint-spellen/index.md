@@ -2,7 +2,7 @@
 title: "Amerigo's Dakenpad"
 date: 2025-10-26
 emoji: "🎁"
-thumbnail_media: "amerigos_dakenpad_header.webp"
+thumbnail_media: "amerigos-dakenpad-header.webp"
 ---
 
 Welkom bij mijn dagboek over de ontwikkeling van mijn twee **"Sint Spellen"**: [Amerigo's Dakenpad](https://pandaqi.com/naivigation/wind-up-at/amerigos-dakenpad/) en [Boot op Stoom](https://pandaqi.com/naivigation/wind-up-at/boot-op-stoom/). 
@@ -316,9 +316,9 @@ Verder kan ik nooit zoveel zeggen over ontwerpen. Het is een gevoelsding; het is
 
 Ik kan alleen schetsen (en het eindproduct) van dat proces laten zien.
 
-![Het algemene idee voor de hoofdkaarten en mijn notities eromheen. Dit is een screenshot van in mijn tekenprogramma.](boot_op_stoom_sketches.webp)
+![Het algemene idee voor de hoofdkaarten en mijn notities eromheen. Dit is een screenshot van in mijn tekenprogramma.](boot-op-stoom-sketches.webp)
 
-![Een screenshot van de uiteindelijke PDF met materiaal. Ik heb hem schuin gezet in een poging zoveel mogelijk verschillende kaartsoorten in één plaatje te vatten.](boot_op_stoom_material.webp)
+![Een screenshot van de uiteindelijke PDF met materiaal. Ik heb hem schuin gezet in een poging zoveel mogelijk verschillende kaartsoorten in één plaatje te vatten.](boot-op-stoom-material.webp)
 
 ## Kan het nog simpeler?
 
@@ -377,9 +377,9 @@ En ze gebruiken ongeveer dezelfde stijl, want het voelt net zo zinloos om opnieu
 
 Zo komen we dus op het volgende eindmateriaal.
 
-![Het algemene idee voor de hoofdkaarten en mijn notities eromheen. Dit is een screenshot van in mijn tekenprogramma.](amerigos_dakenpad_sketch.webp)
+![Het algemene idee voor de hoofdkaarten en mijn notities eromheen. Dit is een screenshot van in mijn tekenprogramma.](amerigos-dakenpad-sketch.webp)
 
-![Een screenshot van de uiteindelijke PDF met materiaal. Merk de kleine verschillen op, zoals de stipjes die helpen volgorde van kaarten sneller te herkennen.](amerigos_dakenpad_material.webp)
+![Een screenshot van de uiteindelijke PDF met materiaal. Merk de kleine verschillen op, zoals de stipjes die helpen volgorde van kaarten sneller te herkennen.](amerigos-dakenpad-material.webp)
 
 ## Conclusie 
 

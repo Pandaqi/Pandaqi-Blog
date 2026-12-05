@@ -2,7 +2,7 @@
 title: "Hold my Bear!"
 date: 2024-06-26
 emoji: "🐻"
-thumbnail_media: "hold_my_bear_header.webp"
+thumbnail_media: "hold-my-bear-header.webp"
 ---
 
 Welcome to the devlog for my game [Hold my Bear!](https://pandaqi.com/hold-my-bear). In this article, I'll briefly discuss how I made the game, the challenges along the way, how I solved those, and hopefully some interesting lessons or stories from development.
@@ -142,7 +142,7 @@ But maybe that's a good thing, because it taught me to think a little longer abo
 
 See the image below. The ferret playing soccer is nice, but it's _entirely_ blue, which looks unrealistic and not as good as it could be. The bear, who simply has natural colors, looks much better.
 
-![Work in progress on general style and card design.](hold_my_bear_design_illustrations.webp)
+![Work in progress on general style and card design.](hold-my-bear-design-illustrations.webp)
 
 {{% remark %}}
 This is an older screenshot where you can also see my process for finding fonts, colors, and a potential border. The white rectangle is just for my own placement; it will be removed in the final cards. The white background behind icons (in the corners) was a nasty middle ground that didn't allow enough contrast either way, which is why I eventually darkened this.
@@ -174,7 +174,7 @@ Still faster and more flexible than doing it the traditional way, keeping all th
 
 With all that done, we get a final look at the card design.
 
-![This is a screenshot of a random PDF I generated with "small" cards.](hold_my_bear_final.webp)
+![This is a screenshot of a random PDF I generated with "small" cards.](hold-my-bear-final.webp)
 
 ## Gameplay
 

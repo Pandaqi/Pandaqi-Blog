@@ -1,6 +1,6 @@
 ---
 title: 'Deduction Boardgames (Part 1; Passive)'
-thumbnail_media: "treasure_hunt_backward_8.webp"
+thumbnail_media: "treasure-hunt-backward-8.webp"
 categories: ["blog"]
 tags: ["tutorial"]
 date: 2022-08-26 19:11:32
@@ -286,7 +286,7 @@ this section "in the future", because it took me a few days to realize
 this optimization. So don't worry, I'll explain more about this map
 later on.)
 
-![Early example of map and hints generated with backward algorithm](treasure_hunt_backward_1.webp)
+![Early example of map and hints generated with backward algorithm](treasure-hunt-backward-1.webp)
 
 So yes, this works great. We now have proof that this technique is
 viable. It's also very, very fast to compute.
@@ -301,7 +301,7 @@ within 50 milliseconds.
 Here's the next one it generated. **Play for yourself!** Find the single
 tile that fits.
 
-![Early example of map and hints generated with backward algorithm](treasure_hunt_backward_2.webp)
+![Early example of map and hints generated with backward algorithm](treasure-hunt-backward-2.webp)
 
 But let's not get ahead of ourselves, read on!
 
@@ -404,7 +404,7 @@ resulted in ...
 
 How's this?
 
-![Improved example of map and hints generated with backward algorithm](treasure_hunt_backward_3.webp)
+![Improved example of map and hints generated with backward algorithm](treasure-hunt-backward-3.webp)
 
 (Obviously, I need to change the numbers so we don't get "at most 0" or
 similar situations. That's a small fix. I also need to tell certain
@@ -413,7 +413,7 @@ hints (such as "NOT X or Y stones") to only appear once.)
 The system is already quite powerful! Here's the next one I generated
 after these fixes, play it for yourself.
 
-![Improved example of map and hints generated with backward algorithm](treasure_hunt_backward_4.webp)
+![Improved example of map and hints generated with backward algorithm](treasure-hunt-backward-4.webp)
 
 (Solution? The one sand tile with a flower.)
 
@@ -461,9 +461,9 @@ map that's way more diverse and suitable for a game like this.
 
 Simply by adding more terrains, we already get things like this:
 
-![Even more improved backward generated maps](treasure_hunt_backward_5.webp)
+![Even more improved backward generated maps](treasure-hunt-backward-5.webp)
 
-![Even more improved backward generated maps](treasure_hunt_backward_6.webp)
+![Even more improved backward generated maps](treasure-hunt-backward-6.webp)
 
 Two issues remain:
 
@@ -515,7 +515,7 @@ this ultimately became: Pirate Riddlebeard.)
 
 So this is the final version:
 
-![Final version of backward generated maps](treasure_hunt_backward_8.webp)
+![Final version of backward generated maps](treasure-hunt-backward-8.webp)
 
 It generates the full game within less than a second. Never fails, works
 everywhere.
@@ -643,7 +643,7 @@ Here's an example, made using the old visualization of the map. (I
 developed the forward and backward algorithms parallel to each other,
 for some time.)
 
-![Early example of forward generated maps](treasure_hunt_forward_1.webp)
+![Early example of forward generated maps](treasure-hunt-forward-1.webp)
 
 We see that some hints are just too specific and hard. (19 tiles in a 5
 tile radius!? Let's shrink the maximum radius on that one!)
@@ -696,13 +696,13 @@ What does this get us?
 
 Below is the first map generated this way:
 
-![Improved example of forward generated maps](treasure_hunt_forward_2.webp)
+![Improved example of forward generated maps](treasure-hunt-forward-2.webp)
 
 Pretty nice. Hints seem equally valuable, but also not too specific. It
 can generate these *really* quickly, and they are always really
 different.
 
-![Improved example of forward generated maps](treasure_hunt_forward_3.webp)
+![Improved example of forward generated maps](treasure-hunt-forward-3.webp)
 
 Every hint has *some* value. For example, "there are at most 15 nature
 elements on the same terrain". This is true for all terrains ... except
@@ -736,7 +736,7 @@ But I really don't want to continue until I've fixed the absolutely
 
 This is what its final maps look like:
 
-![Final example of forward generated maps](treasure_hunt_forward_6.webp)
+![Final example of forward generated maps](treasure-hunt-forward-6.webp)
 
 As you can see, you can't really distinguish it from the final results
 of the *backward* algorithm.
@@ -904,7 +904,7 @@ bit until I consistently received results within a second.
 
 Below is the first map made that way:
 
-![Map with balanced hints](treasure_hunt_hint_balancing_1.webp)
+![Map with balanced hints](treasure-hunt-hint-balancing-1.webp)
 
 It's still not perfectly balanced. That only happens some of the games.
 But the starting options for the players (with this particular game)
@@ -927,7 +927,7 @@ stuck and always returns a game within a reasonable amount of time.)
 Here's one last map to finish this part of the article! Starting options
 are: \[18, 20, 10, 13\]
 
-![Improved map with balanced hints](treasure_hunt_hint_balancing_2.webp)
+![Improved map with balanced hints](treasure-hunt-hint-balancing-2.webp)
 
 # The other approach
 
@@ -936,4 +936,4 @@ completely different and separate.
 
 As such, the second approach (the *active* one, where you *actively*
 change the game state to match certain hints/wishes), has its own
-article: [Deduction Boardgames (Part 2; Active)](/tutorials/deduction-boardgames-part-2-active/)
+article: Deduction Boardgames (Part 2; Active)
